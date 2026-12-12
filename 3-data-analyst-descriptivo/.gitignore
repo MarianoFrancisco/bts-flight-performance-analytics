@@ -1,0 +1,9 @@
+# Los datos de BTS no se versionan (pesan ~3 GB y GitHub no acepta archivos de más de 100 MB)
+datos/
+raw/
+clean/
+*.parquet
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
