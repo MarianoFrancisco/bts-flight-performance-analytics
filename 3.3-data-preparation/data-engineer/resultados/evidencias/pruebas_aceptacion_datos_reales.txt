@@ -1,0 +1,16 @@
+# Pruebas de aceptación sobre los datos reales (132 meses)
+
+Suite: tests/aceptacion/test_aceptacion_datos_reales.py (consultas de solo lectura sobre la base completa).
+Ejecución: 11/12/2026, PostgreSQL 17.4 en Docker (contenedor bts_postgres, base bts_vuelos con los 132 meses).
+Extracto literal del registro de pruebas de esa fecha.
+
+test_causas_y_kpis (test_aceptacion_datos_reales.TestAceptacion.test_causas_y_kpis) ... ok
+test_cobertura_y_conservacion (test_aceptacion_datos_reales.TestAceptacion.test_cobertura_y_conservacion) ... ok
+test_controles_globales_ultima_ejecucion (test_aceptacion_datos_reales.TestAceptacion.test_controles_globales_ultima_ejecucion) ... ok
+test_dimensiones_sin_multiplicar (test_aceptacion_datos_reales.TestAceptacion.test_dimensiones_sin_multiplicar) ... ok
+test_identidad_contrastada_con_diagnostico (test_aceptacion_datos_reales.TestAceptacion.test_identidad_contrastada_con_diagnostico) ... ok
+test_medidas_negativas_rd06 (test_aceptacion_datos_reales.TestAceptacion.test_medidas_negativas_rd06) ... ok
+test_poblaciones_coherentes (test_aceptacion_datos_reales.TestAceptacion.test_poblaciones_coherentes) ... ok
+test_salidas_parquet (test_aceptacion_datos_reales.TestAceptacion.test_salidas_parquet) ... ok
+Ran 8 tests in 276.596s
+OK

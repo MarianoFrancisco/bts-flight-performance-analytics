@@ -1,0 +1,9 @@
+flowchart LR
+    BTS[Archivos mensuales BTS] --> PY[Extracción y controles Python]
+    PY --> ST[PostgreSQL staging]
+    ST --> CU[Curado y banderas B/R/S]
+    CU --> DW[Dimensiones y hechos]
+    DW --> AG[Agregados y vistas SQL]
+    AG --> EX[Exportación Python a Parquet]
+    AG --> BQ[BigQuery]
+    BQ --> LK[Looker Studio]

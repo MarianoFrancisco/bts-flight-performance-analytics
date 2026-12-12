@@ -1,0 +1,49 @@
+# ---- Datos masivos: nunca al repositorio (RAW, staging, Parquet, exportaciones, descargas externas)
+*.csv
+*.csv.gz
+*.gz
+*.zip
+*.parquet
+*.parquet.tmp
+resultados/staging/
+resultados/control/
+resultados/logs/
+resultados/poc_*/
+salidas/
+datos_externos/
+# Excepciones: manifiestos, evidencias compactas y catálogos pequeños sí se versionan
+!manifiestos/*.csv
+!resultados/evidencias/*.csv
+!resultados/evidencias/*.json
+!config/**/*.csv
+
+# ---- Bases de datos y volúmenes
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+pg_local_*/
+*.vhdx
+
+# ---- Secretos y configuración local
+.env
+.env.*
+!.env.example
+docker/.env
+*.pgpass
+pgpass.conf
+config/local.toml
+secretos/
+
+# ---- Python / entornos / cachés
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Temporales
+*.tmp
+*.log
+*~

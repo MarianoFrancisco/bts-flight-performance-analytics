@@ -1,0 +1,1406 @@
+{
+ "staging_archivos": {
+  "periodos": 132,
+  "leidos": 66794677,
+  "staging": 66794677,
+  "rechazados": 0,
+  "segundos_por_mes_media": 112.5,
+  "bytes_staging_gz": 7612156032,
+  "memoria_pico_por_proceso_mb": 478.5,
+  "inicio_fin_local": [
+   "2026-12-11T00:46:07-06:00",
+   "2026-12-11T01:28:34-06:00"
+  ]
+ },
+ "transformaciones": {
+  "agregados": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "calidad_global": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "clima_estaciones": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "clima_piloto": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "curado": {
+   "periodos": 132,
+   "filas": 66794677
+  },
+  "dimensiones": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "dimensiones_reconstruidas": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "fact": {
+   "periodos": 132,
+   "filas": 66794677
+  },
+  "identidad": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "referencias": {
+   "periodos": 1,
+   "filas": 0
+  },
+  "zonas": {
+   "periodos": 1,
+   "filas": 453
+  }
+ },
+ "cargas_staging_pg": {
+  "periodos": 132,
+  "filas": 66794677
+ },
+ "tiempos_cadena": {
+  "cargar": {
+   "estado": "FIN",
+   "segundos": 184,
+   "fin_utc": "2026-12-11T07:34:38Z"
+  },
+  "zonas": {
+   "estado": "FIN",
+   "segundos": 245,
+   "fin_utc": "2026-12-11T07:38:43Z"
+  },
+  "identidad": {
+   "estado": "FIN",
+   "segundos": 623,
+   "fin_utc": "2026-12-11T07:49:06Z"
+  },
+  "curar": {
+   "estado": "FIN",
+   "segundos": 1762,
+   "fin_utc": "2026-12-11T08:18:28Z"
+  },
+  "dimensiones": {
+   "estado": "FIN",
+   "segundos": 399,
+   "fin_utc": "2026-12-11T12:10:20Z"
+  },
+  "hechos": {
+   "estado": "FIN",
+   "segundos": 454,
+   "fin_utc": "2026-12-11T12:28:37Z"
+  },
+  "agregados": {
+   "estado": "FIN",
+   "segundos": 1366,
+   "fin_utc": "2026-12-11T12:51:23Z"
+  },
+  "calidad_global": {
+   "estado": "FIN",
+   "segundos": 1157,
+   "fin_utc": "2026-12-11T13:10:40Z"
+  }
+ },
+ "controles_globales": {
+  "CG01": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "periodos": 132,
+    "filas_curado": 66794677,
+    "filas_hechos": 66794677,
+    "filas_staging": 66794677,
+    "filas_esperadas_carga": 66794677,
+    "periodos_descuadrados": []
+   }
+  },
+  "CG02": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "total": {
+     "B": 66794655,
+     "R": 65347021,
+     "S": 65502198,
+     "filas": 66794677,
+     "causas_evaluables": 11875651
+    },
+    "por_anio": {
+     "2011": {
+      "B": 6085281,
+      "R": 5954904,
+      "S": 5969303,
+      "filas": 6085281,
+      "causas_evaluables": 1109872
+     },
+     "2012": {
+      "B": 6096761,
+      "R": 6005380,
+      "S": 6017899,
+      "filas": 6096762,
+      "causas_evaluables": 1015157
+     },
+     "2013": {
+      "B": 6369482,
+      "R": 6259310,
+      "S": 6273470,
+      "filas": 6369482,
+      "causas_evaluables": 1269277
+     },
+     "2014": {
+      "B": 5819811,
+      "R": 5678378,
+      "S": 5692827,
+      "filas": 5819811,
+      "causas_evaluables": 1240528
+     },
+     "2015": {
+      "B": 5819079,
+      "R": 5714008,
+      "S": 5729195,
+      "filas": 5819079,
+      "causas_evaluables": 1063439
+     },
+     "2016": {
+      "B": 5617658,
+      "R": 5538145,
+      "S": 5551797,
+      "filas": 5617658,
+      "causas_evaluables": 964239
+     },
+     "2017": {
+      "B": 5674602,
+      "R": 5579408,
+      "S": 5591923,
+      "filas": 5674621,
+      "causas_evaluables": 1029471
+     },
+     "2018": {
+      "B": 7206193,
+      "R": 7071462,
+      "S": 7089015,
+      "filas": 7206195,
+      "causas_evaluables": 1352164
+     },
+     "2019": {
+      "B": 7422037,
+      "R": 7268232,
+      "S": 7287112,
+      "filas": 7422037,
+      "causas_evaluables": 1389253
+     },
+     "2020": {
+      "B": 4688354,
+      "R": 4399575,
+      "S": 4407320,
+      "filas": 4688354,
+      "causas_evaluables": 431920
+     },
+     "2021": {
+      "B": 5995397,
+      "R": 5878219,
+      "S": 5892337,
+      "filas": 5995397,
+      "causas_evaluables": 1010331
+     }
+    }
+   }
+  },
+  "CG03": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "por_motivo": {
+     "desviado": 155466,
+     "cancelado": 1291819,
+     "clave_incompleta": 1,
+     "estado_compuesto": 13,
+     "sin_dato_llegada": 353,
+     "identidad_no_conciliada": 8
+    },
+    "por_combinacion": {
+     "desviado": 155464,
+     "cancelado": 1291817,
+     "clave_incompleta": 1,
+     "estado_compuesto": 13,
+     "sin_dato_llegada": 353,
+     "identidad_no_conciliada": 4,
+     "identidad_no_conciliada+desviado": 2,
+     "identidad_no_conciliada+cancelado": 2
+    }
+   }
+  },
+  "CG04": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "grupos": [
+     {
+      "fecha": "2017-05-21",
+      "filas": [
+       {
+        "huella": "5ec65e3d847806920bc84d796ac016caa2ceeaa9969d40bbaae66adf2c5183c8",
+        "periodo": 201705,
+        "registro_ordinal": 57164
+       },
+       {
+        "huella": "e7ca32bd021847556f17706c3ae8fc71b6fd139cb94be50f650a9117f0ce186e",
+        "periodo": 201705,
+        "registro_ordinal": 57178
+       }
+      ],
+      "vuelo": "170",
+      "origen": 11292,
+      "destino": 14100,
+      "aerolinea": "F9",
+      "crs_dep_time": "1855"
+     },
+     {
+      "fecha": "2017-07-05",
+      "filas": [
+       {
+        "huella": "8e1575fb9068760ff5e06d3bd22ab813f624fe695ed438d5129fc2011ee32a24",
+        "periodo": 201707,
+        "registro_ordinal": 2513
+       },
+       {
+        "huella": "2e410d8b6d39c5d5129c9490683102c0e56e773d82613d244603931acf56a22b",
+        "periodo": 201707,
+        "registro_ordinal": 2514
+       }
+      ],
+      "vuelo": "608",
+      "origen": 14747,
+      "destino": 12889,
+      "aerolinea": "AS",
+      "crs_dep_time": "2150"
+     },
+     {
+      "fecha": "2017-11-16",
+      "filas": [
+       {
+        "huella": "f264a7a4ac5dbc36ab86a837c6d1300cb47fc031a0a587f4fd2082f42a508955",
+        "periodo": 201711,
+        "registro_ordinal": 277107
+       },
+       {
+        "huella": "9fbc017f37c71e61c93f0db64b5a908e6f66af5ac2d2ad6e546da67f9cc418db",
+        "periodo": 201711,
+        "registro_ordinal": 277108
+       }
+      ],
+      "vuelo": "4529",
+      "origen": 13487,
+      "destino": 11337,
+      "aerolinea": "OO",
+      "crs_dep_time": "1945"
+     },
+     {
+      "fecha": "2018-06-21",
+      "filas": [
+       {
+        "huella": "671c205be1b036390438243048536fcc987f3200d65657211b6260d010b2d0e4",
+        "periodo": 201806,
+        "registro_ordinal": 310191
+       },
+       {
+        "huella": "ed5181e84ae18cd54c20bef6e9b387c4898531ee9c9758515713da1d0ca98662",
+        "periodo": 201806,
+        "registro_ordinal": 310192
+       }
+      ],
+      "vuelo": "3624",
+      "origen": 11292,
+      "destino": 15919,
+      "aerolinea": "YX",
+      "crs_dep_time": "2007"
+     }
+    ],
+    "grupos_copia_exacta": 0,
+    "filas_clave_incompleta": 1,
+    "ejemplos_clave_incompleta": [
+     {
+      "fecha": "2012-07-12",
+      "vuelo": "935",
+      "vuelo_id": 2012070326398,
+      "aerolinea": "WN"
+     }
+    ],
+    "filas_copia_no_representante": 0,
+    "filas_clave_repetida_distinta": 8,
+    "grupos_clave_repetida_distinta": 4
+   }
+  },
+  "CG05": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "por_estado": {
+     "regular": 65347379,
+     "desviado": 155466,
+     "cancelado": 1291819,
+     "contradictorio": 13
+    },
+    "contradictorios": [
+     {
+      "ruta": "SFO-PSP",
+      "fecha": "2017-03-30",
+      "vuelo": "801",
+      "vuelo_id": 2017030096419,
+      "aerolinea": "VX"
+     },
+     {
+      "ruta": "MCI-PHL",
+      "fecha": "2017-05-25",
+      "vuelo": "1046",
+      "vuelo_id": 2017050058276,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "DAL-LGA",
+      "fecha": "2017-07-13",
+      "vuelo": "710",
+      "vuelo_id": 2017070423727,
+      "aerolinea": "VX"
+     },
+     {
+      "ruta": "DEN-LGA",
+      "fecha": "2017-08-02",
+      "vuelo": "506",
+      "vuelo_id": 2017080016833,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "MCO-TTN",
+      "fecha": "2017-08-15",
+      "vuelo": "920",
+      "vuelo_id": 2017080020837,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "CLT-TTN",
+      "fecha": "2017-08-15",
+      "vuelo": "932",
+      "vuelo_id": 2017080020839,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "DTW-MCO",
+      "fecha": "2017-08-20",
+      "vuelo": "1669",
+      "vuelo_id": 2017080022285,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "DAL-LGA",
+      "fecha": "2017-08-02",
+      "vuelo": "710",
+      "vuelo_id": 2017080223497,
+      "aerolinea": "VX"
+     },
+     {
+      "ruta": "CID-LAS",
+      "fecha": "2017-10-01",
+      "vuelo": "1983",
+      "vuelo_id": 2017100215574,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "MCO-PVD",
+      "fecha": "2017-10-14",
+      "vuelo": "1734",
+      "vuelo_id": 2017100219566,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "MSP-DEN",
+      "fecha": "2017-10-27",
+      "vuelo": "571",
+      "vuelo_id": 2017100223549,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "MIA-ISP",
+      "fecha": "2017-10-29",
+      "vuelo": "1796",
+      "vuelo_id": 2017100223989,
+      "aerolinea": "F9"
+     },
+     {
+      "ruta": "TPA-ISP",
+      "fecha": "2017-10-29",
+      "vuelo": "1440",
+      "vuelo_id": 2017100224090,
+      "aerolinea": "F9"
+     }
+    ]
+   }
+  },
+  "CG06": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "por_tipo": {
+     "crs_elapsed_time:negativa": 8,
+     "div_actual_elapsed_time:cero": 5,
+     "div_actual_elapsed_time:negativa": 9
+    },
+    "negativas": [
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2017030372375,
+      "crs_elapsed_time": 340,
+      "div_actual_elapsed_time": -978
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2018020263765,
+      "crs_elapsed_time": -60,
+      "div_actual_elapsed_time": 435
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2018020512967,
+      "crs_elapsed_time": -60,
+      "div_actual_elapsed_time": 410
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2018020512970,
+      "crs_elapsed_time": -60,
+      "div_actual_elapsed_time": 209
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2018020512972,
+      "crs_elapsed_time": -60,
+      "div_actual_elapsed_time": 262
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2018100608870,
+      "crs_elapsed_time": -99,
+      "div_actual_elapsed_time": null
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2019050002929,
+      "crs_elapsed_time": 168,
+      "div_actual_elapsed_time": -136
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2020010555600,
+      "crs_elapsed_time": -77,
+      "div_actual_elapsed_time": null
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021010230948,
+      "crs_elapsed_time": -292,
+      "div_actual_elapsed_time": null
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021070415830,
+      "crs_elapsed_time": 189,
+      "div_actual_elapsed_time": -127
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021070415843,
+      "crs_elapsed_time": 189,
+      "div_actual_elapsed_time": -30
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021070415844,
+      "crs_elapsed_time": 125,
+      "div_actual_elapsed_time": -48
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021070431365,
+      "crs_elapsed_time": 129,
+      "div_actual_elapsed_time": -139
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021080412321,
+      "crs_elapsed_time": 195,
+      "div_actual_elapsed_time": -111
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021100424522,
+      "crs_elapsed_time": 131,
+      "div_actual_elapsed_time": -116
+     },
+     {
+      "medidas": [
+       "crs_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021120401216,
+      "crs_elapsed_time": -56,
+      "div_actual_elapsed_time": 152
+     },
+     {
+      "medidas": [
+       "div_actual_elapsed_time:negativa"
+      ],
+      "vuelo_id": 2021120415569,
+      "crs_elapsed_time": 225,
+      "div_actual_elapsed_time": -95
+     }
+    ]
+   }
+  },
+  "CG07": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "max_arr_delay": 3864,
+    "max_dep_delay": 3890,
+    "demora_extrema": 1020,
+    "arr_delay_gt_1440": 870,
+    "dep_delay_gt_1440": 870,
+    "velocidad_elevada": 319,
+    "div_arr_delay_gt_1440": 93
+   }
+  },
+  "CG08": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "combinaciones": {
+     "sin_hora_valida|sin_salida": 1,
+     "normalizada|sin_hora_valida": 1,
+     "hora_inexistente_dst|sin_salida": 1,
+     "normalizada|sin_duracion_valida": 192,
+     "normalizada|resuelta_por_duracion": 66792983,
+     "normalizada|incoherente_con_duracion": 1395,
+     "ambigua_dst_resuelta|resuelta_por_duracion": 104
+    },
+    "salida_real_con_dato": 65538985,
+    "salida_real_resuelta": 65538839,
+    "llegada_real_resuelta": 65345880,
+    "llegada_real_con_dato_en_r": 65347021,
+    "top_aeropuertos_incoherentes": [
+     {
+      "n": 46,
+      "origen": "DVL",
+      "destino": "JMS"
+     },
+     {
+      "n": 43,
+      "origen": "STT",
+      "destino": "BOS"
+     },
+     {
+      "n": 36,
+      "origen": "SEA",
+      "destino": "ANC"
+     },
+     {
+      "n": 32,
+      "origen": "LGA",
+      "destino": "DFW"
+     },
+     {
+      "n": 30,
+      "origen": "DEN",
+      "destino": "MCO"
+     },
+     {
+      "n": 30,
+      "origen": "DEN",
+      "destino": "CLT"
+     },
+     {
+      "n": 30,
+      "origen": "LAS",
+      "destino": "MIA"
+     },
+     {
+      "n": 26,
+      "origen": "MCO",
+      "destino": "SJU"
+     },
+     {
+      "n": 20,
+      "origen": "ANC",
+      "destino": "SEA"
+     },
+     {
+      "n": 17,
+      "origen": "LGA",
+      "destino": "IAH"
+     },
+     {
+      "n": 16,
+      "origen": "JMS",
+      "destino": "DVL"
+     },
+     {
+      "n": 16,
+      "origen": "HNL",
+      "destino": "ANC"
+     },
+     {
+      "n": 15,
+      "origen": "SEA",
+      "destino": "MCO"
+     },
+     {
+      "n": 15,
+      "origen": "DEN",
+      "destino": "SLC"
+     },
+     {
+      "n": 14,
+      "origen": "SEA",
+      "destino": "FAI"
+     }
+    ]
+   }
+  },
+  "CG09": {
+   "clase": "advertencia",
+   "estado": "ok",
+   "resultado": {
+    "evaluados": 65347021,
+    "incoherentes": 0
+   }
+  },
+  "CG10": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "evaluables": 11875651,
+    "r_retrasada": 11875654,
+    "causa_principal": {
+     "nas": 3416922,
+     "clima": 379731,
+     "multiple": 92007,
+     "aerolinea": 3377444,
+     "seguridad": 24153,
+     "avion_tardio": 4585394
+    },
+    "falta_alguna_causa": 3,
+    "diferencia_mayor_0_5": 0
+   }
+  },
+  "CG11": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "div_airport_landings_9": {
+     "cancelado": 8761
+    },
+    "cancellation_code_por_anio": {
+     "2011": {
+      "A": 43611,
+      "B": 53529,
+      "C": 18815,
+      "D": 23
+     },
+     "2012": {
+      "A": 30291,
+      "B": 33611,
+      "C": 14939,
+      "D": 21
+     },
+     "2013": {
+      "A": 33886,
+      "B": 40363,
+      "C": 21581,
+      "D": 182
+     },
+     "2014": {
+      "A": 36422,
+      "B": 61239,
+      "C": 29313,
+      "D": 10
+     },
+     "2015": {
+      "A": 25262,
+      "B": 48851,
+      "C": 15749,
+      "D": 22
+     },
+     "2016": {
+      "A": 20279,
+      "B": 34465,
+      "C": 11091,
+      "D": 26
+     },
+     "2017": {
+      "A": 18602,
+      "B": 48459,
+      "C": 15313,
+      "D": 319
+     },
+     "2018": {
+      "A": 29454,
+      "B": 61969,
+      "C": 25072,
+      "D": 44
+     },
+     "2019": {
+      "A": 37854,
+      "B": 72277,
+      "C": 24775,
+      "D": 19
+     },
+     "2020": {
+      "A": 19008,
+      "B": 20424,
+      "C": 4413,
+      "D": 237189
+     },
+     "2021": {
+      "A": 40768,
+      "B": 53820,
+      "C": 7622,
+      "D": 850
+     }
+    },
+    "conteo_derivado_nulo_para_9": 8761
+   }
+  },
+  "CG12": {
+   "clase": "advertencia",
+   "estado": "ok",
+   "resultado": {
+    "ruta": 0,
+    "fecha": 0,
+    "estado": 0,
+    "origen": 0,
+    "destino": 0,
+    "aerolinea": 0,
+    "grupo_salida": 0,
+    "bloque_salida": 1,
+    "grupo_llegada": 0,
+    "bloque_llegada": 2,
+    "grupo_distancia": 0
+   }
+  },
+  "CG13": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "filas": 165854,
+    "vuelos": 164338,
+    "por_secuencia": {
+     "1": 164332,
+     "2": 1508,
+     "3": 14
+    },
+    "aeropuerto_desconocido": 1
+   }
+  },
+  "CG14": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "evaluados": 66794677,
+    "origen_fuera_de_vigencia": 88979
+   }
+  },
+  "CG15": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "dim_ruta": 9023,
+    "dim_fecha": 4019,
+    "airport_id": 453,
+    "transiciones": 3,
+    "dim_aerolinea": 32,
+    "dim_aeropuerto": 1813,
+    "solapes_aeropuerto": 0
+   }
+  },
+  "CG16": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "detalle": {
+     "k01": 66794655,
+     "k02": 65347021,
+     "k03": 81.826785952492,
+     "k04": 18.173214047507997,
+     "k05": 1.934012534386172,
+     "k06": 0.23274916233941173,
+     "k07": 80.05336205419431,
+     "k08": 12.194627158290812,
+     "k09": 4.074504834734547,
+     "k10": 61.13976543944443,
+     "k11": 38,
+     "k12": 82.34454056030303,
+     "k13": 12.041879739669193,
+     "k14": 62.49144241785712,
+     "k15": 0.8881935107646299,
+     "k17": 16.124708030785595,
+     "k18": -4.8923133995896615,
+     "k19": 4.892346532182551,
+     "k21": 0.6014642938121322,
+     "k22": 796882557
+    },
+    "agregados": {
+     "n_b": 66794655,
+     "n_p": 53471367,
+     "n_r": 65347021,
+     "n_s": 65502198,
+     "n_t": 11875654,
+     "n_filas": 66794677,
+     "n_desviados": 155464,
+     "n_excluidos": 22,
+     "n_cancelados": 1291817,
+     "k01_volumen_b": 66794655,
+     "k02_llegadas_r": 65347021,
+     "k06_desvios_pct": 0.23274916233941173,
+     "k05_cancelaciones_pct": 1.934012534386172,
+     "k03_puntualidad_llegada_pct": 81.826785952492,
+     "k04_llegadas_retrasadas_pct": 18.173214047507997,
+     "k20c_cancel_nas_pct_propuesto": 14.605783946178136,
+     "k07_cumplimiento_programado_pct": 80.05336205419431,
+     "k20b_cancel_clima_pct_propuesto": 40.95007264960904,
+     "k08_demora_media_no_negativa_min": 12.194627158290812,
+     "k21_retornos_puerta_pct_propuesto": 0.6014642938121322,
+     "k09_diferencia_media_con_signo_min": 4.074504834734547,
+     "k10_severidad_media_retrasados_min": 61.13976543944443,
+     "k15_retrasos_severos_pct_propuesto": 0.8881935107646299,
+     "k20a_cancel_aerolinea_pct_propuesto": 25.965906935734704,
+     "k20d_cancel_seguridad_pct_propuesto": 18.47823646847812,
+     "k12_puntualidad_salida_pct_propuesto": 82.34454056030303,
+     "k13_demora_media_salida_min_propuesto": 12.041879739669193,
+     "k17_rodaje_salida_medio_min_propuesto": 16.124708030785595,
+     "k18_diferencia_duracion_min_propuesto": -4.8923133995896615,
+     "k22_minutos_retraso_llegada_propuesto": 796882557,
+     "k14_llegadas_anticipadas_pct_propuesto": 62.49144241785712,
+     "k19_recuperacion_en_vuelo_min_propuesto": 4.892346532182551
+    }
+   }
+  },
+  "CG17": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "C01": {
+     "evaluados": 66794677,
+     "incumplimientos": 13
+    },
+    "C02": {
+     "evaluados": 131017940,
+     "incumplimientos": 1833
+    },
+    "C03": {
+     "evaluados": 62085,
+     "incumplimientos": 62085
+    },
+    "C04": {
+     "evaluados": 66794677,
+     "incumplimientos": 8761
+    },
+    "C05": {
+     "evaluados": 1291832,
+     "incumplimientos": 37160
+    },
+    "C06": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "C07": {
+     "evaluados": 66794676,
+     "incumplimientos": 4
+    },
+    "C08": {
+     "evaluados": 65347379,
+     "incumplimientos": 634
+    },
+    "C09": {
+     "evaluados": 11875658,
+     "incumplimientos": 3
+    },
+    "C10": {
+     "evaluados": 65347375,
+     "incumplimientos": 13
+    },
+    "C11": {
+     "evaluados": 65347375,
+     "incumplimientos": 319
+    },
+    "C12": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "Q01": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "Q02": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "Q03": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "Q04": {
+     "evaluados": 264630844,
+     "incumplimientos": 0
+    },
+    "Q05": {
+     "evaluados": 396300575,
+     "incumplimientos": 0
+    },
+    "Q06": {
+     "evaluados": 65538985,
+     "incumplimientos": 0
+    },
+    "Q07": {
+     "evaluados": 65347026,
+     "incumplimientos": 0
+    },
+    "Q08": {
+     "evaluados": 155479,
+     "incumplimientos": 0
+    },
+    "Q09": {
+     "evaluados": 1291832,
+     "incumplimientos": 0
+    },
+    "Q10": {
+     "evaluados": 66794677,
+     "incumplimientos": 1
+    },
+    "Q11": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    },
+    "Q12": {
+     "evaluados": 65347379,
+     "incumplimientos": 353
+    },
+    "Q13": {
+     "evaluados": 2051501335,
+     "incumplimientos": 0
+    },
+    "Q14": {
+     "evaluados": 586961584,
+     "incumplimientos": 17
+    },
+    "Q15": {
+     "evaluados": 66794677,
+     "incumplimientos": 0
+    }
+   }
+  },
+  "CG18": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "2011": 9,
+    "2012": 10,
+    "2013": 10,
+    "2014": 10,
+    "2015": 10,
+    "2016": 10,
+    "2017": 10,
+    "2018": 10,
+    "2019": 10,
+    "2020": 10,
+    "2021": 12
+   }
+  },
+  "CG19": {
+   "clase": "error",
+   "estado": "ok",
+   "resultado": {
+    "con_zona": 452,
+    "por_zona": {
+     "SIN_ZONA": 1,
+     "America/Adak": 1,
+     "Pacific/Guam": 2,
+     "America/Boise": 5,
+     "America/Denver": 52,
+     "Pacific/Saipan": 1,
+     "America/Chicago": 141,
+     "America/Detroit": 15,
+     "America/Phoenix": 11,
+     "America/New_York": 123,
+     "Pacific/Honolulu": 5,
+     "America/Anchorage": 22,
+     "America/St_Thomas": 2,
+     "Pacific/Pago_Pago": 2,
+     "America/Los_Angeles": 57,
+     "America/Puerto_Rico": 7,
+     "America/Kentucky/Louisville": 3,
+     "America/Indiana/Indianapolis": 3
+    },
+    "aeropuertos": 453
+   }
+  },
+  "CG20": {
+   "clase": "informativo",
+   "estado": "informativo",
+   "resultado": {
+    "fact": {
+     "periodos": 132,
+     "registros": 265
+    },
+    "zonas": {
+     "periodos": 1,
+     "registros": 2
+    },
+    "curado": {
+     "periodos": 132,
+     "registros": 265
+    },
+    "agregados": {
+     "periodos": 1,
+     "registros": 3
+    },
+    "identidad": {
+     "periodos": 1,
+     "registros": 2
+    },
+    "dimensiones": {
+     "periodos": 1,
+     "registros": 5
+    },
+    "referencias": {
+     "periodos": 1,
+     "registros": 1
+    },
+    "clima_piloto": {
+     "periodos": 1,
+     "registros": 1
+    },
+    "calidad_global": {
+     "periodos": 1,
+     "registros": 4
+    },
+    "clima_estaciones": {
+     "periodos": 1,
+     "registros": 1
+    },
+    "dimensiones_reconstruidas": {
+     "periodos": 1,
+     "registros": 1
+    }
+   }
+  }
+ },
+ "id_ejecucion_controles": "20261211T154633Z-cdafe6",
+ "kpis_global": {
+  "k01": "66794655",
+  "k02": "65347021",
+  "k03": "81.8267859524920042",
+  "k04": "18.1732140475079958",
+  "k05": "1.9340125343861721",
+  "k06": "0.23274916233941173886",
+  "k07": "80.0533620541943064",
+  "k08": "12.1946271582908118",
+  "k09": "4.0745048347345474",
+  "k10": "61.1397654394444298",
+  "k11": "38",
+  "k12": "82.3445405603030298",
+  "k13": "12.0418797396691940",
+  "k14": "62.4914424178571201",
+  "k15": "0.88819351076462995918",
+  "k17": "16.1247080307855933",
+  "k18": "-4.8923133995896614",
+  "k19": "4.8923465321825513",
+  "k21": "0.60146429381213212345",
+  "k22": "796882557"
+ },
+ "k16_causas_total": {
+  "aerolinea": "32.1508114041663278",
+  "avion_tardio": "39.5206379914095172",
+  "clima": "4.9551149248804437",
+  "nas": "23.2178730184679240",
+  "seguridad": "0.15556266107578732298"
+ },
+ "k20_cancelacion_por_motivo": [
+  "25.9659069357347055",
+  "40.9500726496090391",
+  "14.6057839461781351",
+  "18.4782364684781204"
+ ],
+ "espacio": {
+  "curado.vuelo": {
+   "tabla_mb": 35961.4,
+   "indices_mb": 1433.9,
+   "total_mb": 37395.4
+  },
+  "staging.vuelos": {
+   "tabla_mb": 22588.5,
+   "indices_mb": 1433.9,
+   "total_mb": 24022.5
+  },
+  "dw.fact_vuelos": {
+   "tabla_mb": 11921.8,
+   "indices_mb": 1433.9,
+   "total_mb": 13355.7
+  },
+  "dw.agg_segmentos_mensual": {
+   "tabla_mb": 958.3,
+   "indices_mb": 220.7,
+   "total_mb": 1179.0
+  },
+  "dw.agg_distribucion_mensual": {
+   "tabla_mb": 609.4,
+   "indices_mb": 265.6,
+   "total_mb": 875.0
+  },
+  "dw.agg_causas_mensual": {
+   "tabla_mb": 445.9,
+   "indices_mb": 194.3,
+   "total_mb": 640.2
+  },
+  "dw.agg_ruta_mensual": {
+   "tabla_mb": 304.2,
+   "indices_mb": 29.3,
+   "total_mb": 333.4
+  },
+  "dw.fact_desvio_aterrizaje": {
+   "tabla_mb": 11.1,
+   "indices_mb": 6.2,
+   "total_mb": 17.2
+  },
+  "calidad.hallazgo": {
+   "tabla_mb": 9.4,
+   "indices_mb": 7.1,
+   "total_mb": 16.4
+  },
+  "ref.lookup": {
+   "tabla_mb": 4.2,
+   "indices_mb": 3.7,
+   "total_mb": 7.9
+  },
+  "ref.master_cord": {
+   "tabla_mb": 3.3,
+   "indices_mb": 0.9,
+   "total_mb": 4.2
+  },
+  "calidad.resultado_regla": {
+   "tabla_mb": 1.9,
+   "indices_mb": 0.6,
+   "total_mb": 2.5
+  },
+  "clima.estacion": {
+   "tabla_mb": 1.7,
+   "indices_mb": 0.4,
+   "total_mb": 2.1
+  },
+  "clima.observacion": {
+   "tabla_mb": 1.2,
+   "indices_mb": 0.5,
+   "total_mb": 1.7
+  },
+  "dw.agg_mediana": {
+   "tabla_mb": 0.8,
+   "indices_mb": 0.3,
+   "total_mb": 1.1
+  }
+ },
+ "base_datos_mb": 77936.3,
+ "filas_dw": {
+  "dim_aerolinea": 32,
+  "dim_aeropuerto": 1813,
+  "dim_fecha": 4019,
+  "dim_ruta": 9023,
+  "agg_mediana": 7616,
+  "fact_desvio_aterrizaje": 165854,
+  "agg_ruta_mensual": 972177,
+  "agg_causas_mensual": 4421230,
+  "agg_segmentos_mensual": 4659261,
+  "agg_distribucion_mensual": 6857712
+ },
+ "recursos_monitor": {
+  "muestras": 434,
+  "desde": "2026-12-11T07:25:01",
+  "hasta": "2026-12-11T11:04:53",
+  "pg_memoria_max_mb": 21451,
+  "python_memoria_max_mb": 1805,
+  "wal_max_mb": 8192,
+  "pgsql_tmp_max_mb": 1024,
+  "e_libre_min_gb": 104.16,
+  "c_libre_min_gb": 4.63,
+  "d_libre_min_gb": 209.79
+ },
+ "parquet_descriptivo": {
+  "archivos": 132,
+  "filas": 66794677,
+  "bytes": 3461393904,
+  "segundos": 1277.5
+ },
+ "parquet_predictivo": {
+  "archivos": 132,
+  "filas": 66794677,
+  "bytes": 2201451716,
+  "segundos": 973.3
+ },
+ "bi": {
+  "objetos": 23,
+  "bytes_csv_gz": 325654843,
+  "bytes_parquet": 213668884
+ },
+ "clima": {
+  "clima_estaciones": {
+   "aeropuertos": 453,
+   "con_estacion": 398,
+   "vuelos_curados": 66794677,
+   "sha256_isd_history": "1994747ab4af1b97e63adb434b4d0d022f2daee76f0c144ea9ab46be2d906604",
+   "estaciones_cargadas": 7212,
+   "estacion_cubre_2011_2021": 392,
+   "vuelos_con_estacion_origen": 65609078
+  },
+  "clima_piloto": {
+   "archivos": [
+    {
+     "bytes": 7472353,
+     "sha256": "9e4cab3f23102f277056fa1f0ee49533b48dad007e6374fe8d8f79dea34950c2",
+     "estacion": "72219013874",
+     "segundos": 1.7,
+     "airport_id": 10397,
+     "descargado": true,
+     "vuelos_mes": 31973,
+     "observaciones_mes": 1022
+    },
+    {
+     "bytes": 7597831,
+     "sha256": "a50b6fde3de39633a19a9722b78a4a44e5264dee4809037c33c14dac463c01b4",
+     "estacion": "72530094846",
+     "segundos": 1.3,
+     "airport_id": 13930,
+     "descargado": true,
+     "vuelos_mes": 23815,
+     "observaciones_mes": 1135
+    },
+    {
+     "bytes": 7407783,
+     "sha256": "161999fb693a4bc520ccf2f2ccde1fe3a85c13be55c32675fe6af767e2a56e72",
+     "estacion": "72259003927",
+     "segundos": 1.2,
+     "airport_id": 11298,
+     "descargado": true,
+     "vuelos_mes": 21921,
+     "observaciones_mes": 965
+    },
+    {
+     "bytes": 7989393,
+     "sha256": "50223281289ce73dc83c5b9ef7ce236f876b630f0daa4e7ab178d27bd31779b1",
+     "estacion": "72565003017",
+     "segundos": 1.5,
+     "airport_id": 11292,
+     "descargado": true,
+     "vuelos_mes": 19288,
+     "observaciones_mes": 933
+    },
+    {
+     "bytes": 6809349,
+     "sha256": "2e986e3a17f31aa2384d2338b88f0f0f4bdcc3e75071a144f367d4195cb1facb",
+     "estacion": "72295023174",
+     "segundos": 1.5,
+     "airport_id": 12892,
+     "descargado": true,
+     "vuelos_mes": 16391,
+     "observaciones_mes": 853
+    },
+    {
+     "bytes": 5926427,
+     "sha256": "cc2b3ecf5d82b2e4d852d1e6986af55ab8b1808cc3cb98c3f93afa3757004a67",
+     "estacion": "72278023183",
+     "segundos": 1.4,
+     "airport_id": 14107,
+     "descargado": true,
+     "vuelos_mes": 15493,
+     "observaciones_mes": 797
+    },
+    {
+     "bytes": 6873992,
+     "sha256": "1ea5540154e371443c4aca73be22b2e6d3746a3091a646cdcf9e2557a5f1a290",
+     "estacion": "72243012960",
+     "segundos": 1.5,
+     "airport_id": 12266,
+     "descargado": true,
+     "vuelos_mes": 14640,
+     "observaciones_mes": 993
+    },
+    {
+     "bytes": 5658626,
+     "sha256": "a86fd2e5f19011488592cdb432fb6ae8950b5b0cff4be720a3879d06251958e9",
+     "estacion": "72386023169",
+     "segundos": 1.4,
+     "airport_id": 12889,
+     "descargado": true,
+     "vuelos_mes": 11948,
+     "observaciones_mes": 679
+    },
+    {
+     "bytes": 6330917,
+     "sha256": "6e01c252697e56b4d9ebfd59ed46460961b339884fbfd56af48644e6ff54ffcf",
+     "estacion": "72494023234",
+     "segundos": 1.4,
+     "airport_id": 14771,
+     "descargado": true,
+     "vuelos_mes": 11487,
+     "observaciones_mes": 824
+    },
+    {
+     "bytes": 7634866,
+     "sha256": "22f204c829f1fe7be1cfd9e19a1a1fb96d6d5edfa992bde451c39dfaa3b1ad65",
+     "estacion": "72314013881",
+     "segundos": 1.6,
+     "airport_id": 11057,
+     "descargado": true,
+     "vuelos_mes": 10968,
+     "observaciones_mes": 965
+    }
+   ],
+   "integracion": {
+    "uno_a_uno": true,
+    "filas_vista": 177924,
+    "vuelos_esperados": 177924,
+    "con_observacion_3h": 177924,
+    "antiguedad_media_min": "29.1"
+   },
+   "observaciones_cargadas": 9166
+  }
+ }
+}

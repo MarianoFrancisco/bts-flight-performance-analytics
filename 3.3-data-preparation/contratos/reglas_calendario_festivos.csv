@@ -1,0 +1,12 @@
+evento,regla_fecha_nominal,anio_inicio_en_proyecto,anio_fin_en_proyecto,regla_observancia,alcance
+New_Years_Day,01-01,2011,2022,sabado_viernes_anterior_domingo_lunes_siguiente,nacional
+Martin_Luther_King_Jr_Day,tercer_lunes_enero,2011,2021,misma_fecha,nacional
+Washingtons_Birthday,tercer_lunes_febrero,2011,2021,misma_fecha,nacional
+Memorial_Day,ultimo_lunes_mayo,2011,2021,misma_fecha,nacional
+Juneteenth,06-19,2021,2021,sabado_viernes_anterior_domingo_lunes_siguiente,nacional
+Independence_Day,07-04,2011,2021,sabado_viernes_anterior_domingo_lunes_siguiente,nacional
+Labor_Day,primer_lunes_septiembre,2011,2021,misma_fecha,nacional
+Columbus_Day,segundo_lunes_octubre,2011,2021,misma_fecha,nacional
+Veterans_Day,11-11,2011,2021,sabado_viernes_anterior_domingo_lunes_siguiente,nacional
+Thanksgiving_Day,cuarto_jueves_noviembre,2011,2021,misma_fecha,nacional
+Christmas_Day,12-25,2011,2021,sabado_viernes_anterior_domingo_lunes_siguiente,nacional

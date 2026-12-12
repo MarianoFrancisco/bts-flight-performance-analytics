@@ -1,0 +1,80 @@
+# Prueba de persistencia de PostgreSQL en Docker
+
+Script: herramientas/prueba_persistencia_docker.ps1 (stop + start, restart y down sin -v seguido de up -d, sin borrar el volumen).
+Base: bts_vuelos completa (66.794.677 filas en staging, curado y hechos). Fecha: 11/12/2026.
+Se transcriben los dos intentos sin el encabezado de la sesión de PowerShell (usuario y equipo).
+
+## Intento 1 (14:24, hora de Guatemala): detenido con error
+
+Durante la verificación posterior al stop + start, el conteo de las capas falló porque un proceso del servidor terminó con
+código 2 sin dejar mensaje; PostgreSQL entró en recuperación y se recuperó solo, sin rehacer transacciones (solo había
+lecturas en curso). En ese momento el equipo ejecutaba en paralelo un proceso pesado de lectura y escritura de Parquet.
+No hubo falta de memoria registrada en WSL2 ni en el contenedor y la causa de la terminación no se determinó con certeza.
+La misma consulta repetida sola devolvió 66.794.677 filas en cada capa.
+
+etapa             : inicial
+contenedor        : 382ec777fdf9
+inicio_contenedor : 2026-12-11T15:45:47.549737035Z
+volumen           : bts_pgdata
+marcador          : bts-grupo3-docker
+filas             : 66794677/66794677/66794677
+huella_control    : 019b84f4d1be30c519ba84bd53938ae2
+config            : data_checksums=on max_wal_size=8192 shared_buffers=262144 wal_level=minimal
+etl_estado_capas  : "vigentes": 132, "vigentes": 132, "agregados_vigentes": true
+
+PS>TerminatingError(python.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+>> TerminatingError(python.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+>> TerminatingError(python.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+python : Traceback (most recent call last):
+[línea con una ruta local omitida]
+char:11
++   $etl = (python -I -B ejecutar.py estado-capas 2>&1 | Select-String  ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+## Intento 2 (14:34, hora de Guatemala): aprobado, sin otros procesos en paralelo
+
+etapa             : inicial
+contenedor        : 382ec777fdf9
+inicio_contenedor : 2026-12-11T20:25:51.845619435Z
+volumen           : bts_pgdata
+marcador          : bts-grupo3-docker
+filas             : 66794677/66794677/66794677
+huella_control    : 019b84f4d1be30c519ba84bd53938ae2
+config            : data_checksums=on max_wal_size=8192 shared_buffers=262144 wal_level=minimal
+etl_estado_capas  : "vigentes": 132, "vigentes": 132, "agregados_vigentes": true
+
+etapa             : stop + start
+contenedor        : 382ec777fdf9
+inicio_contenedor : 2026-12-11T20:34:17.451337841Z
+volumen           : bts_pgdata
+marcador          : bts-grupo3-docker
+filas             : 66794677/66794677/66794677
+huella_control    : 019b84f4d1be30c519ba84bd53938ae2
+config            : data_checksums=on max_wal_size=8192 shared_buffers=262144 wal_level=minimal
+etl_estado_capas  : "vigentes": 132, "vigentes": 132, "agregados_vigentes": true
+
+etapa             : restart
+contenedor        : 382ec777fdf9
+inicio_contenedor : 2026-12-11T20:34:39.946094646Z
+volumen           : bts_pgdata
+marcador          : bts-grupo3-docker
+filas             : 66794677/66794677/66794677
+huella_control    : 019b84f4d1be30c519ba84bd53938ae2
+config            : data_checksums=on max_wal_size=8192 shared_buffers=262144 wal_level=minimal
+etl_estado_capas  : "vigentes": 132, "vigentes": 132, "agregados_vigentes": true
+
+etapa             : down (sin -v) + up -d
+contenedor        : 3e3507cba945
+inicio_contenedor : 2026-12-11T20:34:55.409535264Z
+volumen           : bts_pgdata
+marcador          : bts-grupo3-docker
+filas             : 66794677/66794677/66794677
+huella_control    : 019b84f4d1be30c519ba84bd53938ae2
+config            : data_checksums=on max_wal_size=8192 shared_buffers=262144 wal_level=minimal
+etl_estado_capas  : "vigentes": 132, "vigentes": 132, "agregados_vigentes": true
+
+Contenedor recreado en down/up: True
+PERSISTENCIA: datos, marcador, huellas, configuración y acceso del ETL iguales tras stop/start, restart y down/up

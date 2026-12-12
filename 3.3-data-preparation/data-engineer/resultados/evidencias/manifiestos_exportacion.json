@@ -1,0 +1,3422 @@
+{
+ "descripcion": "Manifiestos de las exportaciones entregadas al equipo (rutas relativas a la carpeta datos/ del paquete Data_Engineering_Grupo_3.zip). Permiten comprobar los archivos sin incluir los datasets.",
+ "paquete": {
+  "archivo": "Data_Engineering_Grupo_3.zip",
+  "bytes": 8109472073,
+  "archivos": 579,
+  "sha256": "ab658201146bfddf6b5376ea4a5da56d4b729073a21566793cfeee0daacb9a5e"
+ },
+ "descriptivo": [
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=01/parte_201101.parquet",
+   "periodo": 201101,
+   "filas": 494400,
+   "bytes": 24330757,
+   "sha256": "caa50a6536a4c64b934d1e1605d066dddbb533e221e09b2500d58dacbf35b0f7",
+   "huella_dependencias": "60e157a08da534369d84138c0adaa6099260699bf9b53fcb5d77310df76aa036"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=02/parte_201102.parquet",
+   "periodo": 201102,
+   "filas": 455516,
+   "bytes": 22731995,
+   "sha256": "06081c0d5fadfb12fa787cbc654ca615d7d1e30196e096722fe465ca19ccee89",
+   "huella_dependencias": "abe69bc5b260ed761f4657801a654880a3d573a738ff43a1dfdb58f73882b922"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=03/parte_201103.parquet",
+   "periodo": 201103,
+   "filas": 526687,
+   "bytes": 25508976,
+   "sha256": "b853f695cc5faee0b6fbb24901fc2c812b8deb121d06f818a8babf92d670bf38",
+   "huella_dependencias": "b9c733d62049cb2d7a5d872fc279f6d804b6b7dc1f595cef1bedaa881c84f392"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=04/parte_201104.parquet",
+   "periodo": 201104,
+   "filas": 507024,
+   "bytes": 24809629,
+   "sha256": "92a5a3731d45a5dae696413fe162c01ef7bf0d4471587b7fa4a597fde2043bb6",
+   "huella_dependencias": "93b880432fefdf544553363d96e46dd2c2a9d014aaa4897d7024ed387f78f6b3"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=05/parte_201105.parquet",
+   "periodo": 201105,
+   "filas": 520612,
+   "bytes": 25741059,
+   "sha256": "f08772b430eacbfa4008ca7bebe12b322c69394aeb2e082cc0632c981b258269",
+   "huella_dependencias": "eaa24b79c648a9d04301a9fde098b9c7cf08c52eb5a61a99b5d0ada8a052956e"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=06/parte_201106.parquet",
+   "periodo": 201106,
+   "filas": 528588,
+   "bytes": 26379749,
+   "sha256": "9b8964b157e2e6af2a4de5e7a3208bd408a7912ff43aa97e5467743330dfaaaa",
+   "huella_dependencias": "422d62cf261181d26a7af4ad84398d99509948bfee520f4ae4bbdbbacf5a7682"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=07/parte_201107.parquet",
+   "periodo": 201107,
+   "filas": 547219,
+   "bytes": 26662590,
+   "sha256": "39563eeb87237a510d1c55bcc011a596f5b5450e96ce0969094c5f40306cbb79",
+   "huella_dependencias": "515c750f003871da9533eeae83924d80d16b77a3df233f8817baebcac2f293ba"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=08/parte_201108.parquet",
+   "periodo": 201108,
+   "filas": 541442,
+   "bytes": 26924803,
+   "sha256": "c8adfe00711b412e4be9c33353b90dc908d9046196e9af016cab684226e0ee3c",
+   "huella_dependencias": "ce2c9495d62ee5032472cffe09518912f01cc34fb0f1dc8f8928cb262d3ea1e9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=09/parte_201109.parquet",
+   "periodo": 201109,
+   "filas": 487468,
+   "bytes": 23996442,
+   "sha256": "73ef0835f8c85a5b9241ad293a49ca32fd8a45b246f044e61832f05eb1c94334",
+   "huella_dependencias": "a539f01336099e892fe9d158855a5ce8c49c1bb542dc42b094360afe90d28162"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=10/parte_201110.parquet",
+   "periodo": 201110,
+   "filas": 504397,
+   "bytes": 24522805,
+   "sha256": "70ffef0d3bdc3d25ad29cfc3eea81b38e728ddd7da18197b5a60d0c00db48fa0",
+   "huella_dependencias": "ea85e5e7e10a1172c228c6704b75a3d1c67dbdf6a1a9247e7e2dfb89738cb1ac"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=11/parte_201111.parquet",
+   "periodo": 201111,
+   "filas": 478040,
+   "bytes": 23773256,
+   "sha256": "acf6ceddd8b9c32f5853dea938863bb3a923f1f292ac8ea9c1df2f6c95808a2c",
+   "huella_dependencias": "a85f61b1aeb4ca2f45677b472d86f79df4d121fff125e3ae69927b8ce82d777c"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2011/mes=12/parte_201112.parquet",
+   "periodo": 201112,
+   "filas": 493888,
+   "bytes": 24427557,
+   "sha256": "9e66a28d305c45d82a2251e60f3a369fa08a5fcaea1a0b20a6e6996fdbf044b2",
+   "huella_dependencias": "f44f4d02eb551ea671e634cbe717af5d24dce39de07350ad97ebc90c20f29b9c"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=01/parte_201201.parquet",
+   "periodo": 201201,
+   "filas": 486133,
+   "bytes": 23766092,
+   "sha256": "8342fe2f8f84d1463ed94d727621995388fbb254e4393e15e92b073dac77757d",
+   "huella_dependencias": "58194e901722674a6cabed907f65d05d6e16e6b83bd3d7d7d02f10ac06f21cf2"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=02/parte_201202.parquet",
+   "periodo": 201202,
+   "filas": 464826,
+   "bytes": 22931765,
+   "sha256": "f4107c0f2e9adf540a5d584fe5318ff03d479b0164bfe65dfe22f95bcebca981",
+   "huella_dependencias": "50ee44efb089c39b09ce7b25afe9db15e12173c800b139d806c1227907f9aa6b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=03/parte_201203.parquet",
+   "periodo": 201203,
+   "filas": 521628,
+   "bytes": 25917479,
+   "sha256": "e6d971eac3590ba4442063ed3c0e167d487752a6d8b643d51cc58ce9420f8b63",
+   "huella_dependencias": "50fd19537bbdcdc0881805198bd5fc3f05bde1695417009b469443ebb167ae0c"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=04/parte_201204.parquet",
+   "periodo": 201204,
+   "filas": 505218,
+   "bytes": 25352410,
+   "sha256": "b3dd65e2b3279b3eeccae41280aa5e39e90fdec8572ac8d708f70c674f7330bc",
+   "huella_dependencias": "854305d4045c0cac5d25300b52297a83ea2d6d43cf82debb029ee16b17a7e959"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=05/parte_201205.parquet",
+   "periodo": 201205,
+   "filas": 518423,
+   "bytes": 26121566,
+   "sha256": "b76694f010b747d6565d629e0813de45b8cf4c168ca1bffdc67e6f36a6ea565e",
+   "huella_dependencias": "74e3cec71773cf12b86def0d4bf6facfc51ca1d17a06bcf2705458c47d065757"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=06/parte_201206.parquet",
+   "periodo": 201206,
+   "filas": 526933,
+   "bytes": 26846260,
+   "sha256": "4cf3abb0e89e903ed78b86d8c4f296bdce8b2c67bce47d56f159f11318820aad",
+   "huella_dependencias": "6891b062d2b5e115be96955b6243c257001b211c1e3342bed5d6fec980f5fbed"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=07/parte_201207.parquet",
+   "periodo": 201207,
+   "filas": 545131,
+   "bytes": 28015587,
+   "sha256": "a5323da1d783af0c4287bf4b23fa31213b504570fd9cafd582d325dacf5419e9",
+   "huella_dependencias": "b52e2c6c457336b7b8aa93aa065b1d6f4da4d617b5157cb353acfc25d278c1df"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=08/parte_201208.parquet",
+   "periodo": 201208,
+   "filas": 540793,
+   "bytes": 27804445,
+   "sha256": "d61f635e7f100b01072cf813cfce943c333bcb4fffc69b2eb5bb08bb6b12bd23",
+   "huella_dependencias": "2de6dcbfa29f25ee23cca147d6488fe250dd4ce6b19ccda87262995936944fc2"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=09/parte_201209.parquet",
+   "periodo": 201209,
+   "filas": 490199,
+   "bytes": 24764607,
+   "sha256": "e201db2087328153a4435c1a5e6e97621a73e8953c91bb9830d858db98369391",
+   "huella_dependencias": "21b2445518004920b516d249a2119df01d6fd3a24d11d618a916683977a0a80b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=10/parte_201210.parquet",
+   "periodo": 201210,
+   "filas": 515254,
+   "bytes": 25949510,
+   "sha256": "cbcaaa91acee2befdf21ce0082d0567b5c5bb0ce1b6d67e913e34be7ea028500",
+   "huella_dependencias": "489f74a7cb30e0e112dc8aa3da12c0becaefe60b8055a833d41e0dc59c815673"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=11/parte_201211.parquet",
+   "periodo": 201211,
+   "filas": 488006,
+   "bytes": 25155022,
+   "sha256": "69729b8953a206b6c91a504c50ba9834673a244957d8cb83e4e807e683d5f577",
+   "huella_dependencias": "0c1dbb9a1c15ac258f39d07b3c95ee91e2212e71c290ca973b4be55daa0fbc65"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2012/mes=12/parte_201212.parquet",
+   "periodo": 201212,
+   "filas": 494218,
+   "bytes": 25690248,
+   "sha256": "4e6753c7781a7f3a920c982c32de374e38477e2354bcc6e596744c54a541552c",
+   "huella_dependencias": "19f22bd852fb5e9ac15d74569cc85b314f93d6774fc92a5ce5ef45d882a617c7"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=01/parte_201301.parquet",
+   "periodo": 201301,
+   "filas": 509519,
+   "bytes": 25940549,
+   "sha256": "9b9fb7e72a82cd2f68b6f8e7c4763aa7430ddeb127cf96fb88d8db7a7dd32a8c",
+   "huella_dependencias": "c06620edd48d1bcefa5c72367fe1389b6d636820999d704cd297daeafc5cd27b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=02/parte_201302.parquet",
+   "periodo": 201302,
+   "filas": 469746,
+   "bytes": 24245824,
+   "sha256": "b8aaa9ef4f9eb3ffbb0f0cb97a8cb472a2a37ec80d94e8206c7e40ccebe4a207",
+   "huella_dependencias": "e2a8bea830d895d9c1fb04f6186cbd6c6fd1a6a535e08f04b09604055e4c11bb"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=03/parte_201303.parquet",
+   "periodo": 201303,
+   "filas": 552312,
+   "bytes": 28213835,
+   "sha256": "4e1e40e6688409f4ab9948ab875b6e82b35e9faa3f83be7dcb07eec1f7dba9cc",
+   "huella_dependencias": "b63307cdba2fa58925135197e9a4dafca0810978a412b35e1c988a5b19dfc5f1"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=04/parte_201304.parquet",
+   "periodo": 201304,
+   "filas": 536393,
+   "bytes": 27458401,
+   "sha256": "2114c8cff8961ba760b02347a74c846fa05d2151db7a85eea8c23cf79353e5d3",
+   "huella_dependencias": "9cd916132889ceead1ff11112f4153549f689f2fb3107f6b9bbaf4f5c0f68269"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=05/parte_201305.parquet",
+   "periodo": 201305,
+   "filas": 548642,
+   "bytes": 28155678,
+   "sha256": "74120fe01d4a429a9e159a9934acf6f4050caa5dd547efebcc086b226a6bd0c5",
+   "huella_dependencias": "e9f9c4ff4f823a3a3526989278a76b1a204a0f54e944a5e719ca87797960cf12"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=06/parte_201306.parquet",
+   "periodo": 201306,
+   "filas": 552141,
+   "bytes": 29076649,
+   "sha256": "88e078fa0d0083512d056467e53eb6bc8d444c098155011d0e72134ad1761cce",
+   "huella_dependencias": "f3f5b01e723ab101567b0cba67cac9ad00c030f41af6e36ebe6f3dbefe2b7880"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=07/parte_201307.parquet",
+   "periodo": 201307,
+   "filas": 571623,
+   "bytes": 29936693,
+   "sha256": "597944b4605cacc469510e27842272753d90fcc0d0966cfc06c2d14995bc1d65",
+   "huella_dependencias": "ab92d84cdcf8010524f676a90c14626574d13aa89efbe8a860704b639cff0cd8"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=08/parte_201308.parquet",
+   "periodo": 201308,
+   "filas": 562921,
+   "bytes": 29250426,
+   "sha256": "7d08ea5823e2c6ac8999592f06222fb9311897c7b2603c7c6f9894417a7bb124",
+   "huella_dependencias": "709682c7abf1b09eef127d01042e42d038520e0f1fa690363f1b14e34f666ec3"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=09/parte_201309.parquet",
+   "periodo": 201309,
+   "filas": 510806,
+   "bytes": 25774047,
+   "sha256": "3fb4004295362f062764f73a1d2c879891d0070dcdfa6c2ad6a2d92f9c42ae3e",
+   "huella_dependencias": "aff8ea7fe9b96143751a658acf1e1ad418c7cbb66fd9ffb7cf6a101ff379f9e0"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=10/parte_201310.parquet",
+   "periodo": 201310,
+   "filas": 535344,
+   "bytes": 26614869,
+   "sha256": "faeb874af76a4aa7f7d60fd665b8b829694482065f670e974f20117de8db5104",
+   "huella_dependencias": "7b225346b4d4435f849d9717d9b6e30bc65b5a1d8cb3864261dcbecc832c63fd"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=11/parte_201311.parquet",
+   "periodo": 201311,
+   "filas": 503296,
+   "bytes": 25557475,
+   "sha256": "9f4fc5f29d9f88760d613f9288a776c5e16978597a12fd721cbe0bc2592b9bac",
+   "huella_dependencias": "2f023d9b1310728babc18bce9e61afd0da64b82355d002907b740e13179b3302"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2013/mes=12/parte_201312.parquet",
+   "periodo": 201312,
+   "filas": 516739,
+   "bytes": 27466843,
+   "sha256": "2d7473fc314903baf5ba6e343c65d17b80eaf2e7fd5a8980af5b29ed848aa588",
+   "huella_dependencias": "db388c0396aca1e63e9731854643ee0b1a126be1f22c9ddc7fda16eb0ec532bf"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=01/parte_201401.parquet",
+   "periodo": 201401,
+   "filas": 471949,
+   "bytes": 24679055,
+   "sha256": "d7e7a3bcbc31b7d7e58c0ac52d399432cafd589987203361004184aa30beaa45",
+   "huella_dependencias": "b7ea95366746da4069444ad72dfc9ab55b452f1cc02fb1dff0afd2f394025e50"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=02/parte_201402.parquet",
+   "periodo": 201402,
+   "filas": 430602,
+   "bytes": 22675916,
+   "sha256": "df577dfe02689d2e4eb9b2285630d8d69a41e6ebda1f4bb8313e3c5002eb0dc5",
+   "huella_dependencias": "5bc75499552d8b749cf4fd485dbefa29f4200cd1cd550d2ffb1c6e905ad931ad"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=03/parte_201403.parquet",
+   "periodo": 201403,
+   "filas": 503758,
+   "bytes": 25924418,
+   "sha256": "c96887eee700526a6c2e3b4fa460add83750a2865f93c0b83432d7a504e772f8",
+   "huella_dependencias": "980b08581dbcf39bdd9faf881e8784eea42eb0d51d36da44c21e3a97ac2877e1"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=04/parte_201404.parquet",
+   "periodo": 201404,
+   "filas": 483499,
+   "bytes": 24721424,
+   "sha256": "3374dc036b1535ae96b8bee1e589d9a36dd328c0cdfbc85101f4afe407ccecf8",
+   "huella_dependencias": "8759d8a70501b00c91fa9f407a788a7e011d713b72d0867737de350ac9a056f2"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=05/parte_201405.parquet",
+   "periodo": 201405,
+   "filas": 499278,
+   "bytes": 25942583,
+   "sha256": "35790f3dfd6082b1fff3b08cba455068fca434283156c1feaf6e528ca55e8bb8",
+   "huella_dependencias": "4682ec8b26150782bc81093e5a571aef1028b6b9f6e26c6dd2aceb08968e7994"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=06/parte_201406.parquet",
+   "periodo": 201406,
+   "filas": 502617,
+   "bytes": 25984933,
+   "sha256": "bd67bc1ad40ef0396fd6582ac38d4984f107cdd265e86ae823eb1d88763e65e3",
+   "huella_dependencias": "bb08ee86266161079468f74e03c1b1b26c2a94ab4662fe14da0e9f67129c8b24"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=07/parte_201407.parquet",
+   "periodo": 201407,
+   "filas": 520880,
+   "bytes": 26917874,
+   "sha256": "251500c82f291b586de45243d6a63bc1b8e4fcbb680094971c0bc03b868fbf26",
+   "huella_dependencias": "e94dbb020bc7d77431b1bdf367915c05c8ccbac028c12b3444ab6e2364f5fef7"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=08/parte_201408.parquet",
+   "periodo": 201408,
+   "filas": 507491,
+   "bytes": 26123492,
+   "sha256": "67f68b001807e5f0a48f4bee772a74903bf79385981ed04585fc5a6084ab70b1",
+   "huella_dependencias": "2b6936ec881060875ec2583b1d4f41b972c3e9b76c4b5d048be32491187e96b9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=09/parte_201409.parquet",
+   "periodo": 201409,
+   "filas": 469489,
+   "bytes": 23829974,
+   "sha256": "dccdbd2276d6685eedcfd9c9e2d5c2ce2ea49cdb61d16bda8c1def71c56e19ad",
+   "huella_dependencias": "cfbbba659b8c558d77383e11904ff5f8f466f2d153d0309c8e98d297f8e4e0b6"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=10/parte_201410.parquet",
+   "periodo": 201410,
+   "filas": 491011,
+   "bytes": 24890913,
+   "sha256": "1a0c06ad1c38001715a111f206a3420a2933fdea49d92b195ea0b7e7ad05000e",
+   "huella_dependencias": "95c17a3d5c23f5ffd19c57d4962fef8f92bbd9f9473c94d6a6a349650ee953de"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=11/parte_201411.parquet",
+   "periodo": 201411,
+   "filas": 462054,
+   "bytes": 24189507,
+   "sha256": "b3ae2277b42946e989b4be6dee3a518a919e0e43b02140e31b6215e9afccf081",
+   "huella_dependencias": "67b2bf2784ef92584f3e535598c8bc650d79164075a84a414ff58a5ca010c199"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2014/mes=12/parte_201412.parquet",
+   "periodo": 201412,
+   "filas": 477183,
+   "bytes": 25284890,
+   "sha256": "6526efab667854d87ac09e01de228035ffd86271af5ca2b7eff2d464efbef113",
+   "huella_dependencias": "d8f9269fe760b29ac2a1e900334528a9d4a9e2157d41295e08257e5da5180967"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=01/parte_201501.parquet",
+   "periodo": 201501,
+   "filas": 469968,
+   "bytes": 24552549,
+   "sha256": "7cc7894c6b9e3306574e671b584131efea5dfa7be96333b5dfc66cc9a97fe1b1",
+   "huella_dependencias": "dacbad96cd82158aaf2caff6e96ff1e881d05cb1fa8815a17f51c9c41c8e14a9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=02/parte_201502.parquet",
+   "periodo": 201502,
+   "filas": 429191,
+   "bytes": 22652806,
+   "sha256": "df1429f448f52a64f328816a1bf259d61e7e0a2055a2d4ed694001f21e45bb47",
+   "huella_dependencias": "e86b7c25cdd1747265fd28821b84d4ee4c9eee2685701f8d79e5270a5167846e"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=03/parte_201503.parquet",
+   "periodo": 201503,
+   "filas": 504312,
+   "bytes": 26180904,
+   "sha256": "d8655a57beccf35cffa5390c2e12cb5a8a0a35f70518778b7d0a396923405c94",
+   "huella_dependencias": "1034c1ae1f1d11901b51d161c6f3435c58947c1a1c987a5a72a9fc5b7df7d87e"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=04/parte_201504.parquet",
+   "periodo": 201504,
+   "filas": 485151,
+   "bytes": 24744261,
+   "sha256": "eb11009a7cfb04e1b43a2c3ab5152cc2f308736f65cbee7ffb0eecc1016f1b04",
+   "huella_dependencias": "3af705db62a5c349838dffe9d7ea9b30f9e207a45e5ddb3f0954df2ba1204a18"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=05/parte_201505.parquet",
+   "periodo": 201505,
+   "filas": 496993,
+   "bytes": 25393091,
+   "sha256": "2a3ad1a316c9f3a21409587e0ff951d12019730c2da5c4a4ae30aa0c8d728310",
+   "huella_dependencias": "48ea24f9ad1e022d80560920f25cc50566a246f70c311c16a59256b172f24ada"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=06/parte_201506.parquet",
+   "periodo": 201506,
+   "filas": 503897,
+   "bytes": 26615295,
+   "sha256": "5131b2d27525c281791f6401675b13406b2da1694ee6c3fb8209fce146efc039",
+   "huella_dependencias": "e61c6cd2818c7920da2cc40a655d4620f0c7d80315e27b34d491a25f2b2bca33"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=07/parte_201507.parquet",
+   "periodo": 201507,
+   "filas": 520718,
+   "bytes": 26953367,
+   "sha256": "7281693f46fe0797a3e8ffe24102c65b7de69cb1598b83d7969c994f6468a056",
+   "huella_dependencias": "c880c389b6fa1af0874778f831105d5444628c48b46347321ffdc463e65b9482"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=08/parte_201508.parquet",
+   "periodo": 201508,
+   "filas": 510536,
+   "bytes": 26310488,
+   "sha256": "f72b467c517563a8a1cd47b24aba94e96a7004b2e8f6c206285a7d9c1110e426",
+   "huella_dependencias": "c11fc9312703950b8ff9ffcb39f5d04589aceb27d3ac7a6d5a273ba8659d08fb"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=09/parte_201509.parquet",
+   "periodo": 201509,
+   "filas": 464946,
+   "bytes": 23687237,
+   "sha256": "dd1437149df052a364994c304381b222f05ab8bc9b85b64b0ef884d6d6c76e69",
+   "huella_dependencias": "adf752e4095a009e1583556a6fd400e107795cc49ef4894cc19407ffd80bbc8b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=10/parte_201510.parquet",
+   "periodo": 201510,
+   "filas": 486165,
+   "bytes": 24820294,
+   "sha256": "759ef1d3ffb91c7d7bf8698c637bf772c5b344d7a181f5292cf718c0fcd5585c",
+   "huella_dependencias": "f7b2559bca069d4bab55dce92b335a8c66ef68a6c578cf9db73f060944fc7645"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=11/parte_201511.parquet",
+   "periodo": 201511,
+   "filas": 467972,
+   "bytes": 24413452,
+   "sha256": "ae058cf4c944e2ee7ab6d9aebb04cf1d820377a69446063e3782f87d312b81ae",
+   "huella_dependencias": "c77dd096c5b599e81efa974c31f6bb18a922699e0fcda63fb96a5ce273939436"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2015/mes=12/parte_201512.parquet",
+   "periodo": 201512,
+   "filas": 479230,
+   "bytes": 25272695,
+   "sha256": "31144c2026f26bc71052b805493cd34c70303c8e1307f32a35abd51632e93830",
+   "huella_dependencias": "751cccdbc8cf46225ce442f416b4ac6f2d5b5d32bd8c23dbb84db9f1a2da6672"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=01/parte_201601.parquet",
+   "periodo": 201601,
+   "filas": 445827,
+   "bytes": 23445356,
+   "sha256": "3dc51ffe82f1f1f459d83a570559b36121a2b5acf34b702cf2e30bf3c52da0ab",
+   "huella_dependencias": "b1034c19fd6b7479662eb2d39d18a03eae4f31bb60a62931563c1a991d29ea51"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=02/parte_201602.parquet",
+   "periodo": 201602,
+   "filas": 423889,
+   "bytes": 22170890,
+   "sha256": "0b5399d3b1e5b76c64832c0a342b21acefa789c1fdfe2be5dcd8c230ab67c8a3",
+   "huella_dependencias": "997b4a3bd69a428dac856fc190c48b2ac72803c65d45b84c097fa4649a77e613"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=03/parte_201603.parquet",
+   "periodo": 201603,
+   "filas": 479122,
+   "bytes": 24755920,
+   "sha256": "151901d327faf3a8ded3f9701873b0917f4ed3ba24f641d73fec74dc24a98da8",
+   "huella_dependencias": "973a0335d23a9b02da03bb23a18cbf2a7e5e5b37c46953343dbdf6b3607f049e"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=04/parte_201604.parquet",
+   "periodo": 201604,
+   "filas": 461630,
+   "bytes": 24120064,
+   "sha256": "b19dd33d08cd35a5d45f78c502763afb47d183182931de2adff85787a10c694b",
+   "huella_dependencias": "4853e6f72c1f99652347997d5faf59a01bed37307d3e647847ec99630ed4483f"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=05/parte_201605.parquet",
+   "periodo": 201605,
+   "filas": 479358,
+   "bytes": 24372024,
+   "sha256": "becbafb0f467a8ab5735d11698c25837487cd31a429151f7ff2b06f7dc65af89",
+   "huella_dependencias": "93b7a1c7ca0d8fdde9955c70a1d693d9cd08437abf10dc47bf34ff3e4b3b2928"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=06/parte_201606.parquet",
+   "periodo": 201606,
+   "filas": 487637,
+   "bytes": 25500140,
+   "sha256": "a9ccf9f8a8d618735920513b649255bd92cbae8389f8421534cc3ee479d15d6f",
+   "huella_dependencias": "fbb5fd061ce5200bbc104d61d8994b737248a64e5712a87b806bafec6f48b9be"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=07/parte_201607.parquet",
+   "periodo": 201607,
+   "filas": 502457,
+   "bytes": 26823623,
+   "sha256": "f4458ba23e8511ac0e991bcee8ddd0da07b7e7d3ec93f5c7ca6227b2ce8b3ade",
+   "huella_dependencias": "033f2636dd266f800776c4a83ed1885dae92156e0a8e78ae918c1f45ad7d4986"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=08/parte_201608.parquet",
+   "periodo": 201608,
+   "filas": 498347,
+   "bytes": 26645253,
+   "sha256": "b5815291ca17959238704d042c55c2454328e0b1da235698cdca6977602204c5",
+   "huella_dependencias": "4b21531c8fbc9dca0e8b8ef2bd560e1517d75dd6b1b5fd54e3206b74565b5042"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=09/parte_201609.parquet",
+   "periodo": 201609,
+   "filas": 454878,
+   "bytes": 23663321,
+   "sha256": "72f58378617ba70dd0c0330f395bd0d78ded2ec9a76657fb805201991d84e28b",
+   "huella_dependencias": "5f3ce497ca910e66204f1ef8b318644da739031cbb613bb9681896f99215bc0d"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=10/parte_201610.parquet",
+   "periodo": 201610,
+   "filas": 472626,
+   "bytes": 24595703,
+   "sha256": "d773d69009feb0257861a727f5cccb625fd91cda696e66ca9864d9ea58061eef",
+   "huella_dependencias": "bebb669bc171f09b6181f8fcb4e5e24923ec352cbe2d24900ff2e90f120fbaaa"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=11/parte_201611.parquet",
+   "periodo": 201611,
+   "filas": 450938,
+   "bytes": 23883988,
+   "sha256": "5187fb69759de6a1ffe4f4e2b178915b5c6c0172ccf1b5fd377654710ae4fc53",
+   "huella_dependencias": "742c6582b07ef15cf60420c9e29478a863659808901962c38109937d88cf6035"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2016/mes=12/parte_201612.parquet",
+   "periodo": 201612,
+   "filas": 460949,
+   "bytes": 24253146,
+   "sha256": "f654789ef3ad96c199e68d67247f11df07801e700d254a4a8e4f280f14dbeea8",
+   "huella_dependencias": "0b7174e0526079107427765bbe998efc3fa9d16649c8bef920adaabfbe84313a"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=01/parte_201701.parquet",
+   "periodo": 201701,
+   "filas": 450017,
+   "bytes": 24613342,
+   "sha256": "1747baf9b430ba9367bd3a717427f9cd11d71ea1cd29617b7c9f8f2905891d4d",
+   "huella_dependencias": "29f22683f5f8e2c99de5eb633fc8165a1abe59e7ac7aabce37cd1f5a63047e37"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=02/parte_201702.parquet",
+   "periodo": 201702,
+   "filas": 410517,
+   "bytes": 21063253,
+   "sha256": "b8917bcbbb4bdddf9106c223df497db3fc6f2b528f0e4fa3976e469df61e578b",
+   "huella_dependencias": "5c58f3969e0da0ce343b16d9e191e454241a0b4d77825c2cf43d6d1b7b780ff7"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=03/parte_201703.parquet",
+   "periodo": 201703,
+   "filas": 488597,
+   "bytes": 25380055,
+   "sha256": "0df0951d7e2d73c9d0822defccd0b7e3d766566755a1e4f72268e0873bca475d",
+   "huella_dependencias": "f63f2e3aa5916f42bcc86eff3549167ddb6c5011722c16769eab9cff9b5bda28"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=04/parte_201704.parquet",
+   "periodo": 201704,
+   "filas": 468329,
+   "bytes": 24248690,
+   "sha256": "7b9c7021efa647af1941d40531d5e5f213aad233f2bcb4146e2c7c78d1af4af9",
+   "huella_dependencias": "14920b8d66dabb605ae40d98e41c55e5bc6d1ef9f2494e764863c87f3cd8d9d8"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=05/parte_201705.parquet",
+   "periodo": 201705,
+   "filas": 486483,
+   "bytes": 24779368,
+   "sha256": "8c81eee099fd588a892f212b0615d16f26d5b936049dba9f9fa65593b904034b",
+   "huella_dependencias": "25fc47319c1d1038e962dc22c62a39824e86135ce67b2e42f704b499b0fe7e48"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=06/parte_201706.parquet",
+   "periodo": 201706,
+   "filas": 494266,
+   "bytes": 25967791,
+   "sha256": "374bb64ce24e1bc5af64e65dc70fe0ec6530873b8159ceb4f4954ea0f42c87b6",
+   "huella_dependencias": "ee78b18eed089b88e5fdc085591246f45f858d40b3fb645a5e7b085273a342d3"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=07/parte_201707.parquet",
+   "periodo": 201707,
+   "filas": 509070,
+   "bytes": 25917814,
+   "sha256": "2ed75a6a1d395501a233facdf61e83ea98190b6fa757b75ecc06d408ead3ae5c",
+   "huella_dependencias": "51dcaba59b109379201e925087926771b23c8a95cc54a96df0fb85a9e894e391"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=08/parte_201708.parquet",
+   "periodo": 201708,
+   "filas": 510451,
+   "bytes": 26920503,
+   "sha256": "fa54b50e995c63c9bd7633e0df600fa3977ed2e95f96ab90f63d10581f69fb02",
+   "huella_dependencias": "f3b72d3161ee927907a8d967fbc682953e60e5983c5646124292397511fec1d6"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=09/parte_201709.parquet",
+   "periodo": 201709,
+   "filas": 458727,
+   "bytes": 23589980,
+   "sha256": "914ba1ba8685d2ab70b951c057cd4be1e7de5a0504d8a8440bc5a379aa4e9b1a",
+   "huella_dependencias": "80e4b50e8a123276d6841c545d64db0b74801e1b084a67cc058a5f3cb901b6ef"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=10/parte_201710.parquet",
+   "periodo": 201710,
+   "filas": 479797,
+   "bytes": 24135221,
+   "sha256": "69bcdfb426dde157ddf58954797bcb86104d990555d252a3841d3895cdf515e7",
+   "huella_dependencias": "25d0574b4c6ab9242e96b6a9e1bebe35e2a820edcd1142fd3c6aa9225d572573"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=11/parte_201711.parquet",
+   "periodo": 201711,
+   "filas": 454162,
+   "bytes": 23255379,
+   "sha256": "9b4f693a7cb112f3e06215f9426abc9baa8a9427bb55b195ddafa5fd6574ab7d",
+   "huella_dependencias": "b12952185890eb1b2bfa5d8df2003710c76f5829741a819a259d4cb856188dfb"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2017/mes=12/parte_201712.parquet",
+   "periodo": 201712,
+   "filas": 464205,
+   "bytes": 24393928,
+   "sha256": "e588721373f6a05217cd3d746ec54d87d437560ed82f82d6d110cd92f4933998",
+   "huella_dependencias": "598dc5d623e743f3fc558608903b3bd071b6fe8d026350427596fe20b70c0a0f"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=01/parte_201801.parquet",
+   "periodo": 201801,
+   "filas": 570138,
+   "bytes": 30770881,
+   "sha256": "16b8ec21d56c1444051c4f10a776ea4cb08bfd59862e3d1786d1dc90aef265ba",
+   "huella_dependencias": "fc35deb04d2103f45c1726940cb051a589fd8ba5f967b817fc29b7c93e7f55ee"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=02/parte_201802.parquet",
+   "periodo": 201802,
+   "filas": 520769,
+   "bytes": 27934313,
+   "sha256": "1137c4731bbb4713e1a4fc1f16e6a1949f98239a0bff079bda231a0640c17e10",
+   "huella_dependencias": "1c4efeeb14bd8062625784e582d403ab8e4f29e7c134db26303d6ea0868801b9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=03/parte_201803.parquet",
+   "periodo": 201803,
+   "filas": 612034,
+   "bytes": 32287302,
+   "sha256": "45f11fcf8777ca944c8cba9b6d0cfebca378c71a494e59397de88eadc88fd949",
+   "huella_dependencias": "2ee46dd371434441ab5fb0cd2ce03403e8114fb8c439c2180221f0714ad57d61"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=04/parte_201804.parquet",
+   "periodo": 201804,
+   "filas": 596078,
+   "bytes": 32382544,
+   "sha256": "7e6512f690620d9f8188d077719a7d5ea9cdadacd9d597322ab83b64b3b366e6",
+   "huella_dependencias": "c5f3c21be8651ad7283f24c02bb11014c385c6fcc11e1cf8ba8aa17de55d4051"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=05/parte_201805.parquet",
+   "periodo": 201805,
+   "filas": 616573,
+   "bytes": 33102259,
+   "sha256": "55b9e435e64c4a41076c4066a20c7df578fd7007e27f6fb21195726265358b36",
+   "huella_dependencias": "f04c80e3e0dfc05bbcf76242951691b050ba4ad4c5f5126b81feebb00e3022c1"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=06/parte_201806.parquet",
+   "periodo": 201806,
+   "filas": 626217,
+   "bytes": 34312921,
+   "sha256": "262a33089ae925729c13e373fce321ace16428b6218595c93040eb7cf43d240c",
+   "huella_dependencias": "0e088ebc94c34760b1b777b09a0da71c50803aa5c44a75e1feb1b20f7b0bad02"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=07/parte_201807.parquet",
+   "periodo": 201807,
+   "filas": 645317,
+   "bytes": 34809972,
+   "sha256": "1e62347aaf782e9f3e76fd5c930867951b76bb61d4f2deb796036f1b7faa22a9",
+   "huella_dependencias": "d8e031366e54cb4c1bd92a92b6282001b8387c9e54784c7cae4e3a0e2542a0f9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=08/parte_201808.parquet",
+   "periodo": 201808,
+   "filas": 637103,
+   "bytes": 34708395,
+   "sha256": "083dced85e66a34611e110544da58b8dd2742e6edc250b97506c3ed4f073cd6c",
+   "huella_dependencias": "3d2518af55a864b4348914fbdda5c71b0114e75d0e1850dc5a4b44c6533df3b5"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=09/parte_201809.parquet",
+   "periodo": 201809,
+   "filas": 585765,
+   "bytes": 31417857,
+   "sha256": "bd6b4345596269d2854d5b5ca176a100083e1c68a6c742074ba61de9e1fbb1b8",
+   "huella_dependencias": "a81725bc5bb7a4298593160af5bc802291419eeb5d354d7659282534234cc9bd"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=10/parte_201810.parquet",
+   "periodo": 201810,
+   "filas": 616128,
+   "bytes": 33147062,
+   "sha256": "b9bf8917b28056133ffc4560aefe121471bddbd296c95d9b0f6eacb792f5d27b",
+   "huella_dependencias": "edb93504375e82750c279243fbe005a7684543f1a5cbed8549538b718a87bc14"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=11/parte_201811.parquet",
+   "periodo": 201811,
+   "filas": 586231,
+   "bytes": 31747367,
+   "sha256": "4e10a142467c4ee4e0c785dbc4006cbd2fc118976c6032411c29006999eee370",
+   "huella_dependencias": "b9da97401c098f6ea496f0160c2735979000a6d124348c0d19825f69f894f525"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2018/mes=12/parte_201812.parquet",
+   "periodo": 201812,
+   "filas": 593842,
+   "bytes": 32215681,
+   "sha256": "0cdabbc513846a8b4049fa83533436c14ad499f8095d66b643500b4ffd4241c9",
+   "huella_dependencias": "6c8bcb7946383a653f26efaca5a814f1e3010bd39c809d322d051099cd819c35"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=01/parte_201901.parquet",
+   "periodo": 201901,
+   "filas": 583985,
+   "bytes": 30360973,
+   "sha256": "6839d97ccc5455dcd7bfa49c613aef712ec3b808fde49d1edea080deeda5ec39",
+   "huella_dependencias": "6534cf15fe1c7e6a28825e8103d417d276fefe8daadceb9b461d9f2bef3908d5"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=02/parte_201902.parquet",
+   "periodo": 201902,
+   "filas": 533175,
+   "bytes": 28116487,
+   "sha256": "c097cf0ad59be5fad1977dd9a3a468d800355c37155031c5a9ccf28a4f4670cc",
+   "huella_dependencias": "c13199e4f2e898327bb2c20b83b803d31eaa8ce49db38b24600d06bf28cbf641"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=03/parte_201903.parquet",
+   "periodo": 201903,
+   "filas": 632074,
+   "bytes": 32825650,
+   "sha256": "609c0e5c02a3f40566d6a72b5f4f4699ace3b24f5fc780df66692d82b3121211",
+   "huella_dependencias": "ca89010f5408728a05da26c6fdaa5910efac2290d5b5ab529fde78d310adac6b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=04/parte_201904.parquet",
+   "periodo": 201904,
+   "filas": 612023,
+   "bytes": 31786810,
+   "sha256": "2594335c66f897e109ddd66fe43662f4a11b714fb0c8e2566a87060b9b1f8c24",
+   "huella_dependencias": "0a11bdc15a9cdef6635de5ebecd2950d7369ecbb287f4f39df63ad79ac36eb92"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=05/parte_201905.parquet",
+   "periodo": 201905,
+   "filas": 636390,
+   "bytes": 33324116,
+   "sha256": "e4396a9a799c31f0764330d0cf3849ec1eba6f796667dfe106d17a269585838d",
+   "huella_dependencias": "c958aa4c7389842ccfcd3b8e88a77ba7c7d1053a0fdfa030a82a42681fb60904"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=06/parte_201906.parquet",
+   "periodo": 201906,
+   "filas": 636691,
+   "bytes": 34130130,
+   "sha256": "4ca592e5f12d883375b2f6df4914fb602d13d4d0d7f1fc78adb3bf2c6c7c3d37",
+   "huella_dependencias": "2d3fbda85d6c72598144da26a7850ee7ad15f4650f7d1f1d5afa15c766e55f6e"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=07/parte_201907.parquet",
+   "periodo": 201907,
+   "filas": 659029,
+   "bytes": 34330520,
+   "sha256": "dc22bfd0edb44143f26774e5fb50c7d7f9beb1dea04a4057d0d269ec8b64ef25",
+   "huella_dependencias": "aa7d6963b52f18f7b927418084199dc7ec498cbfb170249d538d247eede0d00b"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=08/parte_201908.parquet",
+   "periodo": 201908,
+   "filas": 658461,
+   "bytes": 34758691,
+   "sha256": "95995cd632c21e2cdf4a2d966cf1cfb023e9a3c1f1f968f3bbb7e06e07f73dc4",
+   "huella_dependencias": "76adeadf4f859b3adb4c47d238459fdb998b758b99550a172f3776101369fc02"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=09/parte_201909.parquet",
+   "periodo": 201909,
+   "filas": 605979,
+   "bytes": 31522826,
+   "sha256": "4b2ba82b783e63b9e075478a3eb1f5a2a4f2c5f79891e0d7cd128d51bd3fc54e",
+   "huella_dependencias": "8fcd6eb36d50c0a334acbdcc416e8598cb9fee90708028c2a3a870fed8bf8ea6"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=10/parte_201910.parquet",
+   "periodo": 201910,
+   "filas": 636014,
+   "bytes": 33496223,
+   "sha256": "ba66498c60c17f2fb9e3fe25638a625f821b38a0ebae8e823ed49b1499b77a2f",
+   "huella_dependencias": "492b645d35ab5116fe3cd07d6ca60cd6f8595683373940e3720e4d189b50b551"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=11/parte_201911.parquet",
+   "periodo": 201911,
+   "filas": 602453,
+   "bytes": 31842736,
+   "sha256": "ce38f063c5b22bc0ec0c0267abdf2b9e545770087c8f19649d813b7ec51acb3f",
+   "huella_dependencias": "73ad9e10afa5fdf37547e29906eeb6b3a7d5ad4e509826f9d7e16b90b9f0e0ea"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2019/mes=12/parte_201912.parquet",
+   "periodo": 201912,
+   "filas": 625763,
+   "bytes": 35477767,
+   "sha256": "98d1c904f97a664afaa093fb5a0712cb68f745dbe75b9b292c08392d351672bf",
+   "huella_dependencias": "fd07541642cd517dedc981daeece2151527641454a433c24bffbef5901c6e7fa"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=01/parte_202001.parquet",
+   "periodo": 202001,
+   "filas": 607346,
+   "bytes": 32400962,
+   "sha256": "0c08e6d4031d546bdbc513daec9f2b4cd394aa9afba0c19d04c9b3c88c0ba375",
+   "huella_dependencias": "ad6e6a4c056224a7b0f2c90da780105343e6f3c2071e88c6064af2df333fec47"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=02/parte_202002.parquet",
+   "periodo": 202002,
+   "filas": 574268,
+   "bytes": 30051518,
+   "sha256": "75b8b260b1a0802d7395339b0338a754edb74c259c50f18969947439a5681c36",
+   "huella_dependencias": "142205cae605adcaf8cd5b08799a77ecc3644ba30e35092a610d7bcb875e101f"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=03/parte_202003.parquet",
+   "periodo": 202003,
+   "filas": 648229,
+   "bytes": 32309993,
+   "sha256": "ca964c99056b32ec6f1ee7ecb497a360ab0226f4859322d928f4bbab2229095f",
+   "huella_dependencias": "f9253b36720695d0b6938d318857ce95ac19f591661c32bc87d1099ebcaa64b8"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=04/parte_202004.parquet",
+   "periodo": 202004,
+   "filas": 313382,
+   "bytes": 14262554,
+   "sha256": "daec3bfd106a75da098709ded8f6f294f9b4f4e14c4184f91bed319150191e18",
+   "huella_dependencias": "26bffe8516cb6e764891b7b736ab47766a44b3eb0dc6d07cda7e60459c6187bc"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=05/parte_202005.parquet",
+   "periodo": 202005,
+   "filas": 180617,
+   "bytes": 8748331,
+   "sha256": "01ea35bf1d4d95981bc8e222daae5552e396dcbd13cfc817c36839514486955c",
+   "huella_dependencias": "a7f4a862cc1fcbc5cc09679a00ba9f0ecf249dc2b2721d1e88be72270d297eae"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=06/parte_202006.parquet",
+   "periodo": 202006,
+   "filas": 223732,
+   "bytes": 11108989,
+   "sha256": "c60d4353de85994824b2026d18889ba44993578fb47dfaf5cba1c6dbdc3d633c",
+   "huella_dependencias": "3c04cb88fc6cf11d1d1d8c6681a12f8aed9a403b11b4d5d4cfd0ab5dad0ba508"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=07/parte_202007.parquet",
+   "periodo": 202007,
+   "filas": 352888,
+   "bytes": 17431781,
+   "sha256": "35ffa3f1ba8affc4885ce6546529f9c8451bcc83fd514398462fa53275a6f911",
+   "huella_dependencias": "25c29c8738bfed7d716b63035b2ee58ea8ee2a8352b61e9d941b68be0a84de43"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=08/parte_202008.parquet",
+   "periodo": 202008,
+   "filas": 376715,
+   "bytes": 18506370,
+   "sha256": "579c3e4a32854b0c7cce84e293b3903d10d85db20789572895ce2acb74aa784b",
+   "huella_dependencias": "1ae6e7b0385385eaf67faedfff78f200960688bc51ad704768e597fe00d3b777"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=09/parte_202009.parquet",
+   "periodo": 202009,
+   "filas": 323347,
+   "bytes": 15939227,
+   "sha256": "313dd3ea13660baf07693abaffc60c4ab295e55f3526c7404db9b69318a08bf9",
+   "huella_dependencias": "639be198513737a27005b15b4a6d6dc6d6985ff09928b545713498ea272aa24d"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=10/parte_202010.parquet",
+   "periodo": 202010,
+   "filas": 352106,
+   "bytes": 17920229,
+   "sha256": "dbfcdae4caa6b6aa43d2d3533898c440ec3d7e57922f7c5d7ded085f0c2f1254",
+   "huella_dependencias": "1b8ba8f763ebab062db39d0703e492647d95d78db4383280a2320025ddff590a"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=11/parte_202011.parquet",
+   "periodo": 202011,
+   "filas": 364367,
+   "bytes": 19000199,
+   "sha256": "e76fda4c3f309ec5e53574b895f6c50a7652fbefe14095c64fa8f96478c18328",
+   "huella_dependencias": "35903a8450fbe6f980c1b273a46e7c5433bd83964accfb9b3997441873f575bb"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2020/mes=12/parte_202012.parquet",
+   "periodo": 202012,
+   "filas": 371357,
+   "bytes": 19484302,
+   "sha256": "c49d6a1e6ac7a6af7042f0146c409214e2703b4fb2e1d55c8bd04c1382f6b663",
+   "huella_dependencias": "d00b269822fcb700a6b4587b510a94db54c13c87ff33e5a75a5e796535842d60"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=01/parte_202101.parquet",
+   "periodo": 202101,
+   "filas": 361428,
+   "bytes": 18973049,
+   "sha256": "1f2e1def0c55e9a3f8a1f6d8f5b4e2b3ed5f6715d29d141530a5e30e8e2bbe95",
+   "huella_dependencias": "128ab8f7408e851ef263b571f858b894229b0cdc33f781140a02097064fc6fc4"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=02/parte_202102.parquet",
+   "periodo": 202102,
+   "filas": 332468,
+   "bytes": 17480600,
+   "sha256": "e18d0b02b5efa5c6808fcd4222848a8e310dd951da7dd29b0a2a2cdadeba9a1a",
+   "huella_dependencias": "5ab3aef32843f0d0e5ae0d26ecbf6657570603e1113713b4b3bc0b4076eae5b9"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=03/parte_202103.parquet",
+   "periodo": 202103,
+   "filas": 444476,
+   "bytes": 23089222,
+   "sha256": "c6a4aab9d28dd411d53f4b63ced5843eb1b916e6c0c29c13d0d3f7c8da3d48df",
+   "huella_dependencias": "a54c062d7fe9ea29fbf37f977f1ac885090694bed5d1d94f0dfcd65f63a29c27"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=04/parte_202104.parquet",
+   "periodo": 202104,
+   "filas": 450637,
+   "bytes": 22935098,
+   "sha256": "f6512eb528f54f0e7311e9709b3c2b56ba609417512ae68583859708c1458c44",
+   "huella_dependencias": "1486a3157abb56dc35a15a53abc7791c09c478c363e6501c4dfa1244eaa284e1"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=05/parte_202105.parquet",
+   "periodo": 202105,
+   "filas": 495544,
+   "bytes": 24822632,
+   "sha256": "77918559e8ed04e8e965691f4ff81e63c35975ed0ab4c0d3d6d2e34effaa9389",
+   "huella_dependencias": "66c8411ed7eb61048a36d706c93099d4e90f53fe752da2274419ecf46007b67f"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=06/parte_202106.parquet",
+   "periodo": 202106,
+   "filas": 546124,
+   "bytes": 29034088,
+   "sha256": "a152cc1fa60841e430cc2039eef7c3010426ce97977e537273818aa11a404a9b",
+   "huella_dependencias": "58099f87617c32403c36ebfc102820c559b851462f07ecdbfc2a3beefe5286eb"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=07/parte_202107.parquet",
+   "periodo": 202107,
+   "filas": 583258,
+   "bytes": 31344148,
+   "sha256": "0ead95a1eb0f18889b2cff2cda7917d26329bb989c714b75032c349f0ec57019",
+   "huella_dependencias": "d453f2d10beb55d220d63c6488b21711cf1d89e6e932b61114ab074a08ff2c97"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=08/parte_202108.parquet",
+   "periodo": 202108,
+   "filas": 579179,
+   "bytes": 30732453,
+   "sha256": "7f9c41bd1df978c4ec115de5b5563738b8243303da41648e0fc729daf5b094d3",
+   "huella_dependencias": "4d002cbb24e533ce393fb0ffa18a21c94a21a2b5cddc37a39b1248298dd61236"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=09/parte_202109.parquet",
+   "periodo": 202109,
+   "filas": 538051,
+   "bytes": 28130975,
+   "sha256": "f3d2ee6675747dc90b8b6fc79f962f5dcb14d685c16c9947078accc8557a4db2",
+   "huella_dependencias": "d6cca07a12071fc746291629e147826710680446045ed9379707a7b67603677f"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=10/parte_202110.parquet",
+   "periodo": 202110,
+   "filas": 564788,
+   "bytes": 30234859,
+   "sha256": "1e9afa6e44ee640e6391597b240a1992f12003dcadeb6a0ef4e70a519cb31781",
+   "huella_dependencias": "a2ca7f65763d5d03430701f25e11f2e5405383e53454fb6781f6e99489fed3a2"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=11/parte_202111.parquet",
+   "periodo": 202111,
+   "filas": 547559,
+   "bytes": 29432418,
+   "sha256": "234e26f47b6f26e0e64f7bfb06974e670e20520b4d30ee3e08589615c83f14e7",
+   "huella_dependencias": "d7104c34ccadfe83cf43e7d0a27c16102449462c52a492a15a2b62b175e279f3"
+  },
+  {
+   "archivo": "datos/descriptivo/anio=2021/mes=12/parte_202112.parquet",
+   "periodo": 202112,
+   "filas": 551885,
+   "bytes": 30138356,
+   "sha256": "fe050cefd2f554a63fb13cbf0958bd540d5f0a134625e9f9f8d1378aba9a5cce",
+   "huella_dependencias": "797c679af757249113d3f2e67dbee7f70835c508dc1c756d7c98a683fa80c454"
+  }
+ ],
+ "predictivo": [
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201101.parquet",
+   "periodo": 201101,
+   "filas": 494400,
+   "bytes": 15261766,
+   "sha256": "785f8c9166c1ea77138810ff0cb08b138d2f0beb9077b76e2a65691d1a069eff",
+   "huella_dependencias": "4e233b5ea07708189edc9f87102d393b5b224db5a6155577dac5ab5a6d3e79cd"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201102.parquet",
+   "periodo": 201102,
+   "filas": 455516,
+   "bytes": 14338291,
+   "sha256": "203328c786ce8a12fefc887f688bccbbaf310149613390d21dde71e458c524eb",
+   "huella_dependencias": "85d24fb1ef9dc3c9d0d9d5dbfe801356b43a9649c85d4f246389d92e9772c9d1"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201103.parquet",
+   "periodo": 201103,
+   "filas": 526687,
+   "bytes": 15707818,
+   "sha256": "91ad54ae498fc55c267f67b7414d2edfd50b2163aae7bbaa4088313c9cbea429",
+   "huella_dependencias": "245dfa5452308023dce1a9b626dfa936772f134248310e01d1491e774efdfcc2"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201104.parquet",
+   "periodo": 201104,
+   "filas": 507024,
+   "bytes": 15468653,
+   "sha256": "bd67c20d3efa79f84a51b2c0aef2b20b0ec7e6ddf436a34011505e703afc629b",
+   "huella_dependencias": "5676eacce5bc4307ba7290e69a640ddb9c964e87681a9a09d1973c00321bf27a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201105.parquet",
+   "periodo": 201105,
+   "filas": 520612,
+   "bytes": 16085717,
+   "sha256": "9d8cd3d4240f870b7dd302644f0309af283da72b2cd6b00e9c1bc75547f83900",
+   "huella_dependencias": "1842252a8c26fe88dfdcf5a9c07b9e2981a756417ba4c6d5dc0f6a2f713b6827"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201106.parquet",
+   "periodo": 201106,
+   "filas": 528588,
+   "bytes": 16486199,
+   "sha256": "8830c67e5025ae856ba2ff6997327faa4582c823faaff9df745cd4630790d83a",
+   "huella_dependencias": "06f87af8234827b59f57ff72d88c9874955d3ef1a0ba08cd9b35ebde408c53de"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201107.parquet",
+   "periodo": 201107,
+   "filas": 547219,
+   "bytes": 16581085,
+   "sha256": "960d69e77eab3ec6a40bb317d771ff542aa072b8e5434f7b20aee958a63bcf7c",
+   "huella_dependencias": "160ff2367e262f2bf53b89e82f5f4c6e88f4ea23e5e3d0add18a1954e6f2ef11"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201108.parquet",
+   "periodo": 201108,
+   "filas": 541442,
+   "bytes": 16870126,
+   "sha256": "5203e0b335b9eaaa1b1bb17ea19e73cf463555136163a1e4789174a0bf81655a",
+   "huella_dependencias": "497a09db0348de3942f94562f8fb4a70a9faeafa546511a437222f07d11ebfc5"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201109.parquet",
+   "periodo": 201109,
+   "filas": 487468,
+   "bytes": 15075007,
+   "sha256": "8830d716f6a0cc97d412c7c5cc36ab8891d63354b3248839883038c19f9995f4",
+   "huella_dependencias": "cdacca16fcc3831aa9f1f096e2b7f62575bcc26c13356330982681b13b8356fa"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201110.parquet",
+   "periodo": 201110,
+   "filas": 504397,
+   "bytes": 15324383,
+   "sha256": "dd602bfce20f1fd1b32b0cefd98103267f3e58cdb65f571778826964ce192d9b",
+   "huella_dependencias": "8c08f6a4d5d20fd94520970741a4e90561fc3ed0888185cc6c662233dd92c419"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201111.parquet",
+   "periodo": 201111,
+   "filas": 478040,
+   "bytes": 15028256,
+   "sha256": "3e85423ddb3d6ee040745a70f3d4f72fa85554d5578dd434fcdf17fccf7e37a4",
+   "huella_dependencias": "69dfd940f91d8c4d595783bd88bc9c3933ded8a745fcf2525b80361d4ffbc788"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2011/parte_201112.parquet",
+   "periodo": 201112,
+   "filas": 493888,
+   "bytes": 15362531,
+   "sha256": "9df7bc25fa2ba7414196db53aaf7106f3a22372d50951927e508b7010b03856f",
+   "huella_dependencias": "fead84d32a69fe23127d88ee22e551c7c3ffb484c6d2aeafe2ed8e01d955aa90"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201201.parquet",
+   "periodo": 201201,
+   "filas": 486133,
+   "bytes": 14808356,
+   "sha256": "f485c0e58b8367a8315e17f08566a6e126b3da6a09d90ba669660568f0ae75d9",
+   "huella_dependencias": "377091b7d03b5e68bda84f01d013a40f67fc96711a993d6af0c0d00e79a883cf"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201202.parquet",
+   "periodo": 201202,
+   "filas": 464826,
+   "bytes": 14458456,
+   "sha256": "ef6c74c40af1671c41f6f37eff43f7463b9509f9f83eb24f6608218902d43f54",
+   "huella_dependencias": "1e1a833bf359a20f5017cd091bf6b78a324327192e81ef0aec66cc6bf403bc31"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201203.parquet",
+   "periodo": 201203,
+   "filas": 521628,
+   "bytes": 16196713,
+   "sha256": "201e59112b8613dceec9d1ea9d6cb353716f6208c0e349a4d46504cedabb3091",
+   "huella_dependencias": "8bab434dd99d44067740d6b782b612ad9f7284c787be8d5fbcf6a3736530bd1a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201204.parquet",
+   "periodo": 201204,
+   "filas": 505218,
+   "bytes": 16170151,
+   "sha256": "c8c63818d57a5d210536f76378d5c279fbd698a9b03fd26449a1b6b957e40a26",
+   "huella_dependencias": "5ca86dbb52c95472a9fb1eaa28a7ee192ab28c5a5df6e6e5965de01c57a291ec"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201205.parquet",
+   "periodo": 201205,
+   "filas": 518423,
+   "bytes": 16552218,
+   "sha256": "a8e8f8fb0af5ed874083648a9a3e9d294421eec5d21361d88130073cb0cb3e88",
+   "huella_dependencias": "130ff16bfe714abff24fd30d367c3e35f5a2e818b880b8375573b40177b7b7f9"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201206.parquet",
+   "periodo": 201206,
+   "filas": 526933,
+   "bytes": 16925754,
+   "sha256": "334e48b6f16cc4908e8c2f16edf8837d1051d147e2d526bd59ac2d04b29293e4",
+   "huella_dependencias": "cd2d08b2bfd8119743ffe0268942575be5cd39659eac8c05717c30e0351c71a7"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201207.parquet",
+   "periodo": 201207,
+   "filas": 545131,
+   "bytes": 17646273,
+   "sha256": "192afe97a37c517a5b5dc33c8cf2311024008038470a1360746f374229a3e3c7",
+   "huella_dependencias": "2445b818e9dd9fe197dc3575b7e7c3a75cfbfece8ff88b93383dd1e868c38aa2"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201208.parquet",
+   "periodo": 201208,
+   "filas": 540793,
+   "bytes": 17551039,
+   "sha256": "794576908c253a11aa1ee1272465512a71ba83f1010d287c36f4527e2347d96e",
+   "huella_dependencias": "3246d4924ccd2caa6793ade27ffe00002b88fbb94bd017bfd4485a488385f591"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201209.parquet",
+   "periodo": 201209,
+   "filas": 490199,
+   "bytes": 15759026,
+   "sha256": "c572ba1f6cd447649cc9df5167db01e1cf1661e695cc3275be160b6f4dc291a8",
+   "huella_dependencias": "39d8e6dbb10876061e8d4612102173aa1460cc80a0e2409629522fe0b5c21bb5"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201210.parquet",
+   "periodo": 201210,
+   "filas": 515254,
+   "bytes": 16425348,
+   "sha256": "6655bafd9aee95feb7941e24fe683a4408bee975bfe6968df6456d0b973e6ad1",
+   "huella_dependencias": "f175be888343e3bbe5445e28f4b87b8994b21640c62e82ff57a0b37333f1aad2"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201211.parquet",
+   "periodo": 201211,
+   "filas": 488006,
+   "bytes": 16048329,
+   "sha256": "fd2b8d664118fcf8253efc68b5c6eeec05c65cd226c99442b5858c167ba35a51",
+   "huella_dependencias": "7aa86b18135c131e62e5516ebe56dc46a8eb62d77b3f55ac2ed17157fd940b90"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2012/parte_201212.parquet",
+   "periodo": 201212,
+   "filas": 494218,
+   "bytes": 16391960,
+   "sha256": "b3f6861728e8932e9a67f5987572c169852c04bb204a2427c7d033f716d6da8a",
+   "huella_dependencias": "48a6feddfafc6c0e755aebe7c3c5922f7aa9d8bc22ff8c45af2e254c84259bb6"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201301.parquet",
+   "periodo": 201301,
+   "filas": 509519,
+   "bytes": 16454890,
+   "sha256": "a8e0c03b0dfd312dc468d91c7bff5ad4dbd2097cb735b89a3bc4b6aafce7e0a1",
+   "huella_dependencias": "47b9e5bd8e5dd14b83481f468ecee26f39339f3dc1a04ab96c893dd9a841cda7"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201302.parquet",
+   "periodo": 201302,
+   "filas": 469746,
+   "bytes": 15488471,
+   "sha256": "ceda514e910eab5107d29dafec5d612b2e25aef451dee433a40cdd2bac011ddd",
+   "huella_dependencias": "678b9df53a2b1a283c51eea110725e52903d0e6d579cbad55d0dffeed01bff0c"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201303.parquet",
+   "periodo": 201303,
+   "filas": 552312,
+   "bytes": 17830429,
+   "sha256": "5a20f3cd91af3f5302b932860dee8d98d9bf7c2ed5e2967c353a2a10d90886c3",
+   "huella_dependencias": "7a825b3b933c15860d53d85ffb1f4238d98f90fbb9a452857b04d09b319e03a7"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201304.parquet",
+   "periodo": 201304,
+   "filas": 536393,
+   "bytes": 17474388,
+   "sha256": "942102b3b78be61cdfb388034ce0a505b345ae74aeec6c5413015da2c0801028",
+   "huella_dependencias": "c60cddd9fbd75916fc5a2a1671270a948f2ed492c78feb42acd4cf061f28fb5a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201305.parquet",
+   "periodo": 201305,
+   "filas": 548642,
+   "bytes": 17808636,
+   "sha256": "d3c63771b7fd5f25076ad964746185fe46cace0548bf06a0eb5429bdb8fad2ca",
+   "huella_dependencias": "bd9e2714c82436684bbf500513fb0dc5edf1df1b45793664991d27034c16cb7b"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201306.parquet",
+   "periodo": 201306,
+   "filas": 552141,
+   "bytes": 18495446,
+   "sha256": "bbd3ae434e871aa1aa198c7769fd5683341b8c496fbee9c3e9da703eb2a52707",
+   "huella_dependencias": "2139809fbfe784330c36f235e1fd3cbbe0018f99a672dd8a5f4f70b8a60a4994"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201307.parquet",
+   "periodo": 201307,
+   "filas": 571623,
+   "bytes": 18941247,
+   "sha256": "17a28bff7b72abddb89bc055a7b6ceecd4bbc9b323b8299cc153b84e188ea19e",
+   "huella_dependencias": "b42ccdb4e899664da1e26bed606f93ba0a1bb42f203df5cbe62e5d09c555e05a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201308.parquet",
+   "periodo": 201308,
+   "filas": 562921,
+   "bytes": 18461751,
+   "sha256": "aa9ea2073bbd3af944a62438e777c7003cecb6489c9c271e6e5eed0c6ecd4210",
+   "huella_dependencias": "6a943ac819a6e9e4fbbd1193b6319a5a9e1617ec51102b01d21b32f037b39e53"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201309.parquet",
+   "periodo": 201309,
+   "filas": 510806,
+   "bytes": 16356522,
+   "sha256": "500bc00bd2218b2ab39267e0e9dea09514f5f7893a8ff5041f711453e59e2853",
+   "huella_dependencias": "8a6b930480e7636818318b1fe3c3f643ebb2ae3754bc4362f664cf7ecfeb9f7c"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201310.parquet",
+   "periodo": 201310,
+   "filas": 535344,
+   "bytes": 16646484,
+   "sha256": "cf566c897e993ad546e799fdff6328b60049c087e2349296a9156f48d998d57f",
+   "huella_dependencias": "c806fe685386c2ea39a0a1c0baa7ffb66a98bb5ff0658a541e61518736317e4c"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201311.parquet",
+   "periodo": 201311,
+   "filas": 503296,
+   "bytes": 16228870,
+   "sha256": "55dddfe5883310215908d129f47ae7ccba6e8efa2381588184b96d53e70f92b7",
+   "huella_dependencias": "a283a2a8d74fb90da287e89c113c133a49c6faccb2b05425b6ea47594f342f02"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2013/parte_201312.parquet",
+   "periodo": 201312,
+   "filas": 516739,
+   "bytes": 17585389,
+   "sha256": "c9024d4ef526e3b023e27c5099e4880d0061909c021a8c51ef452e8fb4279d14",
+   "huella_dependencias": "e2d3fc6a69eccb3e090bfb0ae16b4162480e7334f9a0eaf6891bf822e3643dae"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201401.parquet",
+   "periodo": 201401,
+   "filas": 471949,
+   "bytes": 15774711,
+   "sha256": "add69ee78afea335865b7bc408c45ea850163c9c60cf5fa01180067e7fc0bb79",
+   "huella_dependencias": "ea7892c9179b203fe6eb773fd51755bf57169f15f181d2aadbc3b6153d3c382b"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201402.parquet",
+   "periodo": 201402,
+   "filas": 430602,
+   "bytes": 14518393,
+   "sha256": "ac980af64a88e2dde4a5ba5cd754c88d642a213016de56c8996ca9534c8cfdb7",
+   "huella_dependencias": "d5f6b2bfb6a5df4d63963f3ba074d05bc7d8ce7fc11a804ba26777738fbe45f3"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201403.parquet",
+   "periodo": 201403,
+   "filas": 503758,
+   "bytes": 16526065,
+   "sha256": "7e1af8c77ef43972ba8df5e8f43d168b1c5779ec6bcc43c0d15900e6cfd664f8",
+   "huella_dependencias": "85d6ccc5616a6ce2d83be33c51398521b1ae110bd41c4c42fc2078299fe852b0"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201404.parquet",
+   "periodo": 201404,
+   "filas": 483499,
+   "bytes": 15720357,
+   "sha256": "b627994ef280152576a5930debb9224996b51579335c41b6df65590aaf286128",
+   "huella_dependencias": "3e109f2495995a622786850e2bc4cab8da4053413f2cd4a2c33e43cdca7994da"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201405.parquet",
+   "periodo": 201405,
+   "filas": 499278,
+   "bytes": 16525825,
+   "sha256": "66f53245c33a2d4a442f92078ba28033bc1e232819a381ce97cc28e626441e55",
+   "huella_dependencias": "8de1936e0749cc0719432d51e18dc4ce2a3be7fb75de8d5685a0d8ac22a0f1e2"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201406.parquet",
+   "periodo": 201406,
+   "filas": 502617,
+   "bytes": 16522404,
+   "sha256": "fd30941ff09abc6198652f87df41b6fe2db66fcd52a7bd221f9334041cfef7a3",
+   "huella_dependencias": "40c1a11b19286c52afde65ec790f3c7b65dff2bc09705af7faae67520688aa23"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201407.parquet",
+   "periodo": 201407,
+   "filas": 520880,
+   "bytes": 17067223,
+   "sha256": "8915ce92991b74c5a1d5b3b3350bc1c0dc74c18b137e73dfaca090da4f196047",
+   "huella_dependencias": "b9b6f3a51eab1894461fe968966b482a4fbbd26439c1c2a5d5102377d706a41f"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201408.parquet",
+   "periodo": 201408,
+   "filas": 507491,
+   "bytes": 16648878,
+   "sha256": "5984568480bc45b4846e249fdaf87e102095cb9f1ab5c34cc07b1248dacfddc5",
+   "huella_dependencias": "fa9741a81c50ecc17753458af6aaefb7786e8a75f785ff9466bf6ab4bc0d0c26"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201409.parquet",
+   "periodo": 201409,
+   "filas": 469489,
+   "bytes": 15127815,
+   "sha256": "ccd82795e7e10bf869d471616558fb33dcb87d81c607cfc71f046401a8472a6e",
+   "huella_dependencias": "d6735fa856f64f0b6c93aa77682ec0ad5e1f089330d3a37c5875cf427c45b632"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201410.parquet",
+   "periodo": 201410,
+   "filas": 491011,
+   "bytes": 15697546,
+   "sha256": "69c628f3b286c5130b5e5ce76f4aeae50926e4882805e68536beaeb6a5a71134",
+   "huella_dependencias": "b5bc208dba0e89eb667d0dd4b4df67aadb972a262f65744f8cf6b54ee6b1e559"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201411.parquet",
+   "periodo": 201411,
+   "filas": 462054,
+   "bytes": 15446210,
+   "sha256": "ced19cc50b599f749831d0d8a3e7ce1864f3045f0989413116a2007c442e84f3",
+   "huella_dependencias": "73ef72a8c354923fbac51d9ad85751535a33d0c69b83a84398178b649b05bb4e"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2014/parte_201412.parquet",
+   "periodo": 201412,
+   "filas": 477183,
+   "bytes": 16161055,
+   "sha256": "054d78f144840cd7d6b0469840825c088112bff430f2fedad8308149802b50e7",
+   "huella_dependencias": "a5e5ab4dbc1bbd3211677e0bfd23210bca37bf782d1fd04ebe7f3fc76f566789"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201501.parquet",
+   "periodo": 201501,
+   "filas": 469968,
+   "bytes": 15580115,
+   "sha256": "d04544383cc97c3260523199af00131c785b9c2f4a5fd8e1e9d11a3e9d1b8e9e",
+   "huella_dependencias": "692c623fe3785fd50a792a1a5e3aff9520dd817caa3950d26e947794542be30e"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201502.parquet",
+   "periodo": 201502,
+   "filas": 429191,
+   "bytes": 14513360,
+   "sha256": "d0c6569ac5f221c1e804477c662720d1d7769134ec6f433a8947aa3d26baa6e9",
+   "huella_dependencias": "0c376fc70ca32ac5cf44ea4b1d966b8bc29ab1e33dfda6e06c2bb53b02d5d508"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201503.parquet",
+   "periodo": 201503,
+   "filas": 504312,
+   "bytes": 16729458,
+   "sha256": "6b9108ee78c88d9d1d6afff8ad940f40b0f93bd0665e879f916d9fe51b205cd9",
+   "huella_dependencias": "c94c52169960db82ac0bb448e4dc48b1a21a0dacc8050fffebc798b6a29358ae"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201504.parquet",
+   "periodo": 201504,
+   "filas": 485151,
+   "bytes": 15580683,
+   "sha256": "38b432043baaff1610702faf3d3517315a3c3783c26044300efbad4614531204",
+   "huella_dependencias": "8fd9b29e31316c9dccaccfbdf2d84522eafe2c9c730aab7e0d64b3b65f1a8631"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201505.parquet",
+   "periodo": 201505,
+   "filas": 496993,
+   "bytes": 16098791,
+   "sha256": "a51e604ca386ea8a8eaff6cf212dda5fb140ea8b4f42d866f3181c939e1ae663",
+   "huella_dependencias": "d37e6940a261446bce00f64365f67c9b79561d2f14e994196581b26df47aa9b6"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201506.parquet",
+   "periodo": 201506,
+   "filas": 503897,
+   "bytes": 16985618,
+   "sha256": "8fc665841e7942b1d4eb8dd5ed6cd41619ec8a37b7fcf4b5abe467dcfe62db72",
+   "huella_dependencias": "001c2808f33e57eac7479215659a7f6341444a81f1072358d49afd6ad0a9f640"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201507.parquet",
+   "periodo": 201507,
+   "filas": 520718,
+   "bytes": 17125319,
+   "sha256": "ba26a911beb9fc0d3f82b0e5c85c893a7083f85117676ba5b457c706d9aea547",
+   "huella_dependencias": "0211c89eed85f43ceb6aaead21f11bfe5583d933f3b18345c7fbda9297b2c2ba"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201508.parquet",
+   "periodo": 201508,
+   "filas": 510536,
+   "bytes": 16742373,
+   "sha256": "be89a269a24f3b4f610282dd5a3506c5c436467e8893db43efd8d9c672f38b7b",
+   "huella_dependencias": "ac24f671bb9b0a8297dc6fe49b31db38c1f5178f6afeb37bfa8599336a5a8fa5"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201509.parquet",
+   "periodo": 201509,
+   "filas": 464946,
+   "bytes": 14978481,
+   "sha256": "156d687f2c556b7e0ef61e015c0328eef0479d9d9b063f6b8faca304bbce7bb7",
+   "huella_dependencias": "8d6993d44762668f63c7e5013bda6eb4f19c4afc1a79b7029a14b13d1b0c8ec8"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201510.parquet",
+   "periodo": 201510,
+   "filas": 486165,
+   "bytes": 15785377,
+   "sha256": "fe1560e35d00fa2cefede928d7154f2d8f452745da9b42c97197264775492b37",
+   "huella_dependencias": "7a8237301856a50cf563986a96a1cd14c486fcc6425122c2fbe13b0fbc103a4b"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201511.parquet",
+   "periodo": 201511,
+   "filas": 467972,
+   "bytes": 15598340,
+   "sha256": "bde3db67af8da1cd8b7e374f3bb1025372644fc777859369c04e292f8340f8ad",
+   "huella_dependencias": "55482cc500b85d01f70ff2bc4d33eaaec66cc4d188d07f54ea2d9695874685dc"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2015/parte_201512.parquet",
+   "periodo": 201512,
+   "filas": 479230,
+   "bytes": 16226621,
+   "sha256": "982065a8181ede845a61181b7d9b44367ef48bb6f074e593c10870d2a0af9021",
+   "huella_dependencias": "e61902171d92b002f09c666516a4e2bdd984b506d7a0b4b43778a2ddb4b540ef"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201601.parquet",
+   "periodo": 201601,
+   "filas": 445827,
+   "bytes": 14963120,
+   "sha256": "c90b2735e25cad86863970c790e2ee0865e2901b4245d2c5feaa0586c17bb8bb",
+   "huella_dependencias": "556428407ac7f806596c72af142f7dcba5f1de71b234e2f6835e6f3783adf464"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201602.parquet",
+   "periodo": 201602,
+   "filas": 423889,
+   "bytes": 14102993,
+   "sha256": "f0efd944e9a3a955c1d0e56c63e6fa26cc1ea27c10e1a24246c59b3b0d433c90",
+   "huella_dependencias": "64a2b5324f0fa4000cf342dc497a3792cfad79ebd88470efceb83fa1d186c28d"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201603.parquet",
+   "periodo": 201603,
+   "filas": 479122,
+   "bytes": 15760777,
+   "sha256": "b62c1d06e6e45a2cf3ae851d82154465bd94a2394f87c7f49bbf1e4bc7e4c976",
+   "huella_dependencias": "415f9dfc9454b4c858910c11be474123d56e742100f995375b0022e0796bcbf6"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201604.parquet",
+   "periodo": 201604,
+   "filas": 461630,
+   "bytes": 15433985,
+   "sha256": "f1d889e5a32a8a5e87bfea9d0ca4839bc8460d3a52def3e9811c4d053881ec29",
+   "huella_dependencias": "540c1bb2c096f1ac5c96e886db940928218c3a51fa44db85ffa175f9369a3f80"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201605.parquet",
+   "periodo": 201605,
+   "filas": 479358,
+   "bytes": 15484595,
+   "sha256": "65ae2c6c988377cae7535b8d7a6bfa707de00dffd10409555d5699f884a87227",
+   "huella_dependencias": "f5b189eda4194b49097621602547c3e5d1479128a2bed5c41b706ff264dc3b8c"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201606.parquet",
+   "periodo": 201606,
+   "filas": 487637,
+   "bytes": 16283446,
+   "sha256": "440b2549398364d00ac35758e2b10070cde2b6e821becb2eee6b7910962114c6",
+   "huella_dependencias": "e7ecf7cc16263fc8ae741e4b947e875c95ad65837a78c9f258a54eb1289d30ae"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201607.parquet",
+   "periodo": 201607,
+   "filas": 502457,
+   "bytes": 17204723,
+   "sha256": "f793c868afbbb0c67a25e815435e7bc68337882fd84b369e934ff11932fe4032",
+   "huella_dependencias": "3f30c461ce92b84579d6c8a24308f9f707cdabea7bd7c892602a1475a9d8f792"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201608.parquet",
+   "periodo": 201608,
+   "filas": 498347,
+   "bytes": 17116304,
+   "sha256": "c3f5fb3297e8f41c27f7914af6510445d11236f7d59deb95bcd658155c593af4",
+   "huella_dependencias": "277e1b01a8c58660c1a7c69359ba903f0335565890d59b06fa40b6d407d852ae"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201609.parquet",
+   "periodo": 201609,
+   "filas": 454878,
+   "bytes": 15167282,
+   "sha256": "e1f5109b9b0ec66733f7da9f14536d21171531637c4b64e8e2525c2e8fce93a6",
+   "huella_dependencias": "b0e1208fe26eadeadee2844d5b23b2b599af547519c67aa63b046e65b989bf29"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201610.parquet",
+   "periodo": 201610,
+   "filas": 472626,
+   "bytes": 15767494,
+   "sha256": "778e2914bfb23d60b0b67ea90f285ccf78db8885a8eea241b83e872deb60eaa5",
+   "huella_dependencias": "60f843cf86307fba094fe34814d45a14881b9b9a827686c247c6df1f7670de8a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201611.parquet",
+   "periodo": 201611,
+   "filas": 450938,
+   "bytes": 15404775,
+   "sha256": "e3944a0bffd0ddaeeae1c14594882de0c58fe0d3d9e71396ca43c7c63cfed3c3",
+   "huella_dependencias": "7ed37f4de1c2154a1ff7a560186a48ebb1c63c55724fecf9d06dd840542c0949"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2016/parte_201612.parquet",
+   "periodo": 201612,
+   "filas": 460949,
+   "bytes": 15404113,
+   "sha256": "d16ef5fc54a2ead23fbc28cda922e14ed209dbeed3c72c70a68e3255be11ba36",
+   "huella_dependencias": "4ffee5222160265702cc3acd809a0b0532723b1afb2f22245862b829e50da9e9"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201701.parquet",
+   "periodo": 201701,
+   "filas": 450017,
+   "bytes": 15890235,
+   "sha256": "69eefb22ccde28ea9981763b77c61d36d87938678c4caddd427819378cc2a3dd",
+   "huella_dependencias": "fbfd563402ebb0849edc4417176680e785d7a589d040c6dc30115829a975ac21"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201702.parquet",
+   "periodo": 201702,
+   "filas": 410517,
+   "bytes": 13369258,
+   "sha256": "3bdc7de40c19f56c9db3b0a2447ceb757d5005cfabb6e0158efe541405a7743d",
+   "huella_dependencias": "2f6720ce86cd618a3d067289811ce4a53140c57a3ef921d945b85201f59fde7a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201703.parquet",
+   "periodo": 201703,
+   "filas": 488597,
+   "bytes": 16146141,
+   "sha256": "0d01636af6932ec67d4697a718fdbb9a660f2a28f604af207187cb140695173e",
+   "huella_dependencias": "843500b8a45f516dddb4f47166e532bb8f9c54d18c72d1069192c72d0cb04516"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201704.parquet",
+   "periodo": 201704,
+   "filas": 468329,
+   "bytes": 15466915,
+   "sha256": "aea13584075a0e46aa7669dbe76581d0b509a497d36461ced601c81de3f314f2",
+   "huella_dependencias": "1559b12edd9709a86d60b9fa0cf53402afc84e55ad9240fe826682fa4f65d979"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201705.parquet",
+   "periodo": 201705,
+   "filas": 486483,
+   "bytes": 15684984,
+   "sha256": "21d70a3cc4b86e138bb498981ac2777a51e5b8f07c6d2b802d2bada7642b9836",
+   "huella_dependencias": "bfab6e36f08a0bcac1c6bffe0983232b3bfeea2128cf2f38dd988eada0d82496"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201706.parquet",
+   "periodo": 201706,
+   "filas": 494266,
+   "bytes": 16561254,
+   "sha256": "03c17ce2d9c0949d25d71766edf06fa14c8cb598306c1809189485ea9151d762",
+   "huella_dependencias": "d8843e982adaa45b550739098880d488f42dec879b5d5387540b8af377538d3e"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201707.parquet",
+   "periodo": 201707,
+   "filas": 509070,
+   "bytes": 16420647,
+   "sha256": "b5050600335b190601b68d8f5226247d24bff5f267a4d65f2a3388345ebeb7e2",
+   "huella_dependencias": "7e19b679e8371e46f2fefb6d10c16580a76f3d218dadeebbe79d1ccf92453571"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201708.parquet",
+   "periodo": 201708,
+   "filas": 510451,
+   "bytes": 17292099,
+   "sha256": "28ae6ade003b1aeeaf7d263db20cd4c5eef92c0c932c3eca2af99cdfdc91f776",
+   "huella_dependencias": "4324265a7aa2309239a7c8dc97fe03010772627ae9258e3c094b2b3de223b62d"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201709.parquet",
+   "periodo": 201709,
+   "filas": 458727,
+   "bytes": 15104698,
+   "sha256": "70b8c4c6664c6340499d3afff445e5eb0917aa3e2227c84455d6437f6c83117d",
+   "huella_dependencias": "7371907cc39e702d355f5f9526102a123cbd71a5c4860f658141632f79e2381b"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201710.parquet",
+   "periodo": 201710,
+   "filas": 479797,
+   "bytes": 15258973,
+   "sha256": "76f7a7fff765cb810d92163c0ab1cf3916035831cf531dc973fa8cdedba2c2d5",
+   "huella_dependencias": "fab3b2e0c45e0518cc9a46ad3df99d2e839614884473ffb8fef085971adf0337"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201711.parquet",
+   "periodo": 201711,
+   "filas": 454162,
+   "bytes": 14888253,
+   "sha256": "42dbb20a6b0a94448027bcdc8718e70e7e5ddea75e04923e05fb7edc55108a66",
+   "huella_dependencias": "7a4008b868b36551eb39fca77390ea0dfd7bde91ffddec0c47e7c1b4a0ace977"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2017/parte_201712.parquet",
+   "periodo": 201712,
+   "filas": 464205,
+   "bytes": 15600788,
+   "sha256": "ff5f9561442752491d293d5422406f18237f48b2b7062126469f06c8d8cfaf0c",
+   "huella_dependencias": "e5cbb688787274d6a8e81dff7f98f52ecf3e1dd6f2763a1b87d79472d99a97a5"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201801.parquet",
+   "periodo": 201801,
+   "filas": 570138,
+   "bytes": 19700250,
+   "sha256": "ddaa9852fa9f69e828ee656b468da23b24301c4a949e45e921d280cfe89f6d28",
+   "huella_dependencias": "774c736110451a4f9e4c1971cf811326803f1deeaa9c7c83b56a4391da1a6e8f"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201802.parquet",
+   "periodo": 201802,
+   "filas": 520769,
+   "bytes": 17969295,
+   "sha256": "958023854aa628417aa2b9f9d45f653055f3540198a8e6109c7de9d2972e9665",
+   "huella_dependencias": "4aa1d627df37a60b552bcf51a0f394d667d31c1c411bab8f72212cff04a40d06"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201803.parquet",
+   "periodo": 201803,
+   "filas": 612034,
+   "bytes": 20617258,
+   "sha256": "13d67b892b198df6db3e74847749e2069ca556d49cd7c75bee0fecb52539095f",
+   "huella_dependencias": "8f666677323474bdd7c451dc358cb5fc2612119daa4067ea4167b623b0616987"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201804.parquet",
+   "periodo": 201804,
+   "filas": 596078,
+   "bytes": 20816607,
+   "sha256": "d134a301f95135a8098c7e90a0fe749fc20dc35718ce8b7a102ca59c655b3331",
+   "huella_dependencias": "aa578bf4f2a4bd78d5fb67e98857d3b824f4e905ec485820e77b7ddae6ddbafb"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201805.parquet",
+   "periodo": 201805,
+   "filas": 616573,
+   "bytes": 21201837,
+   "sha256": "3ce62dd2153b7eb3c8717bf7c1769d7b2ee571c6c7076b644bd918ce6360c16e",
+   "huella_dependencias": "90ad4955875dce28828564660fb9509b9593a0c174c58d885f3f6aff5a83c30a"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201806.parquet",
+   "periodo": 201806,
+   "filas": 626217,
+   "bytes": 22120885,
+   "sha256": "3ec3c3c8422ab594de928a22800f9e8beeb5c084815165ca59dec69df450a400",
+   "huella_dependencias": "5be1bdc9432da659801e69f4472cd7e26537e2d16982cd976dd5bbb27604cfb4"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201807.parquet",
+   "periodo": 201807,
+   "filas": 645317,
+   "bytes": 22246222,
+   "sha256": "f10c772a0df9aa3e7fb6832682ab693f1eb231633eeee641b6e323923e978d58",
+   "huella_dependencias": "98232c582caa6da83613b81bfd9fef7586ed0a0855f179cb9b37aadce56d24dd"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201808.parquet",
+   "periodo": 201808,
+   "filas": 637103,
+   "bytes": 22235066,
+   "sha256": "9f22d80419b5e37692a9b9014726c61da7f46c2a05d12c73e9af2cd44f2b8db2",
+   "huella_dependencias": "e021b4bd52e96aa8526c55f01e11288ed319a7fd3676dc5f2ceecf9b1f246b94"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201809.parquet",
+   "periodo": 201809,
+   "filas": 585765,
+   "bytes": 20136554,
+   "sha256": "9c01410fa54833ed4b913be39365ff9a414740d2d087e433402b3a458193232b",
+   "huella_dependencias": "e208dd95925fcd1bc1b63cf55c2a71069c7a80aeec6d0821225cc451c7e14efd"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201810.parquet",
+   "periodo": 201810,
+   "filas": 616128,
+   "bytes": 21282158,
+   "sha256": "4a2ecdb9130295802243e385303b64db593a39c6482dbab741df8ea708ce8d4e",
+   "huella_dependencias": "2ce562ed775d1bfab7d0950f437d3406b2213612d6fd756c4329825722723084"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201811.parquet",
+   "periodo": 201811,
+   "filas": 586231,
+   "bytes": 20420179,
+   "sha256": "22edda06a5f23b612530dad1c0426407bf35a58745e2700fb5596873a3d87c26",
+   "huella_dependencias": "40c0718c94f5820a75032a937bd02c88472ac3228ba3c443e9391928789bfcab"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2018/parte_201812.parquet",
+   "periodo": 201812,
+   "filas": 593842,
+   "bytes": 20645583,
+   "sha256": "0d834fb77894bddd06a3dbe1757a25f235fd71b8dbba7e28d7976def7f643053",
+   "huella_dependencias": "8fbb6cad735922d07daa034b952e9ee69933e0cd29742b0c5e7e7ecfeef68b7e"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201901.parquet",
+   "periodo": 201901,
+   "filas": 583985,
+   "bytes": 19182799,
+   "sha256": "cd7bd6f251c31990ed6a0b2a03e823c715bb60a45373f5f909fa9a8f1fe08642",
+   "huella_dependencias": "442f6d8e1801f8387ba5b174259d0cd9e2ab648627820499fe48386fe7147f95"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201902.parquet",
+   "periodo": 201902,
+   "filas": 533175,
+   "bytes": 17909689,
+   "sha256": "44fe2cd899d2b9d9aaa6e3fbb309acefa067d4f45a596481d42c38da4f9db314",
+   "huella_dependencias": "d2c9cb8c38e39a2980fe4439282350dc5c41dd5f7daa2feac1c5f1d41b0f01a7"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201903.parquet",
+   "periodo": 201903,
+   "filas": 632074,
+   "bytes": 20700460,
+   "sha256": "fa622500be49bb79ad67f3a2b34b6a02cf3e2400248f1120a683409f28a43417",
+   "huella_dependencias": "29763cbca90284be899a25d4491fd60ccff37cedbe2bdee93dbe71e19bed1c39"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201904.parquet",
+   "periodo": 201904,
+   "filas": 612023,
+   "bytes": 20089097,
+   "sha256": "4572a38e9ddf40ee64430eb015d52a9c796b57adb780fb471042bcda3067c45d",
+   "huella_dependencias": "094a653850fdc47c63188531d0f8c17d436dc236b2ea14ff1d8d71f2c6b89c33"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201905.parquet",
+   "periodo": 201905,
+   "filas": 636390,
+   "bytes": 21134599,
+   "sha256": "9b063369f1746068c9d29def5c633e31847d43e229a03048f994885d9cea40a4",
+   "huella_dependencias": "b13f8550433601621cbe930e97c1562a28de40c4191a75a1e5e4d153fa3cfe67"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201906.parquet",
+   "periodo": 201906,
+   "filas": 636691,
+   "bytes": 21784364,
+   "sha256": "c8127969f8fc0956d1a33b88f53ae4a937d5f07d61bb1f7deb4448b14e46b550",
+   "huella_dependencias": "f9e22b8cfab1b9fc9f58611e5d5eb36eda498d17f7cbc15a59bb3cad570bb486"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201907.parquet",
+   "periodo": 201907,
+   "filas": 659029,
+   "bytes": 21683997,
+   "sha256": "8ab9270125b376a2204bc04aed94b8b5f44d336c805d206ef51a02fab01a521c",
+   "huella_dependencias": "9d98d688fe9d9a6bfb3cb9a3a07a79553d4a63f041ac988ce4b77f2d32b654cc"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201908.parquet",
+   "periodo": 201908,
+   "filas": 658461,
+   "bytes": 22146837,
+   "sha256": "aa8f743f003bca79b9bf6a563cbcfcbf76670f939cb949f02c377d664dbd6c5f",
+   "huella_dependencias": "c06a58bac44ed6c2fe010f7dbaefaea86ab4212ff09d7367d8dfdb651a50ff33"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201909.parquet",
+   "periodo": 201909,
+   "filas": 605979,
+   "bytes": 19993068,
+   "sha256": "d0f198f7d0cef9062520618f731a081ac4950c5b944be289df77f86503fc8ee9",
+   "huella_dependencias": "9080c3f7fe1e96dc62d00dd0fce356e1b63a4493928a24829b22e2edc86545d9"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201910.parquet",
+   "periodo": 201910,
+   "filas": 636014,
+   "bytes": 21368080,
+   "sha256": "50738ff0aba591f915985148ca30adb4e93022c1b515b68806224bc003604b25",
+   "huella_dependencias": "718ab0d589373463384290a3ee6678e0cd42d96eac9d1d740698229839424835"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201911.parquet",
+   "periodo": 201911,
+   "filas": 602453,
+   "bytes": 20318417,
+   "sha256": "921cb6c7326385b431d1d71a441a933be4a6a5ab81646a05fd970b64fdeac0f3",
+   "huella_dependencias": "a3c3044fc8505d16f6381cf21f502c6d2ed3d4784818090fb59e158a452beef6"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2019/parte_201912.parquet",
+   "periodo": 201912,
+   "filas": 625763,
+   "bytes": 23016073,
+   "sha256": "b5f5880db20c18bdeb27961e381ab7fd0f154e4e844dbd78205d2887cdf3d3b4",
+   "huella_dependencias": "3305c25a309c805592ea21845a8697d1badbb1b59718984c205c73a5d6fdd628"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202001.parquet",
+   "periodo": 202001,
+   "filas": 607346,
+   "bytes": 20762020,
+   "sha256": "68788e875e6e58b24cfc5b3eb3f1f95f5dbf05d6f1ea37a5bedbf54ed39e3a17",
+   "huella_dependencias": "8fd102a1ce0b0de5e7cb03509c1456a759cb29594e84cb882cc67a9b53f19db1"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202002.parquet",
+   "periodo": 202002,
+   "filas": 574268,
+   "bytes": 19163141,
+   "sha256": "057976bf9e7ad3c98929526d8fd04fff87b2575bcde54fc5dda4065e7c4348d9",
+   "huella_dependencias": "8e0e7ebd99207aae7668c5d48cee5c143e6cc6a115e6581d7c3fbf6615c7c649"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202003.parquet",
+   "periodo": 202003,
+   "filas": 648229,
+   "bytes": 20789196,
+   "sha256": "b2f6dd5b8a9657a9284080b432ff7afe44935c1242393f598827e442a9080642",
+   "huella_dependencias": "7541596a587ce0a96076dbc043fa4f5382b5d4e2a37b06ffd1b11f1d46b1ab81"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202004.parquet",
+   "periodo": 202004,
+   "filas": 313382,
+   "bytes": 9520589,
+   "sha256": "a58f710bbfe70cd9fe2cf9d0e8d101c0b7d2d0b86d462e886bcdae5c5de54f6e",
+   "huella_dependencias": "eae0b7cb23d843d2cc5a41cd4b6141d19f2e5e5f16a478cd8d9bb131be29ec7b"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202005.parquet",
+   "periodo": 202005,
+   "filas": 180617,
+   "bytes": 5505879,
+   "sha256": "3eb45bb30fc844da62d64eaa117f1dfebce59a9a3c1e33e7359fc51cb76fb418",
+   "huella_dependencias": "c8f4196885384f04ec143a80204e86825f8cf5c2b61d13bbfcbf82a9017ab750"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202006.parquet",
+   "periodo": 202006,
+   "filas": 223732,
+   "bytes": 7053212,
+   "sha256": "e1059c47164b77e2474310f52d7435dd175574197e38f39ee854ec798852abf7",
+   "huella_dependencias": "d7ac3b3682dfc6dba90e63a18e6d650cdfde3959d175e55a8db00feaa0938a7f"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202007.parquet",
+   "periodo": 202007,
+   "filas": 352888,
+   "bytes": 10850631,
+   "sha256": "5dfef5d960da30118a5f8cc680c543d391b2cbf9b7c91a8ab83eb7c8c03fc67e",
+   "huella_dependencias": "83f4beb232038f28dd52833b750f37d7dd0a86e8d99cbd0811fdf1b9b334db19"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202008.parquet",
+   "periodo": 202008,
+   "filas": 376715,
+   "bytes": 11608716,
+   "sha256": "56bfc7822d13074bbca1ec4617a5fb9817b97d57efd2b200897fbe5c5cc4372b",
+   "huella_dependencias": "eb9984b0a261bbeeb6fb5bfca95af8ade8c41df18b5735d3a15be7c99563f1eb"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202009.parquet",
+   "periodo": 202009,
+   "filas": 323347,
+   "bytes": 9907917,
+   "sha256": "2dd819f334d086ae2def225db40abfa1349066ad6b539b29af140bfdb13b475a",
+   "huella_dependencias": "ecee3dfc0ce87d4d578b9cb1ff63729d3a42f9976133eecdc6906eec9e7e2420"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202010.parquet",
+   "periodo": 202010,
+   "filas": 352106,
+   "bytes": 11276561,
+   "sha256": "a7253c992eee9de9e54a1c42d12efa7be7a404bfd9cbbb41547a354a1938588a",
+   "huella_dependencias": "c970b8e64c8acbcac246990a9f29e7d07bf30e78d5ffa3d576ed7f6617ac1b2d"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202011.parquet",
+   "periodo": 202011,
+   "filas": 364367,
+   "bytes": 12182437,
+   "sha256": "beddb106e76e6f1fd19024374a613cefc9f3921882900486e7a04eb191bb3139",
+   "huella_dependencias": "31495d8f62d284e3449abdc16be5f3c80e31ea4ac710c7c9df8ff2a3d8bdeca9"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2020/parte_202012.parquet",
+   "periodo": 202012,
+   "filas": 371357,
+   "bytes": 12409907,
+   "sha256": "3e5b13f1162340cb107fa8e5b86e4430bc8c82ab11310e8ec6f17f295dea1d9e",
+   "huella_dependencias": "ac7c3a767c10e173c82ed95626d380fe36b9d87d95f98816945b281bcb70a24c"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202101.parquet",
+   "periodo": 202101,
+   "filas": 361428,
+   "bytes": 12093340,
+   "sha256": "9823ba00d9c7f2c08daa03a7621780d45648050587909d01372d9a8abbe4e977",
+   "huella_dependencias": "a58a5e2ad3ba1f9a10cd6af9fa13490356ee8da15cc6289afc6ac3749b939056"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202102.parquet",
+   "periodo": 202102,
+   "filas": 332468,
+   "bytes": 11165533,
+   "sha256": "5be58bafb80558e68495a03948b373991f4d67d47605f3ba6d7dd5fd35034b03",
+   "huella_dependencias": "57cb32a96061fb93167c92b234828604cfd665c05368adaafd11b94fa400bc37"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202103.parquet",
+   "periodo": 202103,
+   "filas": 444476,
+   "bytes": 14772727,
+   "sha256": "8bba9a8460b485ac3ad6d43d9eef1f6bbb185fb3867cc5718214fa473c3889e4",
+   "huella_dependencias": "5ee4e5251dca3965f3a1919db0210a81c3181825904abc7dec57ff93ac6151ec"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202104.parquet",
+   "periodo": 202104,
+   "filas": 450637,
+   "bytes": 14568327,
+   "sha256": "6e243edfb9db92724e98dfa432f1ae702159fad79505ef58967975fa99493774",
+   "huella_dependencias": "194f1785af793c9d194b9ec7a80bf3d8c0410271a64acc9314d6170dfdf28dd6"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202105.parquet",
+   "periodo": 202105,
+   "filas": 495544,
+   "bytes": 15704114,
+   "sha256": "3f6cf94cbef502ced05fb216a9d1cfe0219cc9f26590f6119e35537d37b8621f",
+   "huella_dependencias": "81380801a1cc72a7a0ae2ada47a9047c1491fd84f4e7ffdf19af34373bbb76ff"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202106.parquet",
+   "periodo": 202106,
+   "filas": 546124,
+   "bytes": 18463405,
+   "sha256": "770b5066d29cba4e18f046c8310d67f69ec389866756249578cb882372f464ce",
+   "huella_dependencias": "56da62d7b7ae238cd51c9e0e500ff120752a948959a758c979ac93a50255ebe2"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202107.parquet",
+   "periodo": 202107,
+   "filas": 583258,
+   "bytes": 19969211,
+   "sha256": "40926edd8f8e9219dc5ece97b5dc9f471b0bdba7cf54da7bd30a31466c56468c",
+   "huella_dependencias": "c550ab9ead007cca025cef7677b83204b7edfd870273200a8b8c98453946de06"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202108.parquet",
+   "periodo": 202108,
+   "filas": 579179,
+   "bytes": 19555419,
+   "sha256": "df2edca9e00193329e9322b8e96642126463ef28899ee86edfdb3b2e0d37df22",
+   "huella_dependencias": "c6bd471124002138a629868c05b8bfd86ac5587b038a8082cfd595f1e00c7d75"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202109.parquet",
+   "periodo": 202109,
+   "filas": 538051,
+   "bytes": 17972647,
+   "sha256": "1088a36784124e6428dfa0b21714bd609f7180861e67305ecb22a0e3d6c14b07",
+   "huella_dependencias": "70c1041bae7d0bc007a02af855dc32410742a09377c4ecdc680112fe44fdc89e"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202110.parquet",
+   "periodo": 202110,
+   "filas": 564788,
+   "bytes": 19351316,
+   "sha256": "5770976a10f32370d59c7c7bf30cf0b4ca287537e3565ff2fe7a357c4b863024",
+   "huella_dependencias": "2d864b5a535b1304b231e5f93b748f75eea698287058bf408b2ce6fc598309d5"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202111.parquet",
+   "periodo": 202111,
+   "filas": 547559,
+   "bytes": 18927614,
+   "sha256": "271702de99eb63e9c074b28227de06645418c1ca3f2712333733797f43c3c65f",
+   "huella_dependencias": "b7da647eb7d11807d136a584a6bd71b0de26c7ca461676093a1211af4bc49032"
+  },
+  {
+   "archivo": "datos/predictivo/anio=2021/parte_202112.parquet",
+   "periodo": 202112,
+   "filas": 551885,
+   "bytes": 19403635,
+   "sha256": "b08ccd3c762ce127d0de6dac05bf6a1ecdd1870c1cc037b5b069968a789f6253",
+   "huella_dependencias": "a5e1f793eea13d75f3716ef3bb42f350e0d8a14c2e94aeb81b8bb7abbd837b4e"
+  }
+ ],
+ "fact_vuelos": [
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201101.parquet",
+   "periodo": 201101,
+   "filas": 494400,
+   "bytes": 13549316,
+   "sha256": "20c458eb26e3ea411a681d25708b30d15d185c32f6726882e633789697b33657",
+   "huella_dependencias": "f66607f3bd9bb2dc425613a1047392fb6f16abc4b79d94bb9b63104d2d43f9ff"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201102.parquet",
+   "periodo": 201102,
+   "filas": 455516,
+   "bytes": 12744566,
+   "sha256": "1cac42a8ba1d6a2071244917ab01ce0ee3e37675c2bafa72c18e1d14a8523b87",
+   "huella_dependencias": "55a10de3eca1c66f064336b2c0202150783ba5c415d72a405876a814d1828503"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201103.parquet",
+   "periodo": 201103,
+   "filas": 526687,
+   "bytes": 13974570,
+   "sha256": "af2eb266120ee8297ba6a74089f2a84c75ca8447bc78f70ad21e6f1bf341bed8",
+   "huella_dependencias": "64ea7996367e3e82ab9375d4cac0d87e79f4426798836887484c79e2c9ae8c59"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201104.parquet",
+   "periodo": 201104,
+   "filas": 507024,
+   "bytes": 13857287,
+   "sha256": "9cbc13f3953b00658b12644ba47c6dd092b42d6e75756dcff0b3acc958457118",
+   "huella_dependencias": "36914204b35c95e78869fff5d495429fa57d38e6dee6af59c557152a4b18587c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201105.parquet",
+   "periodo": 201105,
+   "filas": 520612,
+   "bytes": 14264111,
+   "sha256": "ff1354a547dca0f1a13e7d611aed8d34b636b7706fe9815cfbf532a40b643d6a",
+   "huella_dependencias": "896f0ff1f2d96f439aa9a463016cbd4fcba0c5f77354824f5b8b6d20fd6aad78"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201106.parquet",
+   "periodo": 201106,
+   "filas": 528588,
+   "bytes": 14617250,
+   "sha256": "c6c03d46b9121b028c33a59259870dd775cfe331702154d573e6f80a0ba7751d",
+   "huella_dependencias": "aea8e5c547e02e530118ea2790c299d3e18dc49ec09c8a5f9cd2d931c2368d18"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201107.parquet",
+   "periodo": 201107,
+   "filas": 547219,
+   "bytes": 14688738,
+   "sha256": "7b640ded54d2b1fb5048a47892b26f86f0c0c535a192286aa0e9377939f92e7b",
+   "huella_dependencias": "a6f496825599d040b01b380584024a722c5c95acd68e790dcd9459f5a8798252"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201108.parquet",
+   "periodo": 201108,
+   "filas": 541442,
+   "bytes": 14792386,
+   "sha256": "dac7dce9cf678ad703ccce2e900101d21a1d8af7608f1b7f6b1cddf0354dd538",
+   "huella_dependencias": "dceb0eec7b78bd167d3a7237c0557c8cbaaf92264825821bf5d0547330693a75"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201109.parquet",
+   "periodo": 201109,
+   "filas": 487468,
+   "bytes": 13102090,
+   "sha256": "277cb382f7ebc156f89aad1d949520ec438b7ef3218b17c8d273c3838b938896",
+   "huella_dependencias": "b2b16da7629949dd90dc98e7fe9aede67a0e242e42adf09b823f1b107a2e997d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201110.parquet",
+   "periodo": 201110,
+   "filas": 504397,
+   "bytes": 13279281,
+   "sha256": "a32ca8048bffe073032d92c0ea70b9fa1057e06296814759144221c3807f21c8",
+   "huella_dependencias": "e5bad6d72d1644c83d62b8151a12087eabffefde6733b661afe4ee0cf2af5e78"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201111.parquet",
+   "periodo": 201111,
+   "filas": 478040,
+   "bytes": 12976319,
+   "sha256": "fe804a51d249a1a28f6c4afd5790c53ebc4ef99179f695a7aa3c47f3a5a80e27",
+   "huella_dependencias": "8d9fcd43841f3fd10912b84ca3d4ad523fe5e990a9deed43eb5b585a96e6ec9c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2011/parte_201112.parquet",
+   "periodo": 201112,
+   "filas": 493888,
+   "bytes": 13345821,
+   "sha256": "bf6604ae0728769d365d7695004e58e05365ce3132c51c516a67d95412902062",
+   "huella_dependencias": "d93afa9837079fee142837e79282ced7619f63e442b5e84b81c91b083f5583ad"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201201.parquet",
+   "periodo": 201201,
+   "filas": 486133,
+   "bytes": 12942133,
+   "sha256": "b979200abcca941b8ecdbf1906f29b6f21f8d5a6353949b4740ca57e9c3de5fc",
+   "huella_dependencias": "2f6603ac4a118540b6ca0a664157226097b440af41a119f127a729ba17e2dbfc"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201202.parquet",
+   "periodo": 201202,
+   "filas": 464826,
+   "bytes": 12465646,
+   "sha256": "4adbb6723c0418ef19d49517d70f362cb759a9996ae1f7ed104084f86747b635",
+   "huella_dependencias": "67f25e8484d4625780ab43378a1c549b7110d9d86cec8535f3c781c9b532dfd2"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201203.parquet",
+   "periodo": 201203,
+   "filas": 521628,
+   "bytes": 14246357,
+   "sha256": "bd9e1d6aaefbbfca5395639de74fe762cf486534a5b6a4b604d755c8719d4d33",
+   "huella_dependencias": "24a95b7cc18ab672fbb7c7c2f1f24b3eeab77930b2cec9433557414b95ab3f9e"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201204.parquet",
+   "periodo": 201204,
+   "filas": 505218,
+   "bytes": 13825042,
+   "sha256": "e9293697501636f3154a0969e0cd71c4bafbefb7e728907bfb01c389513445c2",
+   "huella_dependencias": "0bac31f93d1610ecdd7276848f04c75118dd4bc6f74d6879d5cec9c663889ddb"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201205.parquet",
+   "periodo": 201205,
+   "filas": 518423,
+   "bytes": 14302345,
+   "sha256": "fb48a3d5a37dd8f7f940d97e93dd2593abc2bfdd5c532321584f142d261b99f7",
+   "huella_dependencias": "0e9b34c313a30a73e68454e7596a4e95fbb3aa2f5594ade097fa8f2b6d318651"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201206.parquet",
+   "periodo": 201206,
+   "filas": 526933,
+   "bytes": 14805211,
+   "sha256": "94c62d0ab4668944252b11813982356f3de925ca34c5d47e8b460117a0f4faf7",
+   "huella_dependencias": "b3899deda06d5decb8180698f4845e45a0dbd0f0851dbdf7cc62702ad4956ed7"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201207.parquet",
+   "periodo": 201207,
+   "filas": 545131,
+   "bytes": 15503225,
+   "sha256": "21fa3bd1195604cff49c0942cdfd1866f9c4f9a7ed60ced369954d006c2b36cb",
+   "huella_dependencias": "90a13af73e58c432044751c6d7136214c8fdf6a7650035c66c06f372e6afdf5b"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201208.parquet",
+   "periodo": 201208,
+   "filas": 540793,
+   "bytes": 15304946,
+   "sha256": "4cb7b4cfa52a5f3a19471a811a91f55481849a2c80567484720957ccccbcce58",
+   "huella_dependencias": "03c9afa0b6ea66ec504adc830a9dd4b3a79f78f83785c163613057262161d1e8"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201209.parquet",
+   "periodo": 201209,
+   "filas": 490199,
+   "bytes": 13539354,
+   "sha256": "59d9e5c827cfbd45f9408788d2d1205a9a38465fb0185de16e00f6b6d5a15f28",
+   "huella_dependencias": "24c5b594b7052bdf63da8b94e1e23a64b9c30d2223376d06e29bfc48d07e03b1"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201210.parquet",
+   "periodo": 201210,
+   "filas": 515254,
+   "bytes": 14296851,
+   "sha256": "31b5f9a83787a8a1659bf42efe406c3135e5964fd8a4c9bf958a4c1f44ab82f3",
+   "huella_dependencias": "bc03e3f09748a8f5d8add696ad1b0127661ecdb0d21bcec54161f469168ce148"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201211.parquet",
+   "periodo": 201211,
+   "filas": 488006,
+   "bytes": 13757938,
+   "sha256": "e8eeb8b8104bb23d5f55f5931684c0207bc30fe0245e107bb0ec19304eeee908",
+   "huella_dependencias": "a0837f7bed93ba7a02a8b6489839121d86e0280bb894e5ba48ed5ed0054f6f14"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2012/parte_201212.parquet",
+   "periodo": 201212,
+   "filas": 494218,
+   "bytes": 14364967,
+   "sha256": "7458c7bd084a7a2142db776a4ee9bb04034f803d0b64a0c6b60d73c4fe87c29a",
+   "huella_dependencias": "2134427e13a61ae619268cb45472dec6429a62222416041b7bf11fe4007d7f8f"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201301.parquet",
+   "periodo": 201301,
+   "filas": 509519,
+   "bytes": 14328060,
+   "sha256": "6c5663f5a92f0224f9cc8cb4346672729a4d68379836c3aee7524140d5495f04",
+   "huella_dependencias": "ad5d12277e61dfdcb804e22641cfbe8ff96bd651cd6e3106004ca1f9d0528cde"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201302.parquet",
+   "periodo": 201302,
+   "filas": 469746,
+   "bytes": 13423187,
+   "sha256": "f9c909f4b25a847eaf7ea64de664ce3373be1e43d69cc93341ac7d87079cb3ad",
+   "huella_dependencias": "7f8737a4fbb0f2030f63866738461226b5d07cb14f07278b062fc3bfca4ad783"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201303.parquet",
+   "periodo": 201303,
+   "filas": 552312,
+   "bytes": 15538594,
+   "sha256": "066cffa5fb55008aad26f08e1d1509dae8edfee90728ac6ef7951ff766643f0e",
+   "huella_dependencias": "756a23597503d6c8ec5c6b88a7ab8c16ed90d85872a3ee64a6698022a7292bd9"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201304.parquet",
+   "periodo": 201304,
+   "filas": 536393,
+   "bytes": 15249826,
+   "sha256": "11b9127fa6845d93995244f8c67eca90c236eb710131bb3ecf858162fc05a642",
+   "huella_dependencias": "aa25bd83accea2b05ba3adb4def59aa5cc32a7453d7bf61b6846bcef3d193bd5"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201305.parquet",
+   "periodo": 201305,
+   "filas": 548642,
+   "bytes": 15482790,
+   "sha256": "77f1beaab7b17d5b37aaec7f7092eeae0f124e86f9e0b6d3507d860ada080e99",
+   "huella_dependencias": "354f5ecae52ed7a93cb56fe85cfed57f08631a63daad8414bdfdda6ad1fad0d6"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201306.parquet",
+   "periodo": 201306,
+   "filas": 552141,
+   "bytes": 16298291,
+   "sha256": "02362055bd3e27781edef8e1c341e81d47392476ddd0624e829c5141dff46a77",
+   "huella_dependencias": "6c4f4567b938c96124aba3d8187c2fa6dd34240d9db1558177c89ffd8437bcbc"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201307.parquet",
+   "periodo": 201307,
+   "filas": 571623,
+   "bytes": 16635138,
+   "sha256": "7fe01f66c7ffb2a4fcd80356e39db897ae99df495e5628f768f99264996ab338",
+   "huella_dependencias": "afef884c433e0271c9f7cd8b14d19d71880d5df73543fddaf1425d657d0fee8b"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201308.parquet",
+   "periodo": 201308,
+   "filas": 562921,
+   "bytes": 15998749,
+   "sha256": "a4986dcc387fb2dc7d65c6dd14fccf3f96186034ef2b43b5c275aa2ee55cb8bf",
+   "huella_dependencias": "92d5f010b83c44d905c23dfacc5a9edf28058730c048ca7b8a830fa2b23b819c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201309.parquet",
+   "periodo": 201309,
+   "filas": 510806,
+   "bytes": 14069509,
+   "sha256": "d848abd309c1dd7e08ed0ad6ddff6f1a69c7325593235b06d5e3a35fdad2560c",
+   "huella_dependencias": "e1a1c0447ec94d889dcec76101773dd5a3fa9190eef23a7b18c11bd978171c96"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201310.parquet",
+   "periodo": 201310,
+   "filas": 535344,
+   "bytes": 14433704,
+   "sha256": "e56df73a90cb9c17e23ad054a45c5a848628815a59f00965904c0feba41d1aa9",
+   "huella_dependencias": "1ff6f6c92d977b69030b9fa084af09020f09cc5415b932d1e892313c5ec2a356"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201311.parquet",
+   "periodo": 201311,
+   "filas": 503296,
+   "bytes": 14053144,
+   "sha256": "ea4db4996adc17dceccc775e22cdf2fb4be4658473330ed41df6e27f69b24875",
+   "huella_dependencias": "6e81e0c85ab5971aed04b24b88158cda19a3dff62f849360fcbecd12b5892200"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2013/parte_201312.parquet",
+   "periodo": 201312,
+   "filas": 516739,
+   "bytes": 15489791,
+   "sha256": "4c4baecbc7cd98bc3539ae1dfcd1c2a69488357ca48805a01a87799aa4fe1a26",
+   "huella_dependencias": "f4f308498876447fd8b5a55de0faad51082bdd5f1bf1aa4cfa47a28c3793c179"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201401.parquet",
+   "periodo": 201401,
+   "filas": 471949,
+   "bytes": 13895847,
+   "sha256": "6eb1ffd92a1e5af2baad52f063f0446b9fb73cea61981daba2eab8a48a36348d",
+   "huella_dependencias": "4befc1f7a9d24f3c2ab1fb52b89eebb3aee111db5373eaa9395fc9c0d5b8a50d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201402.parquet",
+   "periodo": 201402,
+   "filas": 430602,
+   "bytes": 12753645,
+   "sha256": "4180b29b816c2886c0bf20635658e26efd42ea71f4d5aabfaab9a97342f4227f",
+   "huella_dependencias": "37be484ce1bd90bcee752564461660e8634c234e8a425bff79e4c489143cec6c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201403.parquet",
+   "periodo": 201403,
+   "filas": 503758,
+   "bytes": 14360870,
+   "sha256": "f93983fa82a09ec75ee195b226ce2b2b5c85a861225f75c95f6d28a4db46ed74",
+   "huella_dependencias": "d62fa5fe2d039765d6f6ea0fd2d54acc300382ef088b99870a6a521b9ee278de"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201404.parquet",
+   "periodo": 201404,
+   "filas": 483499,
+   "bytes": 13633400,
+   "sha256": "d0154c88b14199d5d4946e09935d7cbe196917666ae60b593ec7f727340186ef",
+   "huella_dependencias": "1fc8d057934e7ec99007fce3251b813a9623ff0ea9198137ab59e150889952fa"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201405.parquet",
+   "periodo": 201405,
+   "filas": 499278,
+   "bytes": 14353272,
+   "sha256": "61b5e9f452e00a627a1b20a707a02e8bfd8e57a7d728d5165d1b9c05954268a8",
+   "huella_dependencias": "212ffbced1fabdffeca05982f006fa3e4ae52c5d8e353e59fcd420c3d28875be"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201406.parquet",
+   "periodo": 201406,
+   "filas": 502617,
+   "bytes": 14635260,
+   "sha256": "d376c8e14dbc674a39fe79e64ae0fe1120e36ecb37c4ae498d42efcd4def479a",
+   "huella_dependencias": "9d3e442a2b06de83d301c703c90ee2be9d2bb3883ff3234a1ad435388b51636d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201407.parquet",
+   "periodo": 201407,
+   "filas": 520880,
+   "bytes": 14880780,
+   "sha256": "c1477a122a795ba7bba3bcf44cca85089f436faebd3929bc0529cba956975d7d",
+   "huella_dependencias": "d95c97c0116cca594ee17647143b55e6e630c44cc971a109b820d8c334367b8a"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201408.parquet",
+   "periodo": 201408,
+   "filas": 507491,
+   "bytes": 14484733,
+   "sha256": "2b583199ca33f845a4aadeea8bba0d33cee235eb58716f0dae3b688a38b587a7",
+   "huella_dependencias": "d22e2c0af698ecf18fddc0a1d7079ea373e3a0f61125c1913c391071a215032d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201409.parquet",
+   "periodo": 201409,
+   "filas": 469489,
+   "bytes": 13077151,
+   "sha256": "8a457215339ab28b6ad506b388f589a748385865c95330580d5bfbc07e057055",
+   "huella_dependencias": "3a2642c4129479f8cfb45391504975a91c2173e1be9e4b77fea94eaa77fee031"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201410.parquet",
+   "periodo": 201410,
+   "filas": 491011,
+   "bytes": 13698938,
+   "sha256": "9ae345cdf2ddefd6be519070086d8a9e6f2c61a023a302eeaecb2b468b8075e6",
+   "huella_dependencias": "323b7de076988c2f1d140d998f0c2ca20b4c02d4b3527a6f7ab324cab55ff815"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201411.parquet",
+   "periodo": 201411,
+   "filas": 462054,
+   "bytes": 13334604,
+   "sha256": "37bf8a4a924c2c3f2f0bb382aeafe8515df7b93d5cc6eb47ddbe1e7b426fa1c1",
+   "huella_dependencias": "d5ca35cda0e518236adff40dcd0f7e4c7a23cc752122a0c3fd2284560b310b8c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2014/parte_201412.parquet",
+   "periodo": 201412,
+   "filas": 477183,
+   "bytes": 14099240,
+   "sha256": "28716c2b15f95267590b8557c8eba9348c234c82869428b404e786b0d730f12e",
+   "huella_dependencias": "72f1853c43f7c6a324a839d2fcbd16d58bb56cdf8cf4d8a5c4534d76594f5cc3"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201501.parquet",
+   "periodo": 201501,
+   "filas": 469968,
+   "bytes": 13552646,
+   "sha256": "0acebe6f06582ffa1eea71467455356b6de5dd440036bc3c970f0637faf236db",
+   "huella_dependencias": "3b98476db34f9ecef5a8bbc578a09b7b298158ac2d099e6d1ab3b6d29b3da1a6"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201502.parquet",
+   "periodo": 201502,
+   "filas": 429191,
+   "bytes": 12683790,
+   "sha256": "c45bc92c63a0b459a2be0688e8896af4390bde4b4f8fc7ab954ef46127f91177",
+   "huella_dependencias": "4ff258d4ae9c060ebd1dd9a64fc2e921de111d1d560d11837c177aff5bf026bb"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201503.parquet",
+   "periodo": 201503,
+   "filas": 504312,
+   "bytes": 14441435,
+   "sha256": "a492798798bf3b6941753aca407f731b490a8bb89a40dd7a690c6cb5288d36d3",
+   "huella_dependencias": "f93f481f8e04f7405323309458247bd808eef3f7dd23774ba48a5273aa78d04f"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201504.parquet",
+   "periodo": 201504,
+   "filas": 485151,
+   "bytes": 13564438,
+   "sha256": "dd50c03caebb1c32ab880459b4cd4020ee18901749ff93513a73c37fb0bfb531",
+   "huella_dependencias": "761a3c935a41dec9a3542fdd74cf65bd5808129db2fca68b47a8b2ce47006ef1"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201505.parquet",
+   "periodo": 201505,
+   "filas": 496993,
+   "bytes": 13977722,
+   "sha256": "ef2964f05170389699636d358c98cf8b83b3d4f35acb002d131d560db975ccfa",
+   "huella_dependencias": "5691b719b6353800c71312fc7a26e1ceb7f405e417b564471c8b91fb0e274017"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201506.parquet",
+   "periodo": 201506,
+   "filas": 503897,
+   "bytes": 14845843,
+   "sha256": "8523da18c306ea1da3df8ac968a8cf09366f19654c8c9d8866f0011b7cc511c5",
+   "huella_dependencias": "fd08db5237dc413ff400fd2686aea0449cdb4fa9902380cf4c696306631afc2f"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201507.parquet",
+   "periodo": 201507,
+   "filas": 520718,
+   "bytes": 14937319,
+   "sha256": "5eada6958c0ca7cc2f66e4267c48b57e3ee800d95fad774474399fd2ead2ed92",
+   "huella_dependencias": "3958bd7e38b953447c40061144c6ef90f88146976993a68afdf8fe64701dcb69"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201508.parquet",
+   "periodo": 201508,
+   "filas": 510536,
+   "bytes": 14563549,
+   "sha256": "269042fb6a8e8ed283e24d3d60b3bbce186655bdb2d6eac63922bf48f7c8a82b",
+   "huella_dependencias": "9e27e0ab7aa83f92d29bb239d087692062e88fb481392aefc10659b3c13d0502"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201509.parquet",
+   "periodo": 201509,
+   "filas": 464946,
+   "bytes": 12791732,
+   "sha256": "98aa3257daace482dc2843b54105a4477e3a3b80321c95f600b05d33d3931fcd",
+   "huella_dependencias": "3c180ee1251f720bf5b984d55813508461bd221100cf299219c773fb5421ee41"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201510.parquet",
+   "periodo": 201510,
+   "filas": 486165,
+   "bytes": 13379503,
+   "sha256": "1fb1a0c07c7c351fa2f9444561d2f067e7cec0c7090b40c9bf8c919cf3291258",
+   "huella_dependencias": "cc6e3c8c926890208d903982d83eefbd9c4dfe565cd74c25d4b1c1cce1bf78d4"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201511.parquet",
+   "periodo": 201511,
+   "filas": 467972,
+   "bytes": 13316724,
+   "sha256": "90699f558aa9d88991ae3fa68fee9922a5c7a5ddd118477e81ca1da0015b4d22",
+   "huella_dependencias": "06e9487036f72eb3d821117bea5f5a895d64e7937247b16aa9f312e1b34e3a38"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2015/parte_201512.parquet",
+   "periodo": 201512,
+   "filas": 479230,
+   "bytes": 13993065,
+   "sha256": "53d5e3e75536952409436fd2c9de222477e54d6a0a6c32bb8ee5b3828557a131",
+   "huella_dependencias": "e9706505de9a01d7bbd343ae5a47bda6c52309ac78b8df07ac0ec19352a962ab"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201601.parquet",
+   "periodo": 201601,
+   "filas": 445827,
+   "bytes": 12781779,
+   "sha256": "630a91a7e885c5ec5ec600c842b06244cc4b52ec43621ce01a0c32f3c780744a",
+   "huella_dependencias": "854fab3f739a18d6e49c56ca7dcbb898ecc71ece40759432cf23c21bbb82e5cd"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201602.parquet",
+   "periodo": 201602,
+   "filas": 423889,
+   "bytes": 12068322,
+   "sha256": "e415b3ffaea98d7b67fcd3f045de01b7a71710c0d7a98f0a5ab8dc6e118e2ae7",
+   "huella_dependencias": "87dcbfa630c60ec0023d49d73968ffe8a73496fe9597eeafe17d30847a3e8c65"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201603.parquet",
+   "periodo": 201603,
+   "filas": 479122,
+   "bytes": 13650712,
+   "sha256": "00cd6753815b4f1afb4e0efe23745d6940e2ce03710f3235327490ed8300b6ac",
+   "huella_dependencias": "e45cb78ecdd3ee0e2128f7d421ccd92068e8d92b1b945a62fb64948db2c3d990"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201604.parquet",
+   "periodo": 201604,
+   "filas": 461630,
+   "bytes": 13113312,
+   "sha256": "8a3db69608e9685d280fba9fe5937009fe152000349470d237b94553a0dcaf00",
+   "huella_dependencias": "4928d139c3ddb1f5e3a5a0b8aaec85ae9627bb534bbf1fb12615bf1558c9b09b"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201605.parquet",
+   "periodo": 201605,
+   "filas": 479358,
+   "bytes": 13308091,
+   "sha256": "094a7911cca0f08e20960011aef483da0ae1a3375828cc2c51fdcd4fdadd4d44",
+   "huella_dependencias": "0f5ac28155c1c287cafb0df93e69c5b7e588bbc9b280cb95da2f86e3a0fb49ac"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201606.parquet",
+   "periodo": 201606,
+   "filas": 487637,
+   "bytes": 14115073,
+   "sha256": "62881b4f8ad1c9e132be997b79f2a31d08b41409c779d3a1aa5dcab6f7894fa2",
+   "huella_dependencias": "77228928ce9e657d2f4e42b4ba67cc9d08ea338a787f3e2eb7594c7a896c32f2"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201607.parquet",
+   "periodo": 201607,
+   "filas": 502457,
+   "bytes": 14998825,
+   "sha256": "0d91b072c53eeafcc29abaf3ca4fed9617797f77a7a603624b8dd72fe78f8c6e",
+   "huella_dependencias": "2a28489a6f246f4dc1669cb411de9a96f73a4e928c37bd42b5c6bdbfd5d55d1d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201608.parquet",
+   "periodo": 201608,
+   "filas": 498347,
+   "bytes": 14735286,
+   "sha256": "361022c909f9d722e992c96dcbda466a568ed8af5570edab8de19b4a56085201",
+   "huella_dependencias": "523d4d0bfdc4ec38399c33bf55fcfb1deb72e8a400ebaf790655874038e231cb"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201609.parquet",
+   "periodo": 201609,
+   "filas": 454878,
+   "bytes": 12942154,
+   "sha256": "c4fb324a747e35442fd54b6f6b68309bbadfb58b7734aa20a94949bed8882568",
+   "huella_dependencias": "fecb1151d9a4ab222c429b7fdaa485380947f362aa6e3423192a5bd2d081c31c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201610.parquet",
+   "periodo": 201610,
+   "filas": 472626,
+   "bytes": 13329304,
+   "sha256": "a15e343ab28e862d9869a91546058a2a1cfc6cc8bfa970c052a99d8326a730e7",
+   "huella_dependencias": "19a53961e7825653ab8ca5267ab4cb0cbffefdc8d1050e139c5491e441a93f2e"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201611.parquet",
+   "periodo": 201611,
+   "filas": 450938,
+   "bytes": 12990472,
+   "sha256": "c6e85e4561517f521ae1cb2917d3e3bc29be4811458a80a4df33f4ea7f2e39d3",
+   "huella_dependencias": "e621c313cbb2390ef09cc6873306a07d540a9494a020555362d77361d70d0904"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2016/parte_201612.parquet",
+   "periodo": 201612,
+   "filas": 460949,
+   "bytes": 13537253,
+   "sha256": "06e1a15794ec29306c72dbaaf042875eff61215dc8f7c0306de3e8a53bdde024",
+   "huella_dependencias": "bd1c573327349991c4140b04181a29df51b8f680381d1065d5d8a88611ee35fa"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201701.parquet",
+   "periodo": 201701,
+   "filas": 450017,
+   "bytes": 13737350,
+   "sha256": "9048b594af32f3f6a48363b46e0912082aaf127d3f4c2daed143dba401d2da62",
+   "huella_dependencias": "e372a1e56f5328d78fd18f3ec789ea7c8f571bea2c58574726d030457d050296"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201702.parquet",
+   "periodo": 201702,
+   "filas": 410517,
+   "bytes": 11711140,
+   "sha256": "9cf26d4b630c6521d40e9e911e703d78eb26571db986d3725be8b32905b29f3c",
+   "huella_dependencias": "776e630913a8918c2f6f4b08020317e95780f929f06e9f7cb85965a3010897a1"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201703.parquet",
+   "periodo": 201703,
+   "filas": 488597,
+   "bytes": 14091151,
+   "sha256": "dc9805760c642ebfb6d68ed7e450b4401b79f13b78c9dbd9455bf871180ade05",
+   "huella_dependencias": "299afd3ceca0163a55c45ba865931b1afc27bd58dde01afc7ba9ed9e8b7f9427"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201704.parquet",
+   "periodo": 201704,
+   "filas": 468329,
+   "bytes": 13432079,
+   "sha256": "a9852bf76b85f86fe1719656e365693cc90645d4d52efdf117ec499a11baa7dc",
+   "huella_dependencias": "629b2aeb80f42c671bf3fbea7f79b11dc2b2c2553797802811b9468420a10668"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201705.parquet",
+   "periodo": 201705,
+   "filas": 486483,
+   "bytes": 13811973,
+   "sha256": "2658ae8e7e77c780743947ea6a299bd8e41dba60b479570362b11efece25a87d",
+   "huella_dependencias": "c3173d0cf4d11cbbc184121ae2fd0d175e3bc8c53f75f6c63ac649d189160cae"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201706.parquet",
+   "periodo": 201706,
+   "filas": 494266,
+   "bytes": 14558423,
+   "sha256": "22ce48fe03fdda41da37d2487ecc5255fc232d8cefb728aed63b8822ba0ec6c7",
+   "huella_dependencias": "11fed1b3fa4ffcb820f267927aa9776e44740bf371b1526cb040607848fdedf7"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201707.parquet",
+   "periodo": 201707,
+   "filas": 509070,
+   "bytes": 14456517,
+   "sha256": "f144933d449d6d102a38f3c0ca7eee4d76d8ffd12256dd778efa6311af51d77d",
+   "huella_dependencias": "7eceb30b48275ded78fe7f884ec699c0762dc3c86440b33e433aee4c688ea52e"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201708.parquet",
+   "periodo": 201708,
+   "filas": 510451,
+   "bytes": 15013792,
+   "sha256": "51eba135122749027e361f8744d25293fa619b532db85325daa4582f857ffaef",
+   "huella_dependencias": "a00a7f71cfa15eab22069ac786d874acd860a9c30578e44ca08b9d0690acd1fb"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201709.parquet",
+   "periodo": 201709,
+   "filas": 458727,
+   "bytes": 12852298,
+   "sha256": "641da8e62cc8e853705bd5f8cc5a5d7621b47fd4850c4055ca56c1108b08357b",
+   "huella_dependencias": "7129cfca69e51f80a859baa999a7074dc2dce4822e9b2d261b208475f579331a"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201710.parquet",
+   "periodo": 201710,
+   "filas": 479797,
+   "bytes": 13293269,
+   "sha256": "fe493389fdac4ed054fadd3fb1398ea3bd0fa65755b86677621f78eb1dc2e211",
+   "huella_dependencias": "6eb9628a9a2a4aab92ff9f43b2fb862fdd944396b1dbb600632991ef8b39f957"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201711.parquet",
+   "periodo": 201711,
+   "filas": 454162,
+   "bytes": 12627632,
+   "sha256": "8963c8600f6d613230620c9738bc20ec4d0338c2afda53653812de0ca1db6fe0",
+   "huella_dependencias": "ac5d398c186a5acdee46d9f3080cc49917190f53b318e2fb76b6c78c0baa83f4"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2017/parte_201712.parquet",
+   "periodo": 201712,
+   "filas": 464205,
+   "bytes": 13580202,
+   "sha256": "2bc75299ba9d38e97a8e6070cc64411ade064bb4a1b73df8ec864c23db3fa595",
+   "huella_dependencias": "c67ed7c805b9173144251206deac7b073851a1817d711f400ef7be85aabb175d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201801.parquet",
+   "periodo": 201801,
+   "filas": 570138,
+   "bytes": 16927988,
+   "sha256": "443494abb93075493b49adc2f4982463534019e930c34509d64497aedf28e572",
+   "huella_dependencias": "2b66b7d30f69b77dd58edcbaf261c5f097511879643f36ba049641ab159d50b3"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201802.parquet",
+   "periodo": 201802,
+   "filas": 520769,
+   "bytes": 15470509,
+   "sha256": "bd19174fab3d3f174c4513375d81583fd19584f77c5d4a7713005d5dcd524e11",
+   "huella_dependencias": "ca246304f43c8495cb6f9d4b80e14dbb029cc7fcc15011e9eaceabed6bc0e89b"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201803.parquet",
+   "periodo": 201803,
+   "filas": 612034,
+   "bytes": 17795403,
+   "sha256": "4f5d4b8070ebc2e4a1dcc2932c2946c339cf2151c319ab4d5c6c6e8b200771d7",
+   "huella_dependencias": "65cbb38e6c95d44f104607ef880ae486d687d1bad25cbe3d239f8eeb99e19321"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201804.parquet",
+   "periodo": 201804,
+   "filas": 596078,
+   "bytes": 17789339,
+   "sha256": "255c89e3c83039fdf6e8620920b56ba7162530aa3e9c16f3861e743425b502a6",
+   "huella_dependencias": "d67a472a8d673cdd6baa22d51a61824a08612008c8fd5ec88138a64845f09458"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201805.parquet",
+   "periodo": 201805,
+   "filas": 616573,
+   "bytes": 18245985,
+   "sha256": "c7b0e09b5cd422c517a0ad7448a87cd26e1706896a35053b560e699cb76eff4b",
+   "huella_dependencias": "e9dc7dcda97ce9ec6498d8843208d1392fe0426fd1076f8e64cae68613d2a6fa"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201806.parquet",
+   "periodo": 201806,
+   "filas": 626217,
+   "bytes": 19025850,
+   "sha256": "44767e8c2ff5a0301a89b891d6243abcd9013082c439a8c2945fd1075c21927c",
+   "huella_dependencias": "929e05c1947065c0537395e3249250faf6ea89057796d4e143593fb8daf38daa"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201807.parquet",
+   "periodo": 201807,
+   "filas": 645317,
+   "bytes": 19354401,
+   "sha256": "c7d0fc2fbd629377c90a04bb47ae022a3434a75f8e39cfedea53ca0ef8c570a4",
+   "huella_dependencias": "3d5d9a15e361ac13b8a368f25a5eb34a19fb45a12484272bbb2201007911f4f7"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201808.parquet",
+   "periodo": 201808,
+   "filas": 637103,
+   "bytes": 19241272,
+   "sha256": "429260d5b5d1e14bb2a28b2d3d7c5bc6b265cea87790c6d0f949deb7db72c089",
+   "huella_dependencias": "e1e5af208d68c4db377114ba3edc95087dde12112a3d3ec7614f708675b144bc"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201809.parquet",
+   "periodo": 201809,
+   "filas": 585765,
+   "bytes": 17177988,
+   "sha256": "f3ad5f7012989190efd7d26c3416bba7ca449b5d72809b036193feba4f566886",
+   "huella_dependencias": "1c84737abede5f1b261ed977a93eca2cd33882259a31028bb1b71619ab7c3f2a"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201810.parquet",
+   "periodo": 201810,
+   "filas": 616128,
+   "bytes": 18080726,
+   "sha256": "6f2e8e273bd1dafe0322542a41fc0b8b309330d5d6983c775bf1a70a1309ad37",
+   "huella_dependencias": "972c6096d8ccd6e1bb51fb3d8c497eaecbe27b6858f548f9961e802230e3aff4"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201811.parquet",
+   "periodo": 201811,
+   "filas": 586231,
+   "bytes": 17529074,
+   "sha256": "80889b585d1d0abb4d00921a56b18c2e1648a61d1db4256b8608913496fb1bd6",
+   "huella_dependencias": "0161ad4d6ced2db7f0454c6c9256148b4853e4bc777beb63423717870749beac"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2018/parte_201812.parquet",
+   "periodo": 201812,
+   "filas": 593842,
+   "bytes": 17679097,
+   "sha256": "1354c33376371f4f7a505b43bf7566c7343a3da1f74498da69706cf56857a255",
+   "huella_dependencias": "950224b1a4611b7a41f99a2c89f666a31c1bbdec621f440e8bffe0ce52c081f1"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201901.parquet",
+   "periodo": 201901,
+   "filas": 583985,
+   "bytes": 16676216,
+   "sha256": "f19353e3f495798ddeecbc81f9435e48dfd293b89b6a6832cf876ae5945caa39",
+   "huella_dependencias": "f7e801c5ca9bbec61120860cc7ee21dd0fecf9dceb310ed0e26c51c8416d2721"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201902.parquet",
+   "periodo": 201902,
+   "filas": 533175,
+   "bytes": 15758023,
+   "sha256": "0cee43019be4f9562b3cec5fc1673ea346e68fc725453eeb9783d0e9de21d96b",
+   "huella_dependencias": "199823d14773508d086abee935414ec260a45d219de368a71edf3714c33edf58"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201903.parquet",
+   "periodo": 201903,
+   "filas": 632074,
+   "bytes": 17956826,
+   "sha256": "27b68f2cc5d8e71bf9f891b514f644bfc329ef908b027c6d921d450a07ec6848",
+   "huella_dependencias": "fb7988ae2f2832c4dc78403f2c728ebe08c1dc35e4ebef3ce7f565fba75b08b6"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201904.parquet",
+   "periodo": 201904,
+   "filas": 612023,
+   "bytes": 17456713,
+   "sha256": "9faedfa127032074b426128cbe828586e2d13a667a44d41f6fa25dbe25742d41",
+   "huella_dependencias": "9a52d8cab7ead8b0f6107d012d6b50aa6dc757475f6e7a2c40224d9dec0f56c4"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201905.parquet",
+   "periodo": 201905,
+   "filas": 636390,
+   "bytes": 18405104,
+   "sha256": "6da274957697a4220627402196b72b8173fc714e38804f476904422e467a4eec",
+   "huella_dependencias": "59e6c66b50b408b0facced55fb1c432a2c97968edb00c123299215dcf15794bc"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201906.parquet",
+   "periodo": 201906,
+   "filas": 636691,
+   "bytes": 19076766,
+   "sha256": "30417a7bc0fc705e986e6a02192ccf3333a4048f33598d6c4b2cc3d3d4f6ad9f",
+   "huella_dependencias": "3c011d8bb19b70b8c7096b79c52080d109df4e9fe3406a5698957505457bd088"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201907.parquet",
+   "periodo": 201907,
+   "filas": 659029,
+   "bytes": 19024791,
+   "sha256": "46e85ec6b81e91a5cd515100d87b82addb934971ffee2e434dd4204f1d44e993",
+   "huella_dependencias": "a311a059177baa9888bd23fc1d008a9de78a817a94cdc5eda1ff3c437bb49c32"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201908.parquet",
+   "periodo": 201908,
+   "filas": 658461,
+   "bytes": 19248661,
+   "sha256": "3bb61654d06637d80a0aefac1933924c16bbadfea27584e5a7f07afd70faf4e4",
+   "huella_dependencias": "59e802fc19665b9d97c331b4c156913f9ba2c3e3c9f4b111cfe467c73ece6a57"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201909.parquet",
+   "periodo": 201909,
+   "filas": 605979,
+   "bytes": 17035984,
+   "sha256": "a8780de3e49432885d5e96ca1703220c4f173d083e243b822e841ef00b72e564",
+   "huella_dependencias": "47a51c3086c632f27f0abb2f06f1d40554e00c1e544d8478a2deb68a92601819"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201910.parquet",
+   "periodo": 201910,
+   "filas": 636014,
+   "bytes": 18159016,
+   "sha256": "4a6ab341c00ba2a0ca59251eb9039f661377bc2aad481269350e4f54dabd8245",
+   "huella_dependencias": "6638f1fe08e2246d93428f40469ca7cf1a4693a6914617f86fc05c6a7d9b682d"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201911.parquet",
+   "periodo": 201911,
+   "filas": 602453,
+   "bytes": 17213326,
+   "sha256": "92e5c6efc8a626f63cac7309baccddc0bad53284cee70b6326a0c08a155861be",
+   "huella_dependencias": "1741aecea483b18a422e1f6101693c4c1fcfbb1b2af2a42e1aea5ece2837a744"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2019/parte_201912.parquet",
+   "periodo": 201912,
+   "filas": 625763,
+   "bytes": 19591770,
+   "sha256": "ddb302774988eac74a6ce21e5f05457705a22520c8aabeb821e92a192de922b2",
+   "huella_dependencias": "547dec60b4d4c3a2f80bf813278676da9f4b6d16a2723455a826cdbc7e5c2e27"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202001.parquet",
+   "periodo": 202001,
+   "filas": 607346,
+   "bytes": 17531962,
+   "sha256": "3d6a13f24675fe4fd8ee13dcf03de57468fc1af0adfc2b6019b5f16c3187e255",
+   "huella_dependencias": "f6afe29a132684ca9f947eb23d345652f7d5950730a9503784c5097a94b6c076"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202002.parquet",
+   "periodo": 202002,
+   "filas": 574268,
+   "bytes": 16250019,
+   "sha256": "d9feefbde7e96516a4c429d90e88e0873c98f58ee7b2dd2b6de83e777e91f18a",
+   "huella_dependencias": "63dacc2f63917df3a6324881b3194dee83fe47708b365c4b6cae5f5b7566bacc"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202003.parquet",
+   "periodo": 202003,
+   "filas": 648229,
+   "bytes": 17045586,
+   "sha256": "d8ca50f1ee99c3ecdd91a252938eaff84fa96d043dc685edcff8b0b42885e697",
+   "huella_dependencias": "c67259ce45d3587832ba04e3bc9144681b57ac0a9fb244b2c5c74cf362343256"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202004.parquet",
+   "periodo": 202004,
+   "filas": 313382,
+   "bytes": 7207340,
+   "sha256": "5eaf05d803d92da63d9d22136b1a199d56b1d6928c68e2257dd6fa626be2f42b",
+   "huella_dependencias": "3c84e71f3539fa41dfd5560c0ea6328bfb4f372a7dac8002dcefebb93b3152c6"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202005.parquet",
+   "periodo": 202005,
+   "filas": 180617,
+   "bytes": 4539085,
+   "sha256": "613a08a48ffe7175ab257ea63ddaef41766efdf516e8e728fa2695ae3d71c1e8",
+   "huella_dependencias": "095c23ed0b3512883c9da863747954d9013c465b4a80dc146ea05899d886fb67"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202006.parquet",
+   "periodo": 202006,
+   "filas": 223732,
+   "bytes": 5864410,
+   "sha256": "6092d5a8540f95881d4869d233bd7185a18f7573b940d761dc35f586452c5c4f",
+   "huella_dependencias": "588cae48593739ba87cfd690963bbb2b0dfda846a9a693f93e76477e238ecdbb"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202007.parquet",
+   "periodo": 202007,
+   "filas": 352888,
+   "bytes": 9147516,
+   "sha256": "48bb15d73b1d642fea821ec51ec80e9ea4c1a5389e7dd35a38cea6b11f62d32b",
+   "huella_dependencias": "25c98658a880d5ab977e2bf9329fded70aa9b78389b6cc559ec47d445fbadd3c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202008.parquet",
+   "periodo": 202008,
+   "filas": 376715,
+   "bytes": 9811557,
+   "sha256": "558f2eb9044ceef557716f5580bdd893adba04af98d9821874df4170ea9f5a28",
+   "huella_dependencias": "bb7a7291102a04b7e856667c71ad4c6ab24050e4b3e013b6b60acdc5945af898"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202009.parquet",
+   "periodo": 202009,
+   "filas": 323347,
+   "bytes": 8284242,
+   "sha256": "5bd3729baddc0f3720f45194fd9f90cdfc1f4cebc4fce91632088c6d72064964",
+   "huella_dependencias": "800c3ca705dabb15425ec0332fa61d90c978848888bff6ca40faa2a3bb064276"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202010.parquet",
+   "periodo": 202010,
+   "filas": 352106,
+   "bytes": 9402314,
+   "sha256": "5aa319411de8fb216437fd759ac995c10de227b0f606d89f2d58772300c24d4c",
+   "huella_dependencias": "819a437093aecf286272ee5d07f96979f9cc230e444fd3d19fbcddadb9fe1f6c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202011.parquet",
+   "periodo": 202011,
+   "filas": 364367,
+   "bytes": 10039105,
+   "sha256": "b7285f7ed36dc614111d3a221db0a57e25dd1eeff83f698b4887ee39eedd16f4",
+   "huella_dependencias": "a356bdf712bba2a8df5b3cc48214dc544d9cafda8f842fd125243c09bbb89cb9"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2020/parte_202012.parquet",
+   "periodo": 202012,
+   "filas": 371357,
+   "bytes": 10462263,
+   "sha256": "72cee8aa49dc527523615fdde158869b7cdbec08d012715ae2aa4fbb1ac532f2",
+   "huella_dependencias": "bb95f1c8ee1cb5e1e85f646a03eadd43494bff2b6c2cf17db30e69bf59a541e4"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202101.parquet",
+   "periodo": 202101,
+   "filas": 361428,
+   "bytes": 10131462,
+   "sha256": "6b6c99bcad5a3f84399644d5f7ee45be70f664fc5d0898a2fc0ef4e20a4d36b3",
+   "huella_dependencias": "2b27c63a92a84d53d4a3557ad538779bd9054c5cec4966accb12fbc87b505aac"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202102.parquet",
+   "periodo": 202102,
+   "filas": 332468,
+   "bytes": 9444531,
+   "sha256": "79451e25b5ef37b467a5c2a6b24b63ff803fae9438acea2ec7323682d783c3e1",
+   "huella_dependencias": "daea7597b49fb0a8dc2733506ef0c90af8d84383ce404524f91f93d2b034416c"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202103.parquet",
+   "periodo": 202103,
+   "filas": 444476,
+   "bytes": 12324284,
+   "sha256": "c7bd893c6c7f3865e79176f52ea367b0ffa701d507f308df67d7cf14391fbbf9",
+   "huella_dependencias": "7331b0481144f20d1948a31c3b654d6d1998b9d9035793318a5798579a58d766"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202104.parquet",
+   "periodo": 202104,
+   "filas": 450637,
+   "bytes": 12364403,
+   "sha256": "a7f48b964a5562d242a165f6f4515fae4177190bc5eb8a7a98d5a379adcbf368",
+   "huella_dependencias": "9cae75db55bd364f7e498a0fb29c3121aa6998a40297e4ec2a87102f04f2f7e0"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202105.parquet",
+   "periodo": 202105,
+   "filas": 495544,
+   "bytes": 13435794,
+   "sha256": "55cc4ec6bfbb89c03379405787563eb0e5e2787ef00fe71762418e74f79020c7",
+   "huella_dependencias": "48121d879662fb020d6a605c6532b012fe46f57e81abb71894479e19f9eca7e5"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202106.parquet",
+   "periodo": 202106,
+   "filas": 546124,
+   "bytes": 16019011,
+   "sha256": "dfe5111f1012ee6de7c451f3b735ed1453c6fe8b48935be47487d24369fca1f4",
+   "huella_dependencias": "a4f5e7249b5e6b713d551cd1b521d7f03e4291e24b45bc5ea51878a2c6f14222"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202107.parquet",
+   "periodo": 202107,
+   "filas": 583258,
+   "bytes": 17273956,
+   "sha256": "c44c5d8feb5b615ce868686cbd6da19376e34407bdc2a71a243d94d1c56e731f",
+   "huella_dependencias": "6e09cb4ffc8003b39a8a0298400df09a85a31ec8baa99f80b2257d850e7c8c91"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202108.parquet",
+   "periodo": 202108,
+   "filas": 579179,
+   "bytes": 16907344,
+   "sha256": "2d6f4cbbaf37e10ef0fa51aa9b3831b90c331d2977b06bc741f4e7e2cda53fd5",
+   "huella_dependencias": "7d71fe5ef01b28a321d39a73288daa9a08b48930bca2b24f15dcd6d932694977"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202109.parquet",
+   "periodo": 202109,
+   "filas": 538051,
+   "bytes": 15244562,
+   "sha256": "fc493eccd155c29a72f8b123012f672b4743defb305ea307d47965b9b442e52a",
+   "huella_dependencias": "03b957332a1fce0415b2d7f792e6da2ea3b33deec40c0c1fd6ba1129d0ba136e"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202110.parquet",
+   "periodo": 202110,
+   "filas": 564788,
+   "bytes": 16448552,
+   "sha256": "a62b994c43a4617ba9f76357d9c4ea4f330d60f8610af1204ff262c085e628ce",
+   "huella_dependencias": "795140ddc64c61547348bcd30e51ec143b7f1e75b1dc810bd6562115a859e0e7"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202111.parquet",
+   "periodo": 202111,
+   "filas": 547559,
+   "bytes": 16032230,
+   "sha256": "daa5206e7ce761fb84468264fe110392e6ec14e9bc7f511342e65d11faa0f40f",
+   "huella_dependencias": "053ce1c78769bc6859191bb3810b01f56c72457fed7e4680debd11d18c234fef"
+  },
+  {
+   "archivo": "datos/modelo_dimensional/hechos/fact_vuelos/anio=2021/parte_202112.parquet",
+   "periodo": 202112,
+   "filas": 551885,
+   "bytes": 16583953,
+   "sha256": "8d7539c4d4c81619c8ddffe3d885cac3dab17cb2d60af2e14db83c9d8d9e6799",
+   "huella_dependencias": "bfdf21eb5013e057cba7d0b033a04767fd0cc4c422361db4a2f37b9768b263cf"
+  }
+ ],
+ "tablas_hechos_y_referencias": {
+  "dw.fact_desvio_aterrizaje": {
+   "filas": 165854,
+   "parquet_sha256": "3eed555578145a32ea810674834d27b6fc5c4bd99aae3b4b7f45d0d1c509efa6",
+   "csv_gz_sha256": "303bf8d6f35e4622a270c4c33d3cc83f06fd8582f86d505dcc07ae79532e10f8",
+   "huella_dependencias": "9e939faec25e8ecc02bfe7f4d38f8b9c03abb021c93ad14de253b490eee2e24c"
+  },
+  "ref.calendario_dia": {
+   "filas": 4080,
+   "parquet_sha256": "cd343129634f0f30d9563b1ed600594c03ab803704038a83aa3258c1db784d28",
+   "csv_gz_sha256": "f10d58d1ddfb3da38cb94a67b65c75f8efd0ce31ec6029eeec89decaf2fb5902",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.festivo_evento": {
+   "filas": 112,
+   "parquet_sha256": "27787e3df0d02756367613bac243a043683f4243a07baa06acb39e45a932d91e",
+   "csv_gz_sha256": "4b5d4875c114e98cc28f0aaadd7401667654d1b902a5ca369f88926bb50ad8f9",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.aeropuerto_zona": {
+   "filas": 453,
+   "parquet_sha256": "64a19dc612014562b02973eda0e9e87d7f2ae959671805e96edc0f0b5604e091",
+   "csv_gz_sha256": "ac2085e34dec28a4424575a07164ac2d3cc95f7998bccbf4faab921e32874449",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.motivo_exclusion": {
+   "filas": 13,
+   "parquet_sha256": "d6e4ba001ce8a5522028539991d00d5469bfa9d981aa9fb8f06527276b49af82",
+   "csv_gz_sha256": "39f67c8d9cc265f7b62c12a2a3b03085365f79cfbdd7859768900f419962a9b4",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.carrier_tramo": {
+   "filas": 2078,
+   "parquet_sha256": "d8c7022aa8d848f4f87a3b4c77fafb5b744f9000604b6edbdd6e0352060f94c7",
+   "csv_gz_sha256": "1c0af97267984f13b1eee959eca571338ba089fa14d69e5f71d44a3f156ee0b0",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.convencion_aerolinea": {
+   "filas": 23,
+   "parquet_sha256": "7a889a377ece9b08b4fd390278a0abd3353ddb3b081193013dd74e995cb35972",
+   "csv_gz_sha256": "5caaa4b247bee2654cab37788bc1053d36f871694ad705f46c580fc36a11aeed",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  },
+  "ref.catalogo_archivo": {
+   "filas": 20,
+   "parquet_sha256": "f9044e49fc7d50bc182acc13bb630579a2a0602fb76c1b18021b0b7eebfe7ddf",
+   "csv_gz_sha256": "08ef685ea3b45fbec7af179c4a880d73a6259ea7023cbcbc5571c135fa00c385",
+   "huella_dependencias": "e09732cfb854cb7da74699069d081ae402babf7756b62eb5f8479ed6683b61b1"
+  }
+ },
+ "bi": {
+  "huella_dependencias": "9b11cd0e7309f8877ad2b6be36ddb850fc879549694569871da5d11c386998be",
+  "objetos": [
+   {
+    "objeto": "dw.dim_fecha",
+    "filas": 4019,
+    "parquet": "dim_fecha.parquet",
+    "parquet_sha256": "032e6f78d88916b9f9442b0055b1c68158055fac8c6ffb883111ebb65e2d74f6",
+    "csv_gz": "dim_fecha.csv.gz",
+    "csv_gz_sha256": "46e99561aa4e638844e7b8af931b40267149ff53f74e506068b7a37620fba389"
+   },
+   {
+    "objeto": "dw.dim_aerolinea",
+    "filas": 32,
+    "parquet": "dim_aerolinea.parquet",
+    "parquet_sha256": "11935ef2b5ae08188074fd6ee40cc3b167ea7cc1451d2aabb899bf9da6ada13a",
+    "csv_gz": "dim_aerolinea.csv.gz",
+    "csv_gz_sha256": "3aeed582bbf43bef49a792de53c683acceadeca4293355d92875dac8a6ad2666"
+   },
+   {
+    "objeto": "dw.dim_aeropuerto",
+    "filas": 1813,
+    "parquet": "dim_aeropuerto.parquet",
+    "parquet_sha256": "3f2d71fdcb306f066d975a7ff75963d00177d114bd5f7a10c6c2943b185ed18c",
+    "csv_gz": "dim_aeropuerto.csv.gz",
+    "csv_gz_sha256": "8d9b90f41db70f30e22b563b45f199114d221f19ca4fdd892ec0c77113e1ad9d"
+   },
+   {
+    "objeto": "dw.dim_ruta",
+    "filas": 9023,
+    "parquet": "dim_ruta.parquet",
+    "parquet_sha256": "388d434c9c949577c4f9b404fc9f7c5755a6d96b009bd823c313d3555a36fbe3",
+    "csv_gz": "dim_ruta.csv.gz",
+    "csv_gz_sha256": "268cffe1e3d3db26f0cc26b84c4669e535a439434b3c86034d6aa0b575c86c33"
+   },
+   {
+    "objeto": "dw.dim_bloque_horario",
+    "filas": 20,
+    "parquet": "dim_bloque_horario.parquet",
+    "parquet_sha256": "8e3d9ecf3ec81308718ca8271bb6b66273c0b224a2e80932ec37500ee03e7ec8",
+    "csv_gz": "dim_bloque_horario.csv.gz",
+    "csv_gz_sha256": "a9e0b0fbb555e98823c694d19a0d49efc09ce0c232db029df11228279f270e6e"
+   },
+   {
+    "objeto": "dw.dim_estado_vuelo",
+    "filas": 10,
+    "parquet": "dim_estado_vuelo.parquet",
+    "parquet_sha256": "66c01f83c59d905037adc90f0434fbf46ab0bd04d6c4a1db0e7b4e87df66ceb1",
+    "csv_gz": "dim_estado_vuelo.csv.gz",
+    "csv_gz_sha256": "6f4a0a461c3a72afc41b0d0b44da2358fc93af7b4f61a17261eac2de15871823"
+   },
+   {
+    "objeto": "dw.dim_grupo_retraso",
+    "filas": 17,
+    "parquet": "dim_grupo_retraso.parquet",
+    "parquet_sha256": "fc745412286b40a6970e9a81ecf811cd4933133c9b9b75d9d6106e78918394b8",
+    "csv_gz": "dim_grupo_retraso.csv.gz",
+    "csv_gz_sha256": "9213216d2aef1c7e6101ca72a94e0399b59510357f26bf48bead51f7bf37cbf8"
+   },
+   {
+    "objeto": "dw.dim_grupo_distancia",
+    "filas": 12,
+    "parquet": "dim_grupo_distancia.parquet",
+    "parquet_sha256": "9503a5614fd813157a0b40224422764e4ae6020bc32e19160978c7e8d21b87a3",
+    "csv_gz": "dim_grupo_distancia.csv.gz",
+    "csv_gz_sha256": "0490b35046095c4425646b31566d9a7aeb402911faff4db2f6d231b492a35fbc"
+   },
+   {
+    "objeto": "dw.dim_lote_carga",
+    "filas": 132,
+    "parquet": "dim_lote_carga.parquet",
+    "parquet_sha256": "9a3414d06161dbdb9750ba33028a6903d90ee02c6f0619509a1e055c514d2bd2",
+    "csv_gz": "dim_lote_carga.csv.gz",
+    "csv_gz_sha256": "10e74f4a937079c8713b15a6d365965fd7bec73788a43b902dbd9de4a674d2d8"
+   },
+   {
+    "objeto": "dw.agg_ruta_mensual",
+    "filas": 972177,
+    "parquet": "agg_ruta_mensual.parquet",
+    "parquet_sha256": "2fee750cfb5a77ef16d188ad97f6d8c4d53f0a0184a7d105a303dd3bcf27746f",
+    "csv_gz": "agg_ruta_mensual.csv.gz",
+    "csv_gz_sha256": "efeb5c60e6c7add1f7efee406a661be1d0e577a258d5b199f6d34a29b393f106"
+   },
+   {
+    "objeto": "dw.agg_distribucion_mensual",
+    "filas": 6857712,
+    "parquet": "agg_distribucion_mensual.parquet",
+    "parquet_sha256": "458f2cabd81d70b9dbc4b29e5ce6bde985eaf8d42571e11463ef69acdae223c9",
+    "csv_gz": "agg_distribucion_mensual.csv.gz",
+    "csv_gz_sha256": "1b07547f7754194b2c89902cf4f9e8b0b1fd8506b78e8ed68544981ac832e1af"
+   },
+   {
+    "objeto": "dw.agg_causas_mensual",
+    "filas": 4421230,
+    "parquet": "agg_causas_mensual.parquet",
+    "parquet_sha256": "80be369f5d5dc7381a3ce49994e39c99c38c6cdcf8c1ae2a43ab4da6567d4bc8",
+    "csv_gz": "agg_causas_mensual.csv.gz",
+    "csv_gz_sha256": "fe94610528387755569bc8bc098aa53a0b69bdcd973fed089832f1272864c0f0"
+   },
+   {
+    "objeto": "dw.agg_mediana",
+    "filas": 7616,
+    "parquet": "agg_mediana.parquet",
+    "parquet_sha256": "2a2749511783126da270aa058ce1e1ff42524f9423308dfd7bacf85a7c88f871",
+    "csv_gz": "agg_mediana.csv.gz",
+    "csv_gz_sha256": "0e1487e257d1c8ed054912b651f042f463c52519c7d6f527034a3dba70e806a6"
+   },
+   {
+    "objeto": "dw.agg_segmentos_mensual",
+    "filas": 4659261,
+    "parquet": "agg_segmentos_mensual.parquet",
+    "parquet_sha256": "fe7831f5893946999019a8d6f93bfc5e850c8944fb9e78a2b7230a4ec69c5e0c",
+    "csv_gz": "agg_segmentos_mensual.csv.gz",
+    "csv_gz_sha256": "1adc748a45405a23b774d30d601825a367b37f22962c4283a61bf6566b7bb29b"
+   },
+   {
+    "objeto": "publica.v_bi_ruta_mensual",
+    "filas": 972177,
+    "parquet": "v_bi_ruta_mensual.parquet",
+    "parquet_sha256": "dab60f20d0ceeb21f174236e2e4e43703a61b4534f404b7fba84037921dd762e",
+    "csv_gz": "v_bi_ruta_mensual.csv.gz",
+    "csv_gz_sha256": "8d77c822917318179836e52a69449eaa51844350d7bf1e69da52247dd4a0f107"
+   },
+   {
+    "objeto": "publica.v_kpi_global",
+    "filas": 1,
+    "parquet": "v_kpi_global.parquet",
+    "parquet_sha256": "ab3396a75c8a41dab14ec577b1f221349c022c4f7b90a8cf7155767a8bfe9971",
+    "csv_gz": "v_kpi_global.csv.gz",
+    "csv_gz_sha256": "446353d71dcc89db2216289eea03ff5aa0073228f9f134714873db8e9a9c0838"
+   },
+   {
+    "objeto": "publica.v_kpi_anual",
+    "filas": 11,
+    "parquet": "v_kpi_anual.parquet",
+    "parquet_sha256": "5fc55383bf792a5df38c180bca5f30e96285a400555f2cf5840e082dac3cda15",
+    "csv_gz": "v_kpi_anual.csv.gz",
+    "csv_gz_sha256": "c921905c2c941ed58a4cda28e4b2de9336154564ecc67ea159ed188cfa6972e8"
+   },
+   {
+    "objeto": "publica.v_kpi_mensual",
+    "filas": 132,
+    "parquet": "v_kpi_mensual.parquet",
+    "parquet_sha256": "537e2a4adea8a86b9f2c3dd3855f966fc8f6e7e9077abc791d044444be03df17",
+    "csv_gz": "v_kpi_mensual.csv.gz",
+    "csv_gz_sha256": "49e915f585d9c6602259328cfe7f39d8586792fd22b53392d71e0aa3fb387f96"
+   },
+   {
+    "objeto": "publica.v_kpi_periodo_comparacion",
+    "filas": 2,
+    "parquet": "v_kpi_periodo_comparacion.parquet",
+    "parquet_sha256": "c63edc884ddd0e3e57940ba32c25392283c7a82d65c99706bf40655c16a4f3cb",
+    "csv_gz": "v_kpi_periodo_comparacion.csv.gz",
+    "csv_gz_sha256": "5fafea82fa46eb9a2ba0cbcbae35be7cb4d5cd77e5e2b869caa3e3d9f6253bc6"
+   },
+   {
+    "objeto": "publica.v_kpi_anual_aerolinea",
+    "filas": 168,
+    "parquet": "v_kpi_anual_aerolinea.parquet",
+    "parquet_sha256": "753c33dab300fdbe759430a38fe5ccd714d0fd84d748c561092ffc7fbb5119dd",
+    "csv_gz": "v_kpi_anual_aerolinea.csv.gz",
+    "csv_gz_sha256": "8c1387dc8af837f4aebcb2fedbaf7f1262bf04c72b59fe966fc1f7543bdcf41c"
+   },
+   {
+    "objeto": "publica.v_kpi_anual_origen",
+    "filas": 3667,
+    "parquet": "v_kpi_anual_origen.parquet",
+    "parquet_sha256": "aa325789e1432cbd208bb2e526d59eaeb20357aabed2e0d6df928bac41dc488f",
+    "csv_gz": "v_kpi_anual_origen.csv.gz",
+    "csv_gz_sha256": "05eceef68843acef20a630e0966444b09f631bf265e4b90353c201baf712e1e4"
+   },
+   {
+    "objeto": "publica.v_kpi_causas_anual",
+    "filas": 55,
+    "parquet": "v_kpi_causas_anual.parquet",
+    "parquet_sha256": "9ba339e734b5dd1d5ff220b3ecbf97337f112d11f944c23172aece3c6b5a6586",
+    "csv_gz": "v_kpi_causas_anual.csv.gz",
+    "csv_gz_sha256": "02b59ae16c241ed4f2f25f35b50f077864c6acc1a2ef282437b0e8b563607002"
+   },
+   {
+    "objeto": "publica.v_kpi_mediana",
+    "filas": 7616,
+    "parquet": "v_kpi_mediana.parquet",
+    "parquet_sha256": "c3fe0b069c513f1086ee811d2bcc222207f8c27aa208d667b175c916dc066a8f",
+    "csv_gz": "v_kpi_mediana.csv.gz",
+    "csv_gz_sha256": "dbacc609d38cf933d7f78c44dc3d437425d49f1f5f4fc670e0e0bb8312b963b7"
+   }
+  ]
+ }
+}

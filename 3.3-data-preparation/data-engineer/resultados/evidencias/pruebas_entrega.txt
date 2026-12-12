@@ -1,0 +1,210 @@
+# Pruebas de la carpeta publicada (data-engineer)
+
+Ejecutadas el 11/12/2026 (hora de Guatemala) después de reorganizar la carpeta del componente, renombrar las pruebas y
+consolidar la documentación. Entorno: Windows 11, Python 3.13.2, Docker Compose 5.8.1, PostgreSQL 17.4 en el contenedor
+bts_postgres. Ninguna de estas pruebas escribe en la base bts_vuelos.
+
+## 1. Pruebas unitarias en una copia aislada
+
+La carpeta data-engineer se copió en un repositorio simulado con las carpetas de los demás roles y sin config/local.toml
+ni variables de entorno del proyecto.
+
+### Con el entorno de exportación (pyarrow y DuckDB instalados)
+
+test_script_idempotente_y_conciliado (test_componentes.TestCargador.test_script_idempotente_y_conciliado) ... ok
+test_demoras_y_contexto (test_componentes.TestEquivalenciaConDA.test_demoras_y_contexto) ... ok
+test_horas (test_componentes.TestEquivalenciaConDA.test_horas) ... ok
+test_huella_fila_compatible (test_componentes.TestEquivalenciaConDA.test_huella_fila_compatible) ... ok
+test_ddl_versionado_coincide_con_generador (test_componentes.TestEsquema.test_ddl_versionado_coincide_con_generador) ... ok
+test_nombres_sql_unicos_y_trazables (test_componentes.TestEsquema.test_nombres_sql_unicos_y_trazables) ... ok
+test_normalizacion_sin_perdida (test_componentes.TestEsquema.test_normalizacion_sin_perdida) ... ok
+test_comparacion_con_inventario_da (test_componentes.TestInventario.test_comparacion_con_inventario_da) ... ok
+test_huella_y_lineas (test_componentes.TestInventario.test_huella_y_lineas) ... ok
+test_periodo_de_nombre (test_componentes.TestInventario.test_periodo_de_nombre) ... ok
+test_sin_todos_por_defecto (test_integridad_y_vigencia.TestCadenaConAlcanceExplicito.test_sin_todos_por_defecto) ... ok
+test_codigo_de_salida (test_integridad_y_vigencia.TestConciliacionConsumo.test_codigo_de_salida) ... ok
+test_diferencia_en_un_periodo (test_integridad_y_vigencia.TestConciliacionConsumo.test_diferencia_en_un_periodo) ... ok
+test_falta_un_periodo_en_una_fuente (test_integridad_y_vigencia.TestConciliacionConsumo.test_falta_un_periodo_en_una_fuente) ... ok
+test_kpi_distinto_de_la_auditoria (test_integridad_y_vigencia.TestConciliacionConsumo.test_kpi_distinto_de_la_auditoria) ... ok
+test_todo_concilia (test_integridad_y_vigencia.TestConciliacionConsumo.test_todo_concilia) ... ok
+test_total_distinto_del_control (test_integridad_y_vigencia.TestConciliacionConsumo.test_total_distinto_del_control) ... ok
+test_csv_gz_alterado (test_integridad_y_vigencia.TestIntegridadBI.test_csv_gz_alterado) ... ok
+test_faltante_y_duplicado (test_integridad_y_vigencia.TestIntegridadBI.test_faltante_y_duplicado) ... ok
+test_integra (test_integridad_y_vigencia.TestIntegridadBI.test_integra) ... ok
+test_manifiesto_vacio (test_integridad_y_vigencia.TestIntegridadBI.test_manifiesto_vacio) ... ok
+test_parquet_ausente (test_integridad_y_vigencia.TestIntegridadBI.test_parquet_ausente) ... ok
+test_modificacion_mismo_tamano (test_integridad_y_vigencia.TestIntegridadRAW.test_modificacion_mismo_tamano) ... ok
+test_modo_estricto (test_integridad_y_vigencia.TestPruebaIntegral.test_modo_estricto) ... ok
+test_verificaciones_con_codigo_de_error (test_integridad_y_vigencia.TestPruebaIntegral.test_verificaciones_con_codigo_de_error) ... ok
+test_csv_faltante (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_csv_faltante) ... ok
+test_hash_correcto (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_hash_correcto) ... ok
+test_metadatos_faltantes (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_metadatos_faltantes) ... ok
+test_metadatos_invalidos (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_metadatos_invalidos) ... ok
+test_mismo_tamano_hash_incorrecto (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_mismo_tamano_hash_incorrecto) ... ok
+test_tamano_distinto (test_integridad_y_vigencia.TestRawExhaustivoExplicito.test_tamano_distinto) ... ok
+test_agregados_no_vigentes (test_integridad_y_vigencia.TestVigenciaCapasExportaciones.test_agregados_no_vigentes) ... ok
+test_capas_para_hechos_sin_agregados (test_integridad_y_vigencia.TestVigenciaCapasExportaciones.test_capas_para_hechos_sin_agregados) ... ok
+test_hechos_o_curado_no_vigentes (test_integridad_y_vigencia.TestVigenciaCapasExportaciones.test_hechos_o_curado_no_vigentes) ... ok
+test_huella_distinta (test_integridad_y_vigencia.TestVigenciaCapasExportaciones.test_huella_distinta) ... ok
+test_todo_vigente (test_integridad_y_vigencia.TestVigenciaCapasExportaciones.test_todo_vigente) ... ok
+test_archivo_vacio (test_pipeline.TestArchivo.test_archivo_vacio) ... ok
+test_cabecera_invalida_falla_sin_publicar (test_pipeline.TestArchivo.test_cabecera_invalida_falla_sin_publicar) ... ok
+test_original_no_se_modifica (test_pipeline.TestArchivo.test_original_no_se_modifica) ... ok
+test_calendario_y_periodo (test_pipeline.TestCasos.test_calendario_y_periodo) ... ok
+test_cancelado (test_pipeline.TestCasos.test_cancelado) ... ok
+test_cancelado_sin_motivo_y_con_salida (test_pipeline.TestCasos.test_cancelado_sin_motivo_y_con_salida) ... ok
+test_cancelado_y_desviado (test_pipeline.TestCasos.test_cancelado_y_desviado) ... ok
+test_clave_incompleta (test_pipeline.TestCasos.test_clave_incompleta) ... ok
+test_colision_de_clave (test_pipeline.TestCasos.test_colision_de_clave) ... ok
+test_desviado (test_pipeline.TestCasos.test_desviado) ... ok
+test_duplicado_exacto (test_pipeline.TestCasos.test_duplicado_exacto) ... ok
+test_duracion_negativa (test_pipeline.TestCasos.test_duracion_negativa) ... ok
+test_fila_con_campos_incorrectos_se_rechaza_y_concilia (test_pipeline.TestCasos.test_fila_con_campos_incorrectos_se_rechaza_y_concilia) ... ok
+test_hora_2400 (test_pipeline.TestCasos.test_hora_2400) ... ok
+test_hora_invalida (test_pipeline.TestCasos.test_hora_invalida) ... ok
+test_numero_de_vuelo_texto_con_dominio_entero (test_pipeline.TestCasos.test_numero_de_vuelo_texto_con_dominio_entero) ... ok
+test_registro_valido (test_pipeline.TestCasos.test_registro_valido) ... ok
+test_retraso_mayor_24h (test_pipeline.TestCasos.test_retraso_mayor_24h) ... ok
+test_retraso_negativo_no_es_error (test_pipeline.TestCasos.test_retraso_negativo_no_es_error) ... ok
+test_valor_no_representable_se_rechaza (test_pipeline.TestCasos.test_valor_no_representable_se_rechaza) ... ok
+test_artefacto_danado_reprocesa (test_pipeline.TestIdempotencia.test_artefacto_danado_reprocesa) ... ok
+test_fuente_cambiada_reprocesa (test_pipeline.TestIdempotencia.test_fuente_cambiada_reprocesa) ... ok
+test_recuperacion_de_temporales (test_pipeline.TestIdempotencia.test_recuperacion_de_temporales) ... ok
+test_reprocesar_se_omite_y_forzar_reemplaza (test_pipeline.TestIdempotencia.test_reprocesar_se_omite_y_forzar_reemplaza) ... ok
+test_conteos_por_anio (test_referencias_publicacion_dependencias.TestCalendario.test_conteos_por_anio) ... ok
+test_festivos_moviles (test_referencias_publicacion_dependencias.TestCalendario.test_festivos_moviles) ... ok
+test_indicadores_por_fecha (test_referencias_publicacion_dependencias.TestCalendario.test_indicadores_por_fecha) ... ok
+test_iso_y_unicidad (test_referencias_publicacion_dependencias.TestCalendario.test_iso_y_unicidad) ... ok
+test_observancia_fin_de_semana_y_cambio_de_anio (test_referencias_publicacion_dependencias.TestCalendario.test_observancia_fin_de_semana_y_cambio_de_anio) ... ok
+test_fecha_y_codificacion (test_referencias_publicacion_dependencias.TestCatalogos.test_fecha_y_codificacion) ... ok
+test_manifiesto_catalogos_verificado (test_referencias_publicacion_dependencias.TestCatalogos.test_manifiesto_catalogos_verificado) ... ok
+test_tramo (test_referencias_publicacion_dependencias.TestCatalogos.test_tramo) ... ok
+test_mapeo_por_icao_y_distancia (test_referencias_publicacion_dependencias.TestClima.test_mapeo_por_icao_y_distancia) ... ok
+test_parseo_y_faltantes (test_referencias_publicacion_dependencias.TestClima.test_parseo_y_faltantes) ... ok
+Regresi�n (RD02): '#N/A', 'NA', 'NULL' son valores reales; solo el vac�o sin comillas es NULL. ... ok
+test_exportacion_no_vigente_si_cambia_la_huella (test_referencias_publicacion_dependencias.TestDependenciasYReproducibilidad.test_exportacion_no_vigente_si_cambia_la_huella) ... ok
+test_huella_cambia_con_cualquier_insumo (test_referencias_publicacion_dependencias.TestDependenciasYReproducibilidad.test_huella_cambia_con_cualquier_insumo) ... ok
+test_rutas_configurables_por_entorno (test_referencias_publicacion_dependencias.TestDependenciasYReproducibilidad.test_rutas_configurables_por_entorno) ... ok
+test_versiones_logicas_declaradas (test_referencias_publicacion_dependencias.TestDependenciasYReproducibilidad.test_versiones_logicas_declaradas) ... ok
+test_chequeo_enteros_cubre_medidas (test_referencias_publicacion_dependencias.TestPlantillas.test_chequeo_enteros_cubre_medidas) ... ok
+test_sin_marcadores_pendientes (test_referencias_publicacion_dependencias.TestPlantillas.test_sin_marcadores_pendientes) ... ok
+test_entorno_sin_variables_implicitas (test_referencias_publicacion_dependencias.TestProteccion.test_entorno_sin_variables_implicitas) ... ok
+test_rechaza_nativo_y_remoto (test_referencias_publicacion_dependencias.TestProteccion.test_rechaza_nativo_y_remoto) ... ok
+test_ddl_publica_coincide_con_generador (test_referencias_publicacion_dependencias.TestPublicacion.test_ddl_publica_coincide_con_generador) ... ok
+test_formulas_kpi_cociente_de_sumas (test_referencias_publicacion_dependencias.TestPublicacion.test_formulas_kpi_cociente_de_sumas) ... ok
+test_vistas_contienen_especificaciones (test_referencias_publicacion_dependencias.TestPublicacion.test_vistas_contienen_especificaciones) ... ok
+test_reglas (test_referencias_publicacion_dependencias.TestZonas.test_reglas) ... ok
+test_colision_entre_archivos (test_staging_identidad_recuperacion.TestCruceEntreArchivos.test_colision_entre_archivos) ... ok
+test_destino_no_procesado_se_informa (test_staging_identidad_recuperacion.TestCruceEntreArchivos.test_destino_no_procesado_se_informa) ... ok
+test_registro_fuera_de_periodo_coincide_con_otro_archivo (test_staging_identidad_recuperacion.TestCruceEntreArchivos.test_registro_fuera_de_periodo_coincide_con_otro_archivo) ... ok
+test_A_A_B_B_B_y_grupo_independiente (test_staging_identidad_recuperacion.TestDuplicadosVariasHuellas.test_A_A_B_B_B_y_grupo_independiente) ... ok
+test_duplicado_con_clave_incompleta (test_staging_identidad_recuperacion.TestDuplicadosVariasHuellas.test_duplicado_con_clave_incompleta) ... ok
+test_secuencia_A_B_B (test_staging_identidad_recuperacion.TestDuplicadosVariasHuellas.test_secuencia_A_B_B) ... ok
+test_fila_con_fecha_inexistente_se_rechaza_sin_romper_conciliacion (test_staging_identidad_recuperacion.TestFechasReales.test_fila_con_fecha_inexistente_se_rechaza_sin_romper_conciliacion) ... ok
+test_normalizar_rechaza_fechas_inexistentes (test_staging_identidad_recuperacion.TestFechasReales.test_normalizar_rechaza_fechas_inexistentes) ... ok
+test_corrupcion_del_mismo_tamano_se_detecta (test_staging_identidad_recuperacion.TestIdempotenciaSHA.test_corrupcion_del_mismo_tamano_se_detecta) ... ok
+test_fallo_de_psql_se_propaga (test_staging_identidad_recuperacion.TestProteccionCargador.test_fallo_de_psql_se_propaga) ... ok
+test_manifiesto_con_sha_distinto_aborta (test_staging_identidad_recuperacion.TestProteccionCargador.test_manifiesto_con_sha_distinto_aborta) ... ok
+test_paquete_y_script_completos_sin_conectarse (test_staging_identidad_recuperacion.TestProteccionCargador.test_paquete_y_script_completos_sin_conectarse) ... ok
+test_puerto_nativo_y_host_remoto_rechazados (test_staging_identidad_recuperacion.TestProteccionCargador.test_puerto_nativo_y_host_remoto_rechazados) ... ok
+test_sql_de_verificacion_usa_aserciones (test_staging_identidad_recuperacion.TestProteccionCargador.test_sql_de_verificacion_usa_aserciones) ... ok
+test_variables_de_entorno_no_redirigen_la_conexion (test_staging_identidad_recuperacion.TestProteccionCargador.test_variables_de_entorno_no_redirigen_la_conexion) ... ok
+test_verificacion_recibe_criterios_desde_calidad (test_staging_identidad_recuperacion.TestProteccionCargador.test_verificacion_recibe_criterios_desde_calidad) ... ok
+test_fallo_en_publicacion_dentro_del_pipeline_no_pierde_datos (test_staging_identidad_recuperacion.TestRecuperacionPublicacion.test_fallo_en_publicacion_dentro_del_pipeline_no_pierde_datos) ... ok
+test_interrupcion_entre_renombrados_restaura_version_anterior (test_staging_identidad_recuperacion.TestRecuperacionPublicacion.test_interrupcion_entre_renombrados_restaura_version_anterior) ... ok
+test_old_sobrante_con_final_integro_se_elimina (test_staging_identidad_recuperacion.TestRecuperacionPublicacion.test_old_sobrante_con_final_integro_se_elimina) ... ok
+----------------------------------------------------------------------
+Ran 102 tests in 4.921s
+OK
+
+### Con Python base, sin pyarrow ni DuckDB (las 12 pruebas que leen Parquet se omiten)
+
+Ran 102 tests in 3.862s
+OK (skipped=12)
+
+## 2. Docker Compose
+
+docker compose --env-file docker/.env.example -f docker/docker-compose.yml config --quiet  -> código 0 (servicio: postgres)
+
+## 3. Pruebas de integración contra el contenedor (base aislada bts_pruebas)
+
+---------
+---------
+test_agregados_y_kpis (test_pg_integracion.TestFlujoCompletoSintetico.test_agregados_y_kpis) ... ok
+test_calendario_juneteenth (test_pg_integracion.TestFlujoCompletoSintetico.test_calendario_juneteenth) ... ok
+test_causas_condiciones_exactas (test_pg_integracion.TestFlujoCompletoSintetico.test_causas_condiciones_exactas) ... ok
+test_codigo_9_rd10 (test_pg_integracion.TestFlujoCompletoSintetico.test_codigo_9_rd10) ... ok
+test_conservacion_e_identidad_tecnica (test_pg_integracion.TestFlujoCompletoSintetico.test_conservacion_e_identidad_tecnica) ... ok
+test_controles_globales_de_error_cumplen (test_pg_integracion.TestFlujoCompletoSintetico.test_controles_globales_de_error_cumplen) ... ok
+test_dimensiones_idempotentes_claves_estables (test_pg_integracion.TestFlujoCompletoSintetico.test_dimensiones_idempotentes_claves_estables) ... ok
+test_hechos_dimensiones_y_cardinalidad (test_pg_integracion.TestFlujoCompletoSintetico.test_hechos_dimensiones_y_cardinalidad) ... ok
+test_horas_utc_2400_dst (test_pg_integracion.TestFlujoCompletoSintetico.test_horas_utc_2400_dst) ... ok
+test_identidad_rd04_rd09 (test_pg_integracion.TestFlujoCompletoSintetico.test_identidad_rd04_rd09) ... ok
+test_poblaciones_por_caso (test_pg_integracion.TestFlujoCompletoSintetico.test_poblaciones_por_caso) ... ok
+test_proteccion_nativo_y_marcador (test_pg_integracion.TestFlujoCompletoSintetico.test_proteccion_nativo_y_marcador) ... ok
+test_rd06_duraciones_y_rd05_extremos (test_pg_integracion.TestFlujoCompletoSintetico.test_rd06_duraciones_y_rd05_extremos) ... ok
+test_s_propuesta_no_altera_b_r (test_pg_integracion.TestFlujoCompletoSintetico.test_s_propuesta_no_altera_b_r) ... ok
+----------------------------------------------------------------------
+Ran 19 tests in 24.978s
+OK
+
+## 4. Prueba integral de punta a punta (CSV de enero de 2011, base aislada bts_poc_docker)
+
+Prueba integral en Docker, puerto 5433, base bts_poc_docker (2026-12-12T00:37:29Z)
+OK    01_staging_desde_csv 78 s
+OK    02_bd_inicializar 1 s
+OK    03_referencias 2 s
+OK    04_cargar_copy 5 s
+OK    05_zonas 3 s
+OK    06_identidad 2 s
+OK    07_curar 42 s
+OK    08_dimensiones 5 s
+OK    09_hechos 7 s
+OK    10_agregados 7 s
+OK    11_calidad_global 6 s
+OK    12_export_descriptivo 10 s
+OK    13_export_predictivo 6 s
+OK    14_export_bi 6 s
+OK    21_staging_repetido 1 s
+OK    22_cargar_repetido 1 s
+OK    23_curar_repetido 0 s
+OK    24_hechos_repetido 1 s
+OK    25_agregados_repetido 1 s
+OK    26_export_repetido 1 s
+OK    27_estado_capas 1 s
+OK    verificación conteos_staging_curado_hechos
+OK    verificación conteos_poblaciones
+OK    verificación calidad_controles_globales
+OK    verificación idempotencia_staging
+OK    verificación idempotencia_carga
+OK    verificación idempotencia_curado
+OK    verificación idempotencia_hechos
+OK    verificación idempotencia_agregados
+OK    verificación idempotencia_export
+OK    verificación vigencia_capas
+OK    verificación exportaciones_descriptivo
+OK    verificación exportaciones_predictivo
+OK    verificación exportaciones_bi
+instancia=bts-grupo3-docker | k03=79.5324 | servidor=x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit
+Evidencia: resultados/logs/prueba_integral_docker_20261212T003729Z
+PRUEBA INTEGRAL APROBADA
+codigo=0
+
+## 5. Conciliación del paquete de consumo (herramientas/paquete_grupo/conciliar_consumo.py)
+
+Periodos: 132 de 132; problemas: 0; código de salida 0.
+Totales: total = 66.794.677, n_b = 66.794.655, n_r = 65.347.021, n_s = 65.502.198, fuera_de_b = 22, b_fuera_de_r = 1.447.634, n_r_horario_completo = 65.347.019
+K03 y K05 desde los datasets: [81.826786, 1.934013] (auditoría: [81.826786, 1.934013]).
+Detalle: resultados/evidencias/conciliacion_paquete_consumo.json
+
+## 6. Archivos originales
+
+Los 132 ZIP mensuales de BTS (3.346.179.439 bytes) contienen un CSV cada uno con el tamaño y el SHA-256 del manifiesto RAW: 132 de 132.
+Detalle: manifiestos/manifiesto_zip_bts_132.csv
+
+## 7. Estado de la base después de las pruebas
+
+ejecutar.py estado-capas: staging cargado 132; curado 132 vigentes, 0 no vigentes; hechos 132 vigentes, 0 no vigentes;
+agregados vigentes. Marcador de instancia: bts-grupo3-docker.
+ejecutar_exportar.py bi --verificar: 23 objetos, sin problemas.
+ejecutar_exportar.py hechos --verificar: 132 periodos, 66.794.677 filas en fact_vuelos, 8 tablas, sin problemas.

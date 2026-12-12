@@ -1,0 +1,7 @@
+{
+ "descripcion": "Comprobación de los 132 ZIP mensuales descargados de BTS: el CSV de cada ZIP tiene el tamaño y el SHA-256 del manifiesto RAW",
+ "zips": 132,
+ "coinciden_con_manifiesto_raw": 132,
+ "bytes_zips": 3346179439,
+ "detalle": "manifiestos/manifiesto_zip_bts_132.csv"
+}
