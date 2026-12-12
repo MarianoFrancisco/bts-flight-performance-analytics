@@ -76,7 +76,7 @@ En pandas, `to_pandas()` convierte las columnas enteras con nulos a `float64`; s
 | Formatos | Parquet; dimensiones, agregados, indicadores y referencias también en CSV.gz | Solo Parquet |
 | Otros contenidos | Documentación, 36 diccionarios, código del ETL, DDL y Docker Compose del momento de la publicación | Documentación, diccionarios, SQL de referencia, conteos de control y evidencias de conciliación |
 | Cuándo usarlo | Para tener todo, incluido el detalle del modelo dimensional, o si la herramienta no lee Parquet | Para analizar o construir el tablero con menos espacio |
-| Dónde está | [Carpeta de Google Drive](https://drive.google.com/drive/folders/11X_0v0IjVWeWo6i2hQKC1ia2d-yoTbxz?usp=sharing) | Carpeta `data/` del repositorio del grupo. El ZIP `Data_Engineering_Datos_Consumo.zip` no se distribuye por separado |
+| Dónde está | [Carpeta de Google Drive](https://drive.google.com/drive/folders/11X_0v0IjVWeWo6i2hQKC1ia2d-yoTbxz?usp=sharing) | El ZIP `Data_Engineering_Datos_Consumo.zip` no se distribuye por separado |
 
 | Carpeta | Paquete completo | Paquete de consumo |
 |---|---|---|

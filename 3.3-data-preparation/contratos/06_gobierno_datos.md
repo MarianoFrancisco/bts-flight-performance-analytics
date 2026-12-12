@@ -38,7 +38,7 @@ Un dato desconocido se registra como no documentado. La modificación del archiv
 
 ## Versiones y cambios
 
-La revisión documental 1.2 incorpora las definiciones de S y P14 sobre las reglas B/R del contrato 1.1. El diagnóstico histórico se identifica con la versión 1.0.0. Git conserva programas, pruebas y documentos seleccionados. Los manifiestos vinculan las versiones de código con los resultados de datos gestionados fuera del repositorio. [Historial documental](../../../1-data-administrator/metadatos/historial_documental.csv).
+La revisión documental 1.2 incorpora las definiciones de S y P14 sobre las reglas B/R del contrato 1.1. El diagnóstico histórico se identifica con la versión 1.0.0. Git conserva programas, pruebas y documentos seleccionados. Los manifiestos vinculan las versiones de código con los resultados de datos gestionados fuera del repositorio.
 
 Un cambio de fórmula, población, dominio, unidad, catálogo o tratamiento de anomalía genera una nueva versión del contrato. Un cambio que modifica el significado de una columna no se publica silenciosamente bajo la definición anterior. Las versiones anteriores se preservan para reproducir y explicar diferencias.
 

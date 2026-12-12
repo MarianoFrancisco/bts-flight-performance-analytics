@@ -82,4 +82,4 @@ La aceptación distingue tres niveles:
 
 Un error bloquea el uso afectado mientras no esté contenido por rechazo, bandera o inhabilitación trazable. Una advertencia documentada no bloquea todos los usos. Se exige cero error conocido sin tratamiento en una salida publicada, no cero hallazgo en RAW. Los controles C01–C12 deben aportar resultados globales para los usos que cubren; esa ejecución y el curado no se acreditan mediante Q01–Q15.
 
-Las reglas quedan cerradas; su materialización y aceptación se comprobarán con los resultados de ingeniería. La [clasificación por control](../../../1-data-administrator/metadatos/clasificacion_incidencias.csv) y el [registro consolidado](../../../1-data-administrator/docs/18_registro_definiciones_comunes.md) permiten su implementación.
+Las reglas quedan cerradas; su materialización y aceptación se comprobarán con los resultados de ingeniería.

@@ -94,14 +94,13 @@ Los ZIP también se pueden comprobar antes de extraerlos con `manifiestos/manifi
 
 ## 5. Usar los datasets exportados (escenario A)
 
-Los datos procesados se distribuyen de dos formas, con los mismos datos (detalle en `docs/datasets.md`):
+Los datos procesados se distribuyen en el paquete completo (detalle en `docs/datasets.md`):
 
 | Paquete | Enlace | Uso |
 |---|---|---|
-| Datos de consumo (4,58 GiB, solo Parquet) | Carpeta `data/` del repositorio del grupo: https://github.com/mromer08/data-analysis-project/tree/main/data | Analizar y construir el tablero |
 | `Data_Engineering_Grupo_3.zip` (7,55 GiB) | Carpeta de Google Drive: https://drive.google.com/drive/folders/11X_0v0IjVWeWo6i2hQKC1ia2d-yoTbxz?usp=sharing | Todo el modelo dimensional, incluidos los hechos, y CSV.gz |
 
-La carpeta `data/` y el paquete completo traen un `README.md` con ejemplos de lectura y `manifiestos/SHA256SUMS` para comprobar los archivos antes de usarlos.
+El paquete completo trae un `README.md` con ejemplos de lectura y `manifiestos/SHA256SUMS` para comprobar los archivos antes de usarlos.
 
 ## 6. PostgreSQL con Docker (escenario C)
 

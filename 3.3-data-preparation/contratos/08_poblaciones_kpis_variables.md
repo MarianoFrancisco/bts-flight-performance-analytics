@@ -43,7 +43,7 @@ Se define N_B=COUNT(B), N_R=COUNT(R), N_P=COUNT(R con ArrDelay<15) y N_T=COUNT(R
 | K10 | Severidad media de retrasados | SUM(ArrDelay en R con ArrDelay>=15) / N_T | Minutos. |
 | K11 | Severidad mediana de retrasados | MEDIANA(ArrDelay en R con ArrDelay>=15) | Minutos. |
 
-Un denominador cero devuelve NULL. Las tasas se agregan sumando numeradores y denominadores. K11 se muestra en los niveles donde se calcula la mediana sobre el detalle correspondiente. El conteo de operaciones no multiplica origen y destino. Los rankings presentan denominador y mínimo visible según los [requisitos de BI](../../3.6-deployment/diseno/04_requerimientos_dashboard.md#2-criterios-de-volumen-mínimo-para-rankings). Las definiciones complementarias [K12–K22](../../3.6-deployment/diseno/03_kpis_y_variables.md#2-kpis-adicionales) se incorporan al [registro común](../../../1-data-administrator/docs/18_registro_definiciones_comunes.md) para su validación con SQL.
+Un denominador cero devuelve NULL. Las tasas se agregan sumando numeradores y denominadores. K11 se muestra en los niveles donde se calcula la mediana sobre el detalle correspondiente. El conteo de operaciones no multiplica origen y destino. Los rankings presentan denominador y mínimo visible según los [requisitos de BI](../../3.6-deployment/diseno/04_requerimientos_dashboard.md#2-criterios-de-volumen-mínimo-para-rankings). Las definiciones complementarias [K12–K22](../../3.6-deployment/diseno/03_kpis_y_variables.md#2-kpis-adicionales) se validan con SQL.
 
 ## Definiciones de variables
 

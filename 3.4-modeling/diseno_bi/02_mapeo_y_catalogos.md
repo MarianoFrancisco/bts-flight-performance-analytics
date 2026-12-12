@@ -34,9 +34,9 @@ Hay tres decisiones de mapeo que vale la pena señalar:
 
 ## 2. Catálogos Get Lookup Table que se utilizarán
 
-Los catálogos oficiales se descargaron con [descargar_catalogos.py](../../../2-bi-analyst/scripts/descargar_catalogos.py) el 11/12/2026 y están en [catalogos/raw](catalogos/raw). Cada archivo tiene URL, número de filas y SHA-256 en el [manifiesto](catalogos/raw/manifiesto_catalogos.json).
+Los catálogos oficiales se descargaron con `descargar_catalogos.py` el 11/12/2026 y están en [catalogos/raw](catalogos/raw). Cada archivo tiene URL, número de filas y SHA-256 en el [manifiesto](catalogos/raw/manifiesto_catalogos.json).
 
-[filtrar_catalogos_grupo3.py](../../../2-bi-analyst/scripts/filtrar_catalogos_grupo3.py) los reduce a las aerolíneas y aeropuertos presentes en 2011–2021 y deja el resultado en [catalogos/grupo3](catalogos/grupo3). El inventario completo está en [catalogos_lookup.csv](catalogos_lookup.csv).
+`filtrar_catalogos_grupo3.py` los reduce a las aerolíneas y aeropuertos presentes en 2011–2021 y deja el resultado en [catalogos/grupo3](catalogos/grupo3). El inventario completo está en [catalogos_lookup.csv](catalogos_lookup.csv).
 
 | Catálogo | Dimensión destino | Filas raw | Filas Grupo 3 |
 | --- | --- | --- | --- |

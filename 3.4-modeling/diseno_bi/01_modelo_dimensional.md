@@ -121,7 +121,7 @@ Correspondencia de los campos del modelo:
 
 ### Agregados
 
-Los cuatro agregados mensuales guardan **solo numeradores y denominadores aditivos**; `agg_mediana` guarda medianas precalculadas, que no son aditivas. No guardan tasas, que se recalculan en Looker Studio como cociente de sumas, según la regla del contrato. La lista de columnas está en [04_requerimientos_dashboard.md §5](../../3.6-deployment/diseno/04_requerimientos_dashboard.md#5-requerimientos-de-datos-agregados).
+Los cuatro agregados mensuales guardan **solo numeradores y denominadores aditivos**; `agg_mediana` guarda medianas precalculadas, que no son aditivas. No guardan tasas, que se recalculan en Looker Studio como cociente de sumas, según la regla del contrato. La lista de columnas está en [04_requerimientos_dashboard.md](../../3.6-deployment/diseno/04_requerimientos_dashboard.md).
 
 ## 5. Claves, relaciones y cardinalidades
 

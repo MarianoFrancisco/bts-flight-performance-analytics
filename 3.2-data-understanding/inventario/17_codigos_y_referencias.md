@@ -6,7 +6,7 @@ El significado de D es **seguridad**. El catálogo de cancelaciones distingue A 
 
 Existe un contexto histórico relevante: la orientación de DOT del **17 de abril de 2020** permitió clasificar como seguridad determinadas cancelaciones y demoras directamente vinculadas a acciones gubernamentales para mitigar COVID-19, incluidas repercusiones operacionales descritas por esa orientación. Por tanto, D no se interpreta exclusivamente como un incidente de control aeroportuario en ese período. Tampoco permite identificar individualmente todas las cancelaciones por COVID-19: el código conserva su categoría general y no se reclasifican todos sus registros como una causa específica. La orientación también mantiene el uso de categorías más específicas cuando corresponden. [Fuente: orientación histórica de DOT](https://www.transportation.gov/sites/dot.gov/files/2020-04/Reporting%20of%20Causes%20for%20Flight%20Delays%20and%20Cancellations.pdf).
 
-La ejecución completa registra **238.705 valores D** en 2011–2021, según el [contraste externo](../../../1-data-administrator/metadatos/verificacion_132_meses/05_contraste_68_vs_132_y_validaciones.json). La interpretación temporal no sustituye un conteo por año ni demuestra la causa individual de cada caso.
+La ejecución completa registra **238.705 valores D** en 2011–2021. La interpretación temporal no sustituye un conteo por año ni demuestra la causa individual de cada caso.
 
 ## DivAirportLandings = 9
 
