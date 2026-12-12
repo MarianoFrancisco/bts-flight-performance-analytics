@@ -1,0 +1,36 @@
+Timing is on.
+SET
+Time: 0.283 ms
+== TC13 Uniones: fact_vuelos frente a fact_vuelos unido a sus 9 dimensiones (12 claves)
+ filas_fact | filas_unidas 
+------------+--------------
+   66794677 |     66794677
+
+Time: 78712.002 ms (01:18.712)
+== TC14 Claves sin resolver (miembro desconocido) por clave foránea
+ fecha | aerolinea | origen | destino | ruta | bloque_salida | bloque_llegada | estado | grupo_llegada | grupo_salida | distancia | lote 
+-------+-----------+--------+---------+------+---------------+----------------+--------+---------------+--------------+-----------+------
+     0 |         0 |      0 |       0 |    0 |             1 |              2 |      0 |             0 |            0 |         0 |    0
+
+Time: 9385.258 ms (00:09.385)
+== TC15 SCD2 aerolínea: EV en 2011 y en 2015
+ anio | codigo_aerolinea |      nombre_aerolinea       |           nombre_actual            | vuelos 
+------+------------------+-----------------------------+------------------------------------+--------
+ 2011 | EV               | Atlantic Southeast Airlines | ExpressJet Airlines LLC d/b/a aha! | 327845
+ 2015 | EV               | ExpressJet Airlines Inc.    | ExpressJet Airlines LLC d/b/a aha! | 571977
+
+Time: 1110.477 ms (00:01.110)
+== TC16 SCD2 aeropuerto: ATL como origen en 2011-06 y 2011-07
+ periodo | airport_id | airport_seq_id | vuelos 
+---------+------------+----------------+--------
+  201106 |      10397 |        1039703 |  34139
+  201107 |      10397 |        1039704 |  35046
+
+Time: 89.070 ms
+== TC17 Agregado frente a detalle por mes (132 meses)
+ meses | meses_iguales | suma_agregado | suma_detalle 
+-------+---------------+---------------+--------------
+   132 |           132 |      66794655 |     66794655
+
+Time: 8621.904 ms (00:08.622)
+rc=0

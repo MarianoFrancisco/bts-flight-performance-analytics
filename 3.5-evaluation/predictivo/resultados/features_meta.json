@@ -1,0 +1,82 @@
+{
+  "fuente": "Data Engineering, paquete de consumo, datos/predictivo (contrato DA v1.1)",
+  "poblacion": "elegible_R AND horario_programado_completo",
+  "poblacion_por_anio": {
+    "2011": 5954903,
+    "2012": 6005379,
+    "2013": 6259310,
+    "2014": 5678378,
+    "2015": 5714008,
+    "2016": 5538145,
+    "2017": 5579408,
+    "2018": 7071462,
+    "2019": 7268232,
+    "2020": 4399575,
+    "2021": 5878219
+  },
+  "poblacion_total": 65347019,
+  "target": "ArrDel15",
+  "features_num": [
+    "Month",
+    "DayofMonth",
+    "DayOfWeek",
+    "week",
+    "dep_hour",
+    "arr_hour",
+    "CRSElapsedTime",
+    "Distance",
+    "dias_a_feriado",
+    "origin_dep_hour_n",
+    "dest_arr_hour_n",
+    "origin_day_n",
+    "tail_leg",
+    "tail_legs_day"
+  ],
+  "features_cat": [
+    "Reporting_Airline",
+    "Origin",
+    "Dest",
+    "route"
+  ],
+  "seed": 42,
+  "train_per_year": 400000,
+  "valid_n": 600000,
+  "splits": {
+    "train": {
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "rows": 3200000,
+      "positive_rate": 0.1891
+    },
+    "valid": {
+      "years": [
+        2019
+      ],
+      "rows": 600000,
+      "positive_rate": 0.1911
+    },
+    "covid": {
+      "years": [
+        2020
+      ],
+      "rows": 4399575,
+      "positive_rate": 0.0982
+    },
+    "test": {
+      "years": [
+        2021
+      ],
+      "rows": 5878219,
+      "positive_rate": 0.1719
+    }
+  },
+  "built_seconds": 106
+}

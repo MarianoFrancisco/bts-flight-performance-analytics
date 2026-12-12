@@ -1,0 +1,7 @@
+# Python 3.14. Versiones con las que se generaron los resultados y los modelos.
+# Los modelos .joblib solo se garantizan con la misma versión de scikit-learn.
+pandas==3.1.2
+pyarrow==26.0.1
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2

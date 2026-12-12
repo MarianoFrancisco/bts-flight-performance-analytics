@@ -1,0 +1,359 @@
+{
+ "totales": {
+  "total": 66794677,
+  "B_ind": 66794655,
+  "R_ind": 65347021,
+  "B_bandera": 66794655,
+  "R_bandera": 65347021,
+  "dif_B_fila": 0,
+  "dif_R_fila": 0,
+  "clave_repetida": 8,
+  "clave_incompleta": 1,
+  "estado_invalido_o_1_1": 13,
+  "fuera_de_periodo": 0,
+  "B_no_R_cancelado": 1291817,
+  "B_no_R_desviado": 155464,
+  "B_no_R_terna": 353,
+  "R_no_subconjunto_B": 0,
+  "fuera_B_sin_motivo_B": 0,
+  "B_con_motivo_B": 0,
+  "B_no_R_sin_motivo_R": 0,
+  "R_con_motivos": 0,
+  "R_horario_completo_ind": 65347019,
+  "R_horario_completo_bandera": 65347019,
+  "grupos_clave_repetida": 4
+ },
+ "meses_con_exclusiones_de_B_o_diferencias": {
+  "parte_201207": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 0,
+   "clave_incompleta": 1,
+   "estado_invalido_o_1_1": 0
+  },
+  "parte_201703": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 0,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 1
+  },
+  "parte_201705": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 2,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 1
+  },
+  "parte_201707": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 2,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 1
+  },
+  "parte_201708": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 0,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 5
+  },
+  "parte_201710": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 0,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 5
+  },
+  "parte_201711": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 2,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 0
+  },
+  "parte_201806": {
+   "dif_B_fila": 0,
+   "dif_R_fila": 0,
+   "clave_repetida": 2,
+   "clave_incompleta": 0,
+   "estado_invalido_o_1_1": 0
+  }
+ },
+ "filas_fuera_de_B": [
+  [
+   "2012070326398",
+   "2012-07-12",
+   "WN",
+   "935",
+   "AUS",
+   "HOU",
+   "None",
+   "0",
+   "0",
+   "['clave_incompleta']"
+  ],
+  [
+   "2017030096419",
+   "2017-03-30",
+   "VX",
+   "801",
+   "SFO",
+   "PSP",
+   "1440",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017050057164",
+   "2017-05-21",
+   "F9",
+   "170",
+   "DEN",
+   "PHL",
+   "1855",
+   "1",
+   "0",
+   "['identidad_no_conciliada', 'cancelado']"
+  ],
+  [
+   "2017050057178",
+   "2017-05-21",
+   "F9",
+   "170",
+   "DEN",
+   "PHL",
+   "1855",
+   "1",
+   "0",
+   "['identidad_no_conciliada', 'cancelado']"
+  ],
+  [
+   "2017050058276",
+   "2017-05-25",
+   "F9",
+   "1046",
+   "MCI",
+   "PHL",
+   "935",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017070002513",
+   "2017-07-05",
+   "AS",
+   "608",
+   "SEA",
+   "LAS",
+   "2150",
+   "0",
+   "0",
+   "['identidad_no_conciliada']"
+  ],
+  [
+   "2017070002514",
+   "2017-07-05",
+   "AS",
+   "608",
+   "SEA",
+   "LAS",
+   "2150",
+   "0",
+   "1",
+   "['identidad_no_conciliada', 'desviado']"
+  ],
+  [
+   "2017070423727",
+   "2017-07-13",
+   "VX",
+   "710",
+   "DAL",
+   "LGA",
+   "1225",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017080016833",
+   "2017-08-02",
+   "F9",
+   "506",
+   "DEN",
+   "LGA",
+   "1119",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017080020837",
+   "2017-08-15",
+   "F9",
+   "920",
+   "MCO",
+   "TTN",
+   "1805",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017080020839",
+   "2017-08-15",
+   "F9",
+   "932",
+   "CLT",
+   "TTN",
+   "2135",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017080022285",
+   "2017-08-20",
+   "F9",
+   "1669",
+   "DTW",
+   "MCO",
+   "1300",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017080223497",
+   "2017-08-02",
+   "VX",
+   "710",
+   "DAL",
+   "LGA",
+   "1220",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017100215574",
+   "2017-10-01",
+   "F9",
+   "1983",
+   "CID",
+   "LAS",
+   "2145",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017100219566",
+   "2017-10-14",
+   "F9",
+   "1734",
+   "MCO",
+   "PVD",
+   "1915",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017100223549",
+   "2017-10-27",
+   "F9",
+   "571",
+   "MSP",
+   "DEN",
+   "1910",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017100223989",
+   "2017-10-29",
+   "F9",
+   "1796",
+   "MIA",
+   "ISP",
+   "2010",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017100224090",
+   "2017-10-29",
+   "F9",
+   "1440",
+   "TPA",
+   "ISP",
+   "2059",
+   "1",
+   "1",
+   "['estado_compuesto']"
+  ],
+  [
+   "2017110277107",
+   "2017-11-16",
+   "OO",
+   "4529",
+   "MSP",
+   "DLH",
+   "1945",
+   "0",
+   "1",
+   "['identidad_no_conciliada', 'desviado']"
+  ],
+  [
+   "2017110277108",
+   "2017-11-16",
+   "OO",
+   "4529",
+   "MSP",
+   "DLH",
+   "1945",
+   "0",
+   "0",
+   "['identidad_no_conciliada']"
+  ],
+  [
+   "2018060310191",
+   "2018-06-21",
+   "YX",
+   "3624",
+   "DEN",
+   "XNA",
+   "2007",
+   "0",
+   "0",
+   "['identidad_no_conciliada']"
+  ],
+  [
+   "2018060310192",
+   "2018-06-21",
+   "YX",
+   "3624",
+   "DEN",
+   "XNA",
+   "2007",
+   "0",
+   "0",
+   "['identidad_no_conciliada']"
+  ]
+ ],
+ "descriptivo_B_R_S_SnoB_RyS_RnoS": [
+  66794655,
+  65347021,
+  65502198,
+  0,
+  65346404,
+  617
+ ],
+ "postgresql_control_B_R_S": "66794655/65347021/65502198"
+}

@@ -1,0 +1,348 @@
+# SQL de referencia K01–K22: ejecución y conciliación
+
+Ejecutado el 11/12/2026 (hora de Guatemala) sin modificar datos.
+- PostgreSQL 17.4 (contenedor bts_postgres, base bts_vuelos): sql/consultas/poblaciones_y_kpis.sql, todas las sentencias salvo las dos que recorren fact_vuelos completo (1 y 10, ya evidenciadas en conciliacion_poblaciones_hechos_agregados.txt).
+- DuckDB 2.0.1 sobre los Parquet con la estructura del paquete de consumo: sql/consultas/poblaciones_y_kpis_duckdb.sql, las 10 sentencias.
+
+Resultado de la conciliación:
+- K01–K22 (salvo K11 y K16) desde dw.agg_ruta_mensual = publica.v_kpi_global: 0 diferencias (PostgreSQL y DuckDB).
+- Julio de 2019: medidas de K14–K22 desde fact_vuelos = desde agg_ruta_mensual (PostgreSQL).
+- 2019: K01–K22 desde el detalle del dataset descriptivo = desde agg_ruta_mensual, valor por valor (DuckDB).
+- K11 2019: mediana real del detalle 41,0 = nivel precalculado anio/2019 de agg_mediana (41,00). K11 nunca se suma ni promedia.
+- K16 2019: cuotas por causa desde agg_causas_mensual = desde el detalle (DuckDB).
+
+## PostgreSQL (salida literal de psql, con cada sentencia antes de su resultado)
+
+SELECT mes_key / 100 AS periodo, sum(n_filas) AS total, sum(n_b) AS n_b, sum(n_r) AS n_r, sum(n_s) AS n_s
+FROM dw.agg_ruta_mensual GROUP BY 1 ORDER BY 1;
+ periodo | total  |  n_b   |  n_r   |  n_s   
+---------+--------+--------+--------+--------
+  201101 | 494400 | 494400 | 474302 | 475266
+  201102 | 455516 | 455516 | 432249 | 433337
+  201103 | 526687 | 526687 | 518865 | 520016
+  201104 | 507024 | 507024 | 495356 | 496861
+  201105 | 520612 | 520612 | 508324 | 509858
+  201106 | 528588 | 528588 | 517746 | 519298
+  201107 | 547219 | 547219 | 536440 | 537987
+  201108 | 541442 | 541442 | 526213 | 527716
+  201109 | 487468 | 487468 | 482408 | 483481
+  201110 | 504397 | 504397 | 499680 | 500496
+  201111 | 478040 | 478040 | 474039 | 474812
+  201112 | 493888 | 493888 | 489282 | 490175
+  201201 | 486133 | 486133 | 478025 | 479029
+  201202 | 464826 | 464826 | 459491 | 460165
+  201203 | 521628 | 521628 | 515194 | 516218
+  201204 | 505218 | 505218 | 499430 | 500257
+  201205 | 518423 | 518423 | 512697 | 513944
+  201206 | 526933 | 526933 | 519733 | 521147
+  201207 | 545131 | 545130 | 535772 | 537420
+  201208 | 540793 | 540793 | 532454 | 533694
+  201209 | 490199 | 490199 | 485430 | 486246
+  201210 | 515254 | 515254 | 499832 | 500630
+  201211 | 488006 | 488006 | 482202 | 482901
+  201212 | 494218 | 494218 | 485120 | 486248
+  201301 | 509519 | 509519 | 500827 | 501958
+  201302 | 469746 | 469746 | 457560 | 458417
+  201303 | 552312 | 552312 | 542417 | 543379
+  201304 | 536393 | 536393 | 525925 | 526934
+  201305 | 548642 | 548642 | 540984 | 542404
+  201306 | 552141 | 552141 | 540409 | 542289
+  201307 | 571623 | 571623 | 560257 | 562024
+  201308 | 562921 | 562921 | 556075 | 557384
+  201309 | 510806 | 510806 | 505340 | 506394
+  201310 | 535344 | 535344 | 531321 | 532081
+  201311 | 503296 | 503296 | 497359 | 498214
+  201312 | 516739 | 516739 | 500836 | 501992
+  201401 | 471949 | 471949 | 439620 | 441097
+  201402 | 430602 | 430602 | 405741 | 406883
+  201403 | 503758 | 503758 | 493043 | 493910
+  201404 | 483499 | 483499 | 476881 | 477937
+  201405 | 499278 | 499278 | 488073 | 489765
+  201406 | 502617 | 502617 | 490716 | 492484
+  201407 | 520880 | 520880 | 511003 | 512490
+  201408 | 507491 | 507491 | 500117 | 501542
+  201409 | 469489 | 469489 | 461725 | 462713
+  201410 | 491011 | 491011 | 485013 | 485805
+  201411 | 462054 | 462054 | 457046 | 457753
+  201412 | 477183 | 477183 | 469400 | 470448
+  201501 | 469968 | 469968 | 457013 | 457986
+  201502 | 429191 | 429191 | 407663 | 408674
+  201503 | 504312 | 504312 | 492138 | 493310
+  201504 | 485151 | 485151 | 479251 | 480631
+  201505 | 496993 | 496993 | 489641 | 491299
+  201506 | 503897 | 503897 | 492847 | 494777
+  201507 | 520718 | 520718 | 514384 | 515912
+  201508 | 510536 | 510536 | 503956 | 505484
+  201509 | 464946 | 464946 | 462153 | 462871
+  201510 | 486165 | 486165 | 482878 | 483711
+  201511 | 467972 | 467972 | 462367 | 463373
+  201512 | 479230 | 479230 | 469717 | 471167
+  201601 | 445827 | 445827 | 433298 | 434162
+  201602 | 423889 | 423889 | 416097 | 417066
+  201603 | 479122 | 479122 | 473286 | 474389
+  201604 | 461630 | 461630 | 456702 | 457521
+  201605 | 479358 | 479358 | 475499 | 476849
+  201606 | 487637 | 487637 | 480916 | 482655
+  201607 | 502457 | 502457 | 491198 | 493148
+  201608 | 498347 | 498347 | 489965 | 491454
+  201609 | 454878 | 454878 | 452558 | 453361
+  201610 | 472626 | 472626 | 467486 | 468079
+  201611 | 450938 | 450938 | 448911 | 449628
+  201612 | 460949 | 460949 | 452229 | 453485
+  201701 | 450017 | 450017 | 439645 | 441131
+  201702 | 410517 | 410517 | 403225 | 404205
+  201703 | 488597 | 488596 | 479154 | 480070
+  201704 | 468329 | 468329 | 459976 | 460931
+  201705 | 486483 | 486480 | 481501 | 482444
+  201706 | 494266 | 494266 | 487581 | 488887
+  201707 | 509070 | 509067 | 501758 | 503311
+  201708 | 510451 | 510446 | 498163 | 499444
+  201709 | 458727 | 458727 | 442593 | 443384
+  201710 | 479797 | 479792 | 475752 | 476493
+  201711 | 454162 | 454160 | 452168 | 452742
+  201712 | 464205 | 464205 | 457892 | 458881
+  201801 | 570138 | 570138 | 551724 | 552971
+  201802 | 520769 | 520769 | 510359 | 511793
+  201803 | 612034 | 612034 | 593750 | 594756
+  201804 | 596078 | 596078 | 588603 | 589827
+  201805 | 616573 | 616573 | 607354 | 608781
+  201806 | 626217 | 626215 | 613594 | 615522
+  201807 | 645317 | 645317 | 632182 | 634234
+  201808 | 637103 | 637103 | 622732 | 624788
+  201809 | 585765 | 585765 | 576266 | 577633
+  201810 | 616128 | 616128 | 610361 | 611643
+  201811 | 586231 | 586231 | 578800 | 579977
+  201812 | 593842 | 593842 | 585737 | 587090
+  201901 | 583985 | 583985 | 565963 | 567259
+  201902 | 533175 | 533175 | 516314 | 517920
+  201903 | 632074 | 632074 | 618505 | 619510
+  201904 | 612023 | 612023 | 596020 | 597535
+  201905 | 636390 | 636390 | 621339 | 623378
+  201906 | 636691 | 636691 | 620887 | 623464
+  201907 | 659029 | 659029 | 643781 | 646101
+  201908 | 658461 | 658461 | 645351 | 647163
+  201909 | 605979 | 605979 | 594716 | 595963
+  201910 | 636014 | 636014 | 629637 | 630842
+  201911 | 602453 | 602453 | 597107 | 598007
+  201912 | 625763 | 625763 | 618612 | 619970
+  202001 | 607346 | 607346 | 599268 | 600418
+  202002 | 574268 | 574268 | 568076 | 569133
+  202003 | 648229 | 648229 | 537244 | 538042
+  202004 | 313382 | 313382 | 183006 | 183304
+  202005 | 180617 | 180617 | 168647 | 169004
+  202006 | 223732 | 223732 | 222569 | 222919
+  202007 | 352888 | 352888 | 349256 | 350075
+  202008 | 376715 | 376715 | 371969 | 372794
+  202009 | 323347 | 323347 | 321092 | 321542
+  202010 | 352106 | 352106 | 349709 | 350246
+  202011 | 364367 | 364367 | 361799 | 362336
+  202012 | 371357 | 371357 | 366940 | 367507
+  202101 | 361428 | 361428 | 357204 | 357781
+  202102 | 332468 | 332468 | 313388 | 314038
+  202103 | 444476 | 444476 | 437965 | 438710
+  202104 | 450637 | 450637 | 447425 | 448144
+  202105 | 495544 | 495544 | 491997 | 493261
+  202106 | 546124 | 546124 | 535467 | 537274
+  202107 | 583258 | 583258 | 571881 | 574116
+  202108 | 579179 | 579179 | 559947 | 561987
+  202109 | 538051 | 538051 | 530377 | 531311
+  202110 | 564788 | 564788 | 551984 | 553024
+  202111 | 547559 | 547559 | 543401 | 544135
+  202112 | 551885 | 551885 | 537183 | 538556
+
+SELECT count(*) FILTER (WHERE elegible_b) AS n_b, count(*) FILTER (WHERE elegible_r) AS n_r, count(*) FILTER (WHERE elegible_s) AS n_s
+FROM dw.fact_vuelos WHERE vuelo_id BETWEEN 201907 * 10000000::bigint AND 201907 * 10000000::bigint + 9999999;
+  n_b   |  n_r   |  n_s   
+--------+--------+--------
+ 659029 | 643781 | 646101
+
+SELECT m AS motivo, count(*) AS filas
+FROM dw.fact_vuelos f, unnest(f.motivos_exclusion) m
+WHERE f.vuelo_id BETWEEN 201705 * 10000000::bigint AND 201705 * 10000000::bigint + 9999999
+GROUP BY 1 ORDER BY 2 DESC;
+         motivo          | filas 
+-------------------------+-------
+ cancelado               |  4038
+ desviado                |   943
+ identidad_no_conciliada |     2
+ estado_compuesto        |     1
+
+SELECT sum(n_filas) - sum(n_b) AS fuera_de_b, sum(n_b) - sum(n_r) AS b_fuera_de_r FROM dw.agg_ruta_mensual;
+ fuera_de_b | b_fuera_de_r 
+------------+--------------
+         22 |      1447634
+
+SELECT sum(n_b)                                                                    AS k01_volumen_b,                 -- N_B
+       sum(n_r)                                                                    AS k02_llegadas_r,                -- N_R
+       round(100.0 * sum(n_p) / nullif(sum(n_r), 0), 2)                            AS k03_puntualidad_llegada_pct,   -- N_P / N_R
+       round(100.0 * sum(n_t) / nullif(sum(n_r), 0), 2)                            AS k04_llegadas_retrasadas_pct,   -- N_T / N_R
+       round(100.0 * sum(n_cancelados) / nullif(sum(n_b), 0), 2)                   AS k05_cancelaciones_pct,         -- cancelados de B / N_B
+       round(100.0 * sum(n_desviados) / nullif(sum(n_b), 0), 2)                    AS k06_desvios_pct,               -- desviados de B / N_B
+       round(100.0 * sum(n_p) / nullif(sum(n_b), 0), 2)                            AS k07_cumplimiento_programado_pct, -- N_P / N_B
+       round(sum(sum_retraso_llegada_min)::numeric / nullif(sum(n_r), 0), 2)       AS k08_demora_media_min,          -- ArrDelayMinutes en R / N_R
+       round(sum(sum_retraso_llegada)::numeric / nullif(sum(n_r), 0), 2)           AS k09_diferencia_media_min,      -- ArrDelay en R / N_R
+       round(sum(sum_retraso_retrasados)::numeric / nullif(sum(n_t), 0), 2)        AS k10_severidad_media_min,       -- ArrDelay retrasados / N_T
+       round(100.0 * sum(n_s_puntual) / nullif(sum(n_s), 0), 2)                    AS k12_puntualidad_salida_pct,    -- S con DepDelay < 15 / N_S
+       round(sum(sum_retraso_salida_min)::numeric / nullif(sum(n_s), 0), 2)        AS k13_demora_media_salida_min,   -- DepDelayMinutes en S / N_S
+       round(100.0 * sum(n_anticipados) / nullif(sum(n_r), 0), 2)                  AS k14_llegadas_anticipadas_pct,  -- R con ArrDelay < 0 / N_R
+       round(100.0 * sum(n_severos) / nullif(sum(n_r), 0), 2)                      AS k15_retrasos_180_pct,          -- R con ArrDelay >= 180 / N_R
+       round(sum(sum_taxi_out)::numeric / nullif(sum(n_taxi_out), 0), 2)           AS k17_rodaje_salida_min,         -- TaxiOut en S con TaxiOut > 0
+       round(sum(sum_diferencia_duracion)::numeric / nullif(sum(n_duracion_eval), 0), 2) AS k18_real_menos_programada_min, -- R con ambas duraciones > 0
+       round(sum(sum_recuperacion)::numeric / nullif(sum(n_recuperacion_eval), 0), 2)    AS k19_recuperacion_en_vuelo_min, -- DepDelay − ArrDelay en R
+       round(100.0 * sum(n_cancel_a) / nullif(sum(n_cancelados), 0), 2)            AS k20a_cancel_aerolinea_pct,     -- código A / cancelados de B
+       round(100.0 * sum(n_cancel_b) / nullif(sum(n_cancelados), 0), 2)            AS k20b_cancel_clima_pct,
+       round(100.0 * sum(n_cancel_c) / nullif(sum(n_cancelados), 0), 2)            AS k20c_cancel_nas_pct,
+       round(100.0 * sum(n_cancel_d) / nullif(sum(n_cancelados), 0), 2)            AS k20d_cancel_seguridad_pct,
+       round(100.0 * sum(n_retorno_puerta) / nullif(sum(n_b), 0), 2)              AS k21_retornos_puerta_pct,       -- B con FirstDepTime / N_B
+       sum(sum_retraso_llegada_min)                                                AS k22_minutos_retraso_llegada    -- Σ ArrDelayMinutes en R
+FROM dw.agg_ruta_mensual;
+ k01_volumen_b | k02_llegadas_r | k03_puntualidad_llegada_pct | k04_llegadas_retrasadas_pct | k05_cancelaciones_pct | k06_desvios_pct | k07_cumplimiento_programado_pct | k08_demora_media_min | k09_diferencia_media_min | k10_severidad_media_min | k12_puntualidad_salida_pct | k13_demora_media_salida_min | k14_llegadas_anticipadas_pct | k15_retrasos_180_pct | k17_rodaje_salida_min | k18_real_menos_programada_min | k19_recuperacion_en_vuelo_min | k20a_cancel_aerolinea_pct | k20b_cancel_clima_pct | k20c_cancel_nas_pct | k20d_cancel_seguridad_pct | k21_retornos_puerta_pct | k22_minutos_retraso_llegada 
+---------------+----------------+-----------------------------+-----------------------------+-----------------------+-----------------+---------------------------------+----------------------+--------------------------+-------------------------+----------------------------+-----------------------------+------------------------------+----------------------+-----------------------+-------------------------------+-------------------------------+---------------------------+-----------------------+---------------------+---------------------------+-------------------------+-----------------------------
+      66794655 |       65347021 |                       81.83 |                       18.17 |                  1.93 |            0.23 |                           80.05 |                12.19 |                     4.07 |                   61.14 |                      82.34 |                       12.04 |                        62.49 |                 0.89 |                 16.12 |                         -4.89 |                          4.89 |                     25.97 |                 40.95 |               14.61 |                     18.48 |                    0.60 |                   796882557
+
+SELECT nivel, clave_nivel, periodo, mediana_retraso_retrasados AS k11_mediana_min, n_t
+FROM dw.agg_mediana WHERE nivel IN ('total', 'anio') ORDER BY nivel DESC, periodo;
+ nivel | clave_nivel |  periodo  | k11_mediana_min |   n_t    
+-------+-------------+-----------+-----------------+----------
+ total | total       | 2011-2021 |           38.00 | 11875654
+ anio  | total       | 2011      |           36.00 |  1109872
+ anio  | total       | 2012      |           36.00 |  1015157
+ anio  | total       | 2013      |           36.00 |  1269277
+ anio  | total       | 2014      |           37.00 |  1240528
+ anio  | total       | 2015      |           37.00 |  1063439
+ anio  | total       | 2016      |           38.00 |   964239
+ anio  | total       | 2017      |           39.00 |  1029472
+ anio  | total       | 2018      |           39.00 |  1352164
+ anio  | total       | 2019      |           41.00 |  1389253
+ anio  | total       | 2020      |           35.00 |   431921
+ anio  | total       | 2021      |           38.00 |  1010332
+
+SELECT percentile_cont(0.5) WITHIN GROUP (ORDER BY retraso_llegada) AS k11_mediana_min, count(*) AS n_t
+FROM dw.fact_vuelos
+WHERE vuelo_id BETWEEN 201907 * 10000000::bigint AND 201907 * 10000000::bigint + 9999999 AND elegible_r AND retraso_llegada >= 15;
+ k11_mediana_min |  n_t   
+-----------------+--------
+              46 | 135630
+
+SELECT causa, sum(minutos) AS minutos,
+       round(100.0 * sum(minutos) / nullif(sum(sum(minutos)) OVER (), 0), 2) AS k16_cuota_pct
+FROM dw.agg_causas_mensual GROUP BY causa ORDER BY 2 DESC;
+    causa     |  minutos  | k16_cuota_pct 
+--------------+-----------+---------------
+ avion_tardio | 286949068 |         39.52
+ aerolinea    | 233438675 |         32.15
+ nas          | 168578934 |         23.22
+ clima        |  35977800 |          4.96
+ seguridad    |   1129500 |          0.16
+
+WITH a AS (SELECT 100.0 * sum(n_anticipados) / nullif(sum(n_r), 0) AS k14, 100.0 * sum(n_severos) / nullif(sum(n_r), 0) AS k15,
+                  sum(sum_taxi_out)::numeric / nullif(sum(n_taxi_out), 0) AS k17,
+                  sum(sum_diferencia_duracion)::numeric / nullif(sum(n_duracion_eval), 0) AS k18,
+                  sum(sum_recuperacion)::numeric / nullif(sum(n_recuperacion_eval), 0) AS k19,
+                  100.0 * sum(n_cancel_d) / nullif(sum(n_cancelados), 0) AS k20d,
+                  100.0 * sum(n_retorno_puerta) / nullif(sum(n_b), 0) AS k21, sum(sum_retraso_llegada_min) AS k22
+           FROM dw.agg_ruta_mensual)
+SELECT (abs(a.k14 - v.k14_llegadas_anticipadas_pct_propuesto) > 1e-9)::int + (abs(a.k15 - v.k15_retrasos_severos_pct_propuesto) > 1e-9)::int
+     + (abs(a.k17 - v.k17_rodaje_salida_medio_min_propuesto) > 1e-9)::int + (abs(a.k18 - v.k18_diferencia_duracion_min_propuesto) > 1e-9)::int
+     + (abs(a.k19 - v.k19_recuperacion_en_vuelo_min_propuesto) > 1e-9)::int + (abs(a.k20d - v.k20d_cancel_seguridad_pct_propuesto) > 1e-9)::int
+     + (abs(a.k21 - v.k21_retornos_puerta_pct_propuesto) > 1e-9)::int + (a.k22 <> v.k22_minutos_retraso_llegada_propuesto)::int AS diferencias
+FROM a, publica.v_kpi_global v;
+ diferencias 
+-------------
+           0
+
+WITH d AS (SELECT count(*) FILTER (WHERE elegible_r AND retraso_llegada < 0) AS n_anticipados,
+                  count(*) FILTER (WHERE elegible_r AND retraso_llegada >= 180) AS n_severos,
+                  coalesce(sum(taxi_out) FILTER (WHERE elegible_s AND taxi_out > 0), 0) AS sum_taxi_out,
+                  count(diferencia_duracion) AS n_duracion_eval, coalesce(sum(diferencia_duracion), 0) AS sum_diferencia_duracion,
+                  count(recuperacion_en_vuelo) AS n_recuperacion_eval, coalesce(sum(recuperacion_en_vuelo), 0) AS sum_recuperacion,
+                  count(*) FILTER (WHERE elegible_b AND estado_vuelo_key = 5) AS n_cancel_d,
+                  count(*) FILTER (WHERE elegible_b AND es_retorno_puerta = 1) AS n_retorno_puerta,
+                  coalesce(sum(retraso_llegada_min) FILTER (WHERE elegible_r), 0) AS sum_retraso_llegada_min
+           FROM dw.fact_vuelos WHERE vuelo_id BETWEEN 201907 * 10000000::bigint AND 201907 * 10000000::bigint + 9999999),
+     a AS (SELECT sum(n_anticipados) n_anticipados, sum(n_severos) n_severos, sum(sum_taxi_out) sum_taxi_out, sum(n_duracion_eval) n_duracion_eval,
+                  sum(sum_diferencia_duracion) sum_diferencia_duracion, sum(n_recuperacion_eval) n_recuperacion_eval,
+                  sum(sum_recuperacion) sum_recuperacion, sum(n_cancel_d) n_cancel_d, sum(n_retorno_puerta) n_retorno_puerta,
+                  sum(sum_retraso_llegada_min) sum_retraso_llegada_min
+           FROM dw.agg_ruta_mensual WHERE mes_key = 20190701)
+SELECT (d.n_anticipados, d.n_severos, d.sum_taxi_out, d.n_duracion_eval, d.sum_diferencia_duracion, d.n_recuperacion_eval,
+        d.sum_recuperacion, d.n_cancel_d, d.n_retorno_puerta, d.sum_retraso_llegada_min)
+     = (a.n_anticipados, a.n_severos, a.sum_taxi_out, a.n_duracion_eval, a.sum_diferencia_duracion, a.n_recuperacion_eval,
+        a.sum_recuperacion, a.n_cancel_d, a.n_retorno_puerta, a.sum_retraso_llegada_min) AS detalle_igual_agregado
+FROM d, a;
+ detalle_igual_agregado 
+------------------------
+ t
+
+
+## DuckDB
+
+### Sentencia 1 (0.8 s): 133 filas
+periodo | total | n_b | n_r | n_s
+201101 | 494400 | 494400 | 474302 | 475266
+201102 | 455516 | 455516 | 432249 | 433337
+201103 | 526687 | 526687 | 518865 | 520016
+...
+202111 | 547559 | 547559 | 543401 | 544135
+202112 | 551885 | 551885 | 537183 | 538556
+None | 66794677 | 66794655 | 65347021 | 65502198
+
+### Sentencia 2 (0.4 s): 1 filas
+n_r | n_r_horario_completo
+65347021 | 65347019
+
+### Sentencia 3 (0.5 s): 6 filas
+motivo | count_star()
+cancelado | 1291819
+desviado | 155466
+sin_dato_llegada | 353
+estado_compuesto | 13
+identidad_no_conciliada | 8
+clave_incompleta | 1
+
+### Sentencia 4 (0.3 s): 1 filas
+fuera_de_b
+22
+
+### Sentencia 5 (1.1 s): 1 filas
+k01 | k02 | k03 | k04 | k05 | k06 | k07 | k08 | k09 | k10 | k11 | k12 | k13 | k14 | k15 | k17 | k18 | k19 | k20a | k20b | k20c | k20d | k21 | k22
+7422037 | 7268232 | 80.89 | 19.11 | 1.82 | 0.25 | 79.21 | 14.17 | 5.41 | 69.02 | 41.0 | 81.34 | 14.07 | 63.72 | 1.25 | 17.39 | -5.43 | 5.43 | 28.06 | 53.57 | 18.36 | 0.01 | 0.69 | 102974823
+
+### Sentencia 6 (0.1 s): 1 filas
+k01 | k02 | k03 | k04 | k05 | k06 | k07 | k08 | k09 | k10 | k12 | k13 | k14 | k15 | k17 | k18 | k19 | k20a | k20b | k20c | k20d | k21 | k22
+7422037 | 7268232 | 80.89 | 19.11 | 1.82 | 0.25 | 79.21 | 14.17 | 5.41 | 69.02 | 81.34 | 14.07 | 63.72 | 1.25 | 17.39 | -5.43 | 5.43 | 28.06 | 53.57 | 18.36 | 0.01 | 0.69 | 102974823
+
+### Sentencia 7 (0.0 s): 12 filas
+nivel | clave_nivel | periodo | k11 | n_t
+total | total | 2011-2021 | 38.00 | 11875654
+anio | total | 2011 | 36.00 | 1109872
+anio | total | 2012 | 36.00 | 1015157
+anio | total | 2013 | 36.00 | 1269277
+anio | total | 2014 | 37.00 | 1240528
+anio | total | 2015 | 37.00 | 1063439
+anio | total | 2016 | 38.00 | 964239
+anio | total | 2017 | 39.00 | 1029472
+anio | total | 2018 | 39.00 | 1352164
+anio | total | 2019 | 41.00 | 1389253
+anio | total | 2020 | 35.00 | 431921
+anio | total | 2021 | 38.00 | 1010332
+
+### Sentencia 8 (0.0 s): 5 filas
+causa | minutos | k16
+avion_tardio | 38075922 | 39.71
+aerolinea | 29352960 | 30.61
+nas | 23044854 | 24.03
+clima | 5282501 | 5.51
+seguridad | 133484 | 0.14
+
+### Sentencia 9 (0.2 s): 5 filas
+causa | minutos | k16
+avion_tardio | 38075922 | 39.71
+aerolinea | 29352960 | 30.61
+nas | 23044854 | 24.03
+clima | 5282501 | 5.51
+seguridad | 133484 | 0.14
+
+### Sentencia 10 (0.0 s): 1 filas
+diferencias
+0

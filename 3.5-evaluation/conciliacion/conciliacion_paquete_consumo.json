@@ -1,0 +1,27 @@
+{
+ "periodos": 132,
+ "periodos_que_no_concilian": [],
+ "totales": {
+  "total": 66794677,
+  "n_b": 66794655,
+  "n_r": 65347021,
+  "n_s": 65502198,
+  "fuera_de_b": 22,
+  "b_fuera_de_r": 1447634,
+  "n_r_horario_completo": 65347019
+ },
+ "k03_k05_desde_la_proyeccion": [
+  81.826786,
+  1.934013
+ ],
+ "k03_k05_auditoria_previa": [
+  81.826786,
+  1.934013
+ ],
+ "fuentes": [
+  "proyección descriptiva",
+  "proyección predictiva",
+  "agg_ruta_mensual.parquet (BI)",
+  "control.v_transformacion_vigente (PostgreSQL)"
+ ]
+}
