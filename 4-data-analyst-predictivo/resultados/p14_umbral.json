@@ -1,0 +1,23 @@
+{
+  "criterio": {
+    "costo_fn": 3,
+    "costo_fp": 1,
+    "recall_min": 0.6,
+    "seleccion": "validación 2019; mínimo (3*FN+FP)/N con recall >= 0,60; umbral congelado",
+    "fuente": "1-data-administrator/docs/09_contratos_analiticos.md (revisión 1.2)"
+  },
+  "umbrales": {
+    "R1": 0.19424089307743406,
+    "M1": 0.5145630444189714,
+    "M2": 0.4989485457291563,
+    "M3": 0.5126506231630407
+  },
+  "veredicto_2021": {
+    "R1": false,
+    "M1": false,
+    "M2": false,
+    "M3": false
+  },
+  "fecha_utc": "2026-12-11T21:55:50+00:00",
+  "duracion_s": 184
+}

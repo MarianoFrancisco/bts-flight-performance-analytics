@@ -1,0 +1,49 @@
+﻿n,columna,categoria_bts,tipo_parquet,uso_en_modelo,clasificacion_checklist,detalle
+1,Year,Time Period,int16,filtro,validación de población,partición temporal
+2,Quarter,Time Period,int8,no usada en el modelo,procedencia,se conoce antes del vuelo pero es redundante con Month
+3,Month,Time Period,int8,predictor directo,predictor,
+4,DayofMonth,Time Period,int8,predictor directo,predictor,
+5,DayOfWeek,Time Period,int8,predictor directo,predictor,
+6,FlightDate,Time Period,date32[day],base de variable derivada,predictor,"week, dias_a_feriado, conteos de congestión, tail_leg"
+7,Reporting_Airline,Airline,string,predictor directo,predictor,
+8,DOT_ID_Reporting_Airline,Airline,int32,no usada en el modelo,procedencia,descriptiva / identificador
+9,Tail_Number,Airline,string,base de variable derivada,predictor,"tail_leg, tail_legs_day"
+10,Flight_Number_Reporting_Airline,Airline,int16,no usada en el modelo,procedencia,descriptiva / identificador
+11,OriginAirportID,Origin and Destination,int32,no usada en el modelo,procedencia,descriptiva / identificador
+12,Origin,Origin and Destination,string,predictor directo,predictor,"route, origin_dep_hour_n, origin_day_n"
+13,OriginCityName,Origin and Destination,string,no usada en el modelo,procedencia,descriptiva / identificador
+14,OriginState,Origin and Destination,string,no usada en el modelo,procedencia,descriptiva / identificador
+15,DestAirportID,Origin and Destination,int32,no usada en el modelo,procedencia,descriptiva / identificador
+16,Dest,Origin and Destination,string,predictor directo,predictor,"route, dest_arr_hour_n"
+17,DestCityName,Origin and Destination,string,no usada en el modelo,procedencia,descriptiva / identificador
+18,DestState,Origin and Destination,string,no usada en el modelo,procedencia,descriptiva / identificador
+19,CRSDepTime,Departure Performance,int16,base de variable derivada,predictor,"dep_hour, origin_dep_hour_n, tail_leg (orden)"
+20,DepTime,Departure Performance,int16,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+21,DepDelay,Departure Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+22,DepDelayMinutes,Departure Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+23,DepDel15,Departure Performance,int8,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+24,DepTimeBlk,Departure Performance,string,no usada en el modelo,procedencia,se conoce antes del vuelo pero es redundante con dep_hour
+25,TaxiOut,Departure Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+26,TaxiIn,Arrival Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+27,CRSArrTime,Arrival Performance,int16,base de variable derivada,predictor,"arr_hour, dest_arr_hour_n"
+28,ArrTime,Arrival Performance,int16,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+29,ArrDelay,Arrival Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+30,ArrDelayMinutes,Arrival Performance,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+31,ArrDel15,Arrival Performance,int8,objetivo,etiqueta,variable a predecir (1 = llegada con retraso >= 15 min); filas nulas se excluyen
+32,ArrTimeBlk,Arrival Performance,string,no usada en el modelo,procedencia,se conoce antes del vuelo pero es redundante con arr_hour
+33,Cancelled,Cancellations and Diversions,int8,filtro,validación de población,filtro de población (=0)
+34,CancellationCode,Cancellations and Diversions,string,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+35,Diverted,Cancellations and Diversions,int8,filtro,validación de población,filtro de población (=0)
+36,CRSElapsedTime,Flight Summaries,float,predictor directo,predictor,
+37,ActualElapsedTime,Flight Summaries,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+38,AirTime,Flight Summaries,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+39,Distance,Flight Summaries,float,predictor directo,predictor,
+40,DistanceGroup,Flight Summaries,int8,no usada en el modelo,procedencia,se conoce antes del vuelo pero es redundante con Distance
+41,CarrierDelay,Cause of Delay,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+42,WeatherDelay,Cause of Delay,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+43,NASDelay,Cause of Delay,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+44,SecurityDelay,Cause of Delay,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+45,LateAircraftDelay,Cause of Delay,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+46,FirstDepTime,Gate Return Information at Origin Airport,int16,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+47,TotalAddGTime,Gate Return Information at Origin Airport,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada
+48,LongestAddGTime,Gate Return Information at Origin Airport,float,excluida por fuga,procedencia,se conoce después de la salida o la llegada

@@ -1,0 +1,15 @@
+# Los datos de BTS no se versionan (~4 GB entre zips y Parquet; GitHub no acepta archivos de más de 100 MB)
+datos/
+*.parquet
+*.zip
+*.zip.part
+
+# Salidas de la prueba rápida (SMOKE=1)
+modelos_smoke/
+resultados_smoke/
+
+# Entorno y temporales
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
