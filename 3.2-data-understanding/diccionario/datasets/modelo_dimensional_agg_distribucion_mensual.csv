@@ -1,0 +1,9 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+mes_key,int32,"Primer día del mes (AAAAMM01), FK a dim_fecha",,ETL / modelo dimensional,
+aerolinea_key,int32,FK a dim_aerolinea (versión SCD2),,ETL / modelo dimensional,
+aeropuerto_origen_key,int32,"FK a dim_aeropuerto, rol origen (= AirportSeqID)",,ETL / modelo dimensional,
+aeropuerto_destino_key,int32,"FK a dim_aeropuerto, rol destino (= AirportSeqID)",,ETL / modelo dimensional,
+grupo_retraso_key,int16,FK a dim_grupo_retraso (grupo BTS de 15 min; -99 no evaluable),minutos,ETL / modelo dimensional,
+n_r,int64,Llegadas de R en el grupo,,fact_vuelos,medida aditiva
+version_datos,string,Versión de datos del ETL que generó la fila,,ETL / modelo dimensional,
+version_reglas,string,Versión de las reglas de negocio (RD-1.1),,ETL / modelo dimensional,

@@ -1,0 +1,8 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+estado_vuelo_key,int16,Clave sustituta,,generado,PK
+estado_vuelo,string,0/0 regular; 1/0 cancelado; 0/1 desviado; 1/1 contradictorio; inválido/ausente no_determinado,,Derivada (contrato DA v1.1),
+cancelled,int16,0/1,,Cancelled,atributo
+diverted,int16,0/1,,Diverted,atributo
+codigo_cancelacion,string,A/B/C/D (L_CANCELLATION),,CancellationCode,atributo
+descripcion_cancelacion,string,Etiqueta en español,,L_CANCELLATION + codigos_referencia,atributo
+nota,string,Nota de interpretación (p. ej. código D y COVID-19),,ETL / modelo dimensional,

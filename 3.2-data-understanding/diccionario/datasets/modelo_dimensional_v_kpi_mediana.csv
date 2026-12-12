@@ -1,0 +1,6 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+nivel,string,"Nivel de agregación de la mediana (total, anio, anio_aerolinea, anio_origen, anio_destino, mes)",,ETL / modelo dimensional,
+clave_nivel,string,"Valor de la clave del nivel (código de aerolínea, airport_id o total)",,ETL / modelo dimensional,
+periodo,string,Año y mes del archivo de origen (AAAAMM),,ETL,Partición
+k11_mediana_min,"decimal128(8, 2)",Indicador K11 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado); mediana: solo en niveles precalculados
+n_t,int64,Denominador de soporte,,fact_vuelos,medida aditiva

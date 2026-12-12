@@ -1,0 +1,10 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+airport_id,int32,AirportID estable,,ETL / modelo dimensional,
+codigo_aeropuerto,string,Código IATA,,ETL / modelo dimensional,
+estado_codigo,string,Estado (abreviatura),,ETL / modelo dimensional,
+offset_estandar_catalogo,string,Offset UTC estándar según Master Coordinate,,ETL / modelo dimensional,
+zona_iana,string,Zona horaria IANA asignada al aeropuerto,,ETL / modelo dimensional,
+regla_asignacion,string,Regla usada para asignar la zona,,ETL / modelo dimensional,
+offset_estandar_zona,string,Offset estándar de la zona IANA (verificación),,ETL / modelo dimensional,
+coincide_offset,bool,La zona coincide con el catálogo,,ETL / modelo dimensional,
+version_zonas,string,Versión (zonas),,ETL,Trazabilidad

@@ -1,0 +1,25 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+mes_key,int32,"Primer día del mes (AAAAMM01), FK a dim_fecha",,ETL / modelo dimensional,
+aerolinea_key,int32,FK a dim_aerolinea (versión SCD2),,ETL / modelo dimensional,
+aeropuerto_origen_key,int32,"FK a dim_aeropuerto, rol origen (= AirportSeqID)",,ETL / modelo dimensional,
+dia_semana,int16,Día ISO (1 = lunes … 7 = domingo),,ETL / modelo dimensional,
+es_dia_festivo,bool,Alias de es_festivo_observado,,Derivada (contrato DA v1.1),
+franja,string,"madrugada (0–5), mañana (6–11), tarde (12–17), noche (18–23) de la salida programada",,ETL / modelo dimensional,
+rango_distancia,string,"corta (<500 mi), media (500–1.499), larga (≥1.500)",millas,ETL / modelo dimensional,
+n_filas,int64,Conteo de operaciones (filas),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_b,int64,Conteo de operaciones (b),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_r,int64,Llegadas de R en el grupo,,fact_vuelos,medida aditiva
+n_p,int64,Conteo de operaciones (p),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_t,int64,Denominador de soporte,,fact_vuelos,medida aditiva
+n_cancelados,int64,Conteo de operaciones (cancelados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_desviados,int64,Conteo de operaciones (desviados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_llegada,int64,Suma de retraso llegada,minutos,Agregado de fact_vuelos,Aditivo
+sum_retraso_llegada_min,int64,Suma de retraso llegada min,minutos,Agregado de fact_vuelos,Aditivo
+sum_retraso_retrasados,int64,Suma de retraso retrasados,minutos,Agregado de fact_vuelos,Aditivo
+n_s,int64,Conteo de operaciones (s),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_s_puntual,int64,Conteo de operaciones (s puntual),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_salida_min,int64,Suma de retraso salida min,minutos,Agregado de fact_vuelos,Aditivo
+n_causas_eval,int64,Conteo de operaciones (causas eval),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_total_causas,int64,Suma de retraso total causas,minutos,Agregado de fact_vuelos,Aditivo
+version_datos,string,Versión de datos del ETL que generó la fila,,ETL / modelo dimensional,
+version_reglas,string,Versión de las reglas de negocio (RD-1.1),,ETL / modelo dimensional,

@@ -1,0 +1,29 @@
+variable,tipo,nullable,definicion,version_documental,estado
+estado_vuelo,texto,no,0/0 regular; 1/0 cancelado; 0/1 desviado; 1/1 contradictorio; inválido/ausente no_determinado,1.1,definida_no_materializada_en_diagnostico
+elegible_B,booleano,no,Condiciones completas de B en documento 08; claves repetidas no conciliadas e incompletas fuera,1.1,definida_no_materializada_en_diagnostico
+elegible_R,booleano,no,B y regular y terna llegada presente/finita/coherente,1.1,definida_no_materializada_en_diagnostico
+elegible_s,booleano,no,"En B con Cancelled=0; DepDelay, DepDelayMinutes y DepDel15 presentes, finitos y coherentes según documento 08",1.2,definida_pendiente_validacion_SQL
+motivos_exclusion,lista_texto,no,Todos los códigos de exclusión aplicables; lista vacía si no hay motivos,1.1,definida_no_materializada_en_diagnostico
+categoria_retraso,texto,no,"En R: <0 anticipado; [0,15) puntual_sin_anticipacion; >=15 retrasado; fuera no_evaluable",1.1,definida_no_materializada_en_diagnostico
+severidad_retraso,texto,si,"En R retrasada: [15,60) leve_15_59; [60,180) moderado_60_179; >=180 severo_180_mas; otro NULL",1.1,definida_no_materializada_en_diagnostico
+retraso_total,decimal_minutos,si,ArrDelayMinutes en R; fuera NULL,1.1,definida_no_materializada_en_diagnostico
+indicador_puntualidad,entero_0_1,si,En R: ArrDelay<15 -> 1; otro -> 0; fuera NULL,1.1,definida_no_materializada_en_diagnostico
+causas_evaluables,booleano,no,R y ArrDelay>=15 y cinco causas presentes/finitas/no negativas y ABS(suma-ArrDelayMinutes)<=0.5,1.1,definida_no_materializada_en_diagnostico
+retraso_total_causas,decimal_minutos,si,Suma cinco causas si causas_evaluables; otro NULL; sin COALESCE,1.1,definida_no_materializada_en_diagnostico
+diferencia_causas_llegada,decimal_minutos,si,Suma-ArrDelayMinutes en R retrasada con cinco causas válidas antes de tolerancia; otro NULL,1.1,definida_no_materializada_en_diagnostico
+causa_principal,texto,si,Máximo de causas en causas_evaluables; empate multiple; fuera NULL,1.1,definida_no_materializada_en_diagnostico
+semana_iso,entero,no_con_fecha_valida,Semana ISO de FlightDate; conservar anio_iso,1.1,definida_no_materializada_en_diagnostico
+anio_iso,entero,no_con_fecha_valida,Año ISO de FlightDate,1.1,definida_no_materializada_en_diagnostico
+trimestre,entero_1_4,no_con_fecha_valida,1+FLOOR((mes(FlightDate)-1)/3),1.1,definida_no_materializada_en_diagnostico
+es_fin_de_semana,booleano,no_con_fecha_valida,Día ISO de FlightDate en 6 o 7,1.1,definida_no_materializada_en_diagnostico
+ruta_dirigida,par_identificadores,si,Par ordenado OriginAirportID y DestAirportID; NULL si faltan,1.1,definida_no_materializada_en_diagnostico
+clave_duplicada,booleano,no,Clave candidata completa con más de una huella distinta,1.1,definida_no_materializada_en_diagnostico
+sin_dato_llegada,booleano,no,Regular y al menos una medida de la terna llegada ausente,1.1,definida_no_materializada_en_diagnostico
+es_festivo_nominal,booleano,si,FlightDate en fechas nominales del calendario federal validado; sin cobertura NULL,1.1,definida_no_materializada_en_diagnostico
+es_festivo_observado,booleano,si,FlightDate en fechas observadas del calendario federal validado; sin cobertura NULL,1.1,definida_no_materializada_en_diagnostico
+es_dia_festivo,booleano,si,Alias de es_festivo_observado,1.1,definida_no_materializada_en_diagnostico
+es_feriado_us,booleano,si,Alias de es_festivo_observado,1.1,definida_no_materializada_en_diagnostico
+velocidad_implicita,decimal_millas_hora,si,60*Distance/AirTime solo con ambas medidas finitas y >0; >700 es advertencia,1.1,definida_no_materializada_en_diagnostico
+indicador_retorno_aereo_cancelado,booleano,si,TRUE si DivAirportLandings=9; FALSE si código ordinario válido; NULL si ausente o fuera del dominio,1.1,definida_no_materializada_en_diagnostico
+conteo_aterrizajes_desvio,entero,si,DivAirportLandings si entero de 0 a 5; NULL para 9 o no interpretable,1.1,definida_no_materializada_en_diagnostico
+medida_duracion_analitica,patron_decimal_minutos,si,Por cada duración de vuelo: original si finita y >0; otro NULL; campo original preservado,1.1,definida_no_materializada_en_diagnostico

@@ -1,0 +1,6 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+codigo,string,Código,,ETL / modelo dimensional,
+ordinal,int32,Línea del catálogo,,ETL / modelo dimensional,
+nombre,string,Nombre,,ETL / modelo dimensional,
+anio_inicio,int16,Año de inicio del tramo,,ETL / modelo dimensional,
+anio_fin,int16,Año de fin del tramo (vacío = vigente),,ETL / modelo dimensional,

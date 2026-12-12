@@ -1,0 +1,14 @@
+id,indicador,formula_contrato,valor_2011_2021,unidad
+N_B,Registros de B,COUNT(B),66794677,registros
+N_R,Registros de R,COUNT(R),65347026,registros
+N_P,Llegadas puntuales en R,COUNT(R con ArrDelay<15),53471368,registros
+N_T,Llegadas retrasadas en R,COUNT(R con ArrDelay>=15),11875658,registros
+K03,Puntualidad de llegada,100*N_P/N_R,81.83,%
+K04,Llegadas retrasadas,100*N_T/N_R,18.17,%
+K05,Cancelaciones,100*COUNT(B con Cancelled=1)/N_B,1.93,%
+K06,Desvíos programados,100*COUNT(B con Diverted=1)/N_B,0.23,%
+K07,Cumplimiento puntual programado,100*N_P/N_B,80.05,%
+K08,Demora media no negativa,SUM(ArrDelayMinutes en R)/N_R,12.19,min
+K09,Diferencia media con signo,SUM(ArrDelay en R)/N_R,4.07,min
+K10,Severidad media de retrasados,SUM(ArrDelay en R con ArrDelay>=15)/N_T,61.14,min
+K11,Severidad mediana de retrasados,Mediana de ArrDelay en R con ArrDelay>=15,38.0,min

@@ -1,0 +1,60 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+anio,int16,Año,,ETL / modelo dimensional,
+trimestre,int16,1+FLOOR((mes(FlightDate)-1)/3),,Derivada (contrato DA v1.1),
+mes,int16,Mes,,ETL / modelo dimensional,
+anio_mes,string,AAAA-MM,,ETL / modelo dimensional,
+periodo_comparacion,string,2011-2019 o 2020-2021,,ETL,Comparación pre/post pandemia
+codigo_aerolinea,string,Código de aerolínea (Reporting_Airline),,ETL / modelo dimensional,
+aerolinea,string,Nombre actual de la aerolínea,,ETL / modelo dimensional,
+aerolinea_historica,string,Nombre del tramo histórico,,ETL / modelo dimensional,
+tipo_operador,string,red_principal | bajo_costo | regional (convención BI),,ETL / modelo dimensional,
+grupo_corporativo_actual,string,Código absorbente tras fusiones (convención BI),,ETL / modelo dimensional,
+origen_airport_id,int32,AirportID estable del origen,,ETL / modelo dimensional,
+origen_codigo,string,Código IATA del origen,,ETL / modelo dimensional,
+origen_etiqueta,string,etiqueta del aeropuerto de origen (vista de rol),,dim_aeropuerto,
+origen_estado,string,estado del aeropuerto de origen (vista de rol),,dim_aeropuerto,
+origen_estado_iso,string,estado iso del aeropuerto de origen (vista de rol),,dim_aeropuerto,
+origen_lat_long,string,lat long del aeropuerto de origen (vista de rol),,dim_aeropuerto,
+destino_airport_id,int32,Destino estable,,DestAirportID,clave natural
+destino_codigo,string,Código del aeropuerto de destino (vista de rol),,dim_aeropuerto,
+destino_etiqueta,string,etiqueta del aeropuerto de destino (vista de rol),,dim_aeropuerto,
+destino_estado,string,estado del aeropuerto de destino (vista de rol),,dim_aeropuerto,
+destino_estado_iso,string,estado iso del aeropuerto de destino (vista de rol),,dim_aeropuerto,
+destino_lat_long,string,lat long del aeropuerto de destino (vista de rol),,dim_aeropuerto,
+mes_key,int32,"Primer día del mes (AAAAMM01), FK a dim_fecha",,ETL / modelo dimensional,
+aerolinea_key,int32,FK a dim_aerolinea (versión SCD2),,ETL / modelo dimensional,
+aeropuerto_origen_key,int32,"FK a dim_aeropuerto, rol origen (= AirportSeqID)",,ETL / modelo dimensional,
+aeropuerto_destino_key,int32,"FK a dim_aeropuerto, rol destino (= AirportSeqID)",,ETL / modelo dimensional,
+n_filas,int64,Conteo de operaciones (filas),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_b,int64,Conteo de operaciones (b),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_r,int64,Llegadas de R en el grupo,,fact_vuelos,medida aditiva
+n_p,int64,Conteo de operaciones (p),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_t,int64,Denominador de soporte,,fact_vuelos,medida aditiva
+n_s,int64,Conteo de operaciones (s),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_s_puntual,int64,Conteo de operaciones (s puntual),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancelados,int64,Conteo de operaciones (cancelados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_desviados,int64,Conteo de operaciones (desviados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_excluidos,int64,Conteo de operaciones (excluidos),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_llegada,int64,Suma de retraso llegada,minutos,Agregado de fact_vuelos,Aditivo
+sum_retraso_llegada_min,int64,Suma de retraso llegada min,minutos,Agregado de fact_vuelos,Aditivo
+sum_retraso_retrasados,int64,Suma de retraso retrasados,minutos,Agregado de fact_vuelos,Aditivo
+n_anticipados,int64,Conteo de operaciones (anticipados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_severos,int64,Conteo de operaciones (severos),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_salida_min,int64,Suma de retraso salida min,minutos,Agregado de fact_vuelos,Aditivo
+n_taxi_out,int64,Conteo de operaciones (taxi out),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_taxi_out,int64,Suma de taxi out,minutos,Agregado de fact_vuelos,Aditivo
+n_duracion_eval,int64,Conteo de operaciones (duracion eval),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_diferencia_duracion,int64,Suma de diferencia duracion,minutos,Agregado de fact_vuelos,Aditivo
+n_recuperacion_eval,int64,Conteo de operaciones (recuperacion eval),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_recuperacion,int64,Suma de recuperacion,minutos,Agregado de fact_vuelos,Aditivo
+n_cancel_a,int64,Conteo de operaciones (cancel a),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancel_b,int64,Conteo de operaciones (cancel b),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancel_c,int64,Conteo de operaciones (cancel c),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancel_d,int64,Conteo de operaciones (cancel d),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancel_sin_codigo,int64,Conteo de operaciones (cancel sin codigo),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_causas_eval,int64,Conteo de operaciones (causas eval),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_retraso_total_causas,int64,Suma de retraso total causas,minutos,Agregado de fact_vuelos,Aditivo
+n_retorno_puerta,int64,Conteo de operaciones (retorno puerta),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+sum_distancia,int64,Suma de distancia,millas,Agregado de fact_vuelos,Aditivo
+version_datos,string,Versión de datos del ETL que generó la fila,,ETL / modelo dimensional,
+version_reglas,string,Versión de las reglas de negocio (RD-1.1),,ETL / modelo dimensional,

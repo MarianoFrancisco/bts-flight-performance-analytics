@@ -1,0 +1,68 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso,uso_en_modelo,clasificacion_predictivo
+vuelo_id,int64,Identificador técnico de la operación: periodo × 10^7 + ordinal del registro en el CSV mensual,,ETL,Clave primaria; permite volver al archivo y línea original,,
+periodo,int32,Año y mes del archivo de origen (AAAAMM),,ETL,Partición,,
+Year,int16,Año de la operación.,,BTS: Year,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,filtro,validación de población
+Quarter,int16,"Trimestre calendario, de 1 a 4.",,BTS: Quarter,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+Month,int16,"Mes calendario, de 1 a 12.",,BTS: Month,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+DayofMonth,int16,Día del mes.,,BTS: DayofMonth,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+DayOfWeek,int16,Día de la semana; su correspondencia se contrasta con la fecha.,,BTS: DayOfWeek,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+FlightDate,date32[day],Fecha del vuelo.,,BTS: FlightDate,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,base de variable derivada,predictor
+Reporting_Airline,string,Código único de la aerolínea informante; permite diferenciar reutilizaciones históricas mediante sufijos.,,BTS: Reporting_Airline,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+DOT_ID_Reporting_Airline,int32,Identificador DOT de la aerolínea que informa bajo un mismo certificado.,,BTS: DOT_ID_Reporting_Airline,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+Tail_Number,string,Matrícula de la aeronave.,,BTS: Tail_Number,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,base de variable derivada,predictor
+Flight_Number_Reporting_Airline,int16,Número de vuelo informado por la aerolínea; no es único por sí solo.,,BTS: Flight_Number_Reporting_Airline,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+OriginAirportID,int32,"Identificador DOT del aeropuerto de origen, adecuado para seguimiento entre años.",,BTS: OriginAirportID,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+Origin,string,Código del aeropuerto de origen.,,BTS: Origin,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+OriginCityName,string,Nombre de la ciudad del aeropuerto de origen.,,BTS: OriginCityName,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+OriginState,string,Código del estado del aeropuerto de origen.,,BTS: OriginState,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+DestAirportID,int32,"Identificador DOT del aeropuerto de destino, adecuado para seguimiento entre años.",,BTS: DestAirportID,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+Dest,string,Código del aeropuerto de destino.,,BTS: Dest,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+DestCityName,string,Nombre de la ciudad del aeropuerto de destino.,,BTS: DestCityName,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+DestState,string,Código del estado del aeropuerto de destino.,,BTS: DestState,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+CRSDepTime,int16,Hora local programada de salida.,"hora local HHMM, sin zona ni fecha completa",BTS: CRSDepTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se preservan ceros iniciales; 2400 requiere fecha contextual y cambio de día; sin UTC inferido.,base de variable derivada,predictor
+DepTime,int16,Hora local real de salida.,"hora local HHMM, sin zona ni fecha completa",BTS: DepTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se preservan ceros iniciales; 2400 requiere fecha contextual y cambio de día; sin UTC inferido.,excluida por fuga,procedencia
+DepDelay,int16,Diferencia entre salida real y programada; conserva valores negativos para salidas anticipadas.,minutos,BTS: DepDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se conservan negativos; >1440 es advertencia sin recorte.,excluida por fuga,procedencia
+DepDelayMinutes,int16,Demora de salida; las salidas anticipadas se representan con cero.,minutos,BTS: DepDelayMinutes,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+DepDel15,int16,Indicador de demora de salida de 15 minutos o más.,,BTS: DepDel15,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+DepTimeBlk,string,Bloque horario de la salida programada.,,BTS: DepTimeBlk,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+TaxiOut,int16,Tiempo de rodaje de salida.,minutos,BTS: TaxiOut,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+TaxiIn,int16,Tiempo de rodaje de llegada.,minutos,BTS: TaxiIn,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+CRSArrTime,int16,Hora local programada de llegada.,"hora local HHMM, sin zona ni fecha completa",BTS: CRSArrTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se preservan ceros iniciales; 2400 requiere fecha contextual y cambio de día; sin UTC inferido.,base de variable derivada,predictor
+ArrTime,int16,Hora local real de llegada.,"hora local HHMM, sin zona ni fecha completa",BTS: ArrTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se preservan ceros iniciales; 2400 requiere fecha contextual y cambio de día; sin UTC inferido.,excluida por fuga,procedencia
+ArrDelay,int16,Diferencia entre llegada real y programada; conserva valores negativos para llegadas anticipadas.,minutos,BTS: ArrDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se conservan negativos; >1440 es advertencia sin recorte.,excluida por fuga,procedencia
+ArrDelayMinutes,int16,Demora de llegada; las llegadas anticipadas se representan con cero.,minutos,BTS: ArrDelayMinutes,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+ArrDel15,int16,Indicador de demora de llegada de 15 minutos o más.,,BTS: ArrDel15,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,objetivo,etiqueta
+ArrTimeBlk,string,Bloque horario de la llegada programada.,,BTS: ArrTimeBlk,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+Cancelled,int16,Indicador de vuelo cancelado.,,BTS: Cancelled,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,filtro,validación de población
+CancellationCode,string,"Código de cancelación: A aerolínea; B clima; C sistema nacional del espacio aéreo; D seguridad, con contexto de reporte COVID-19 documentado para 2020.",,BTS: CancellationCode,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+Diverted,int16,Indicador de vuelo desviado.,,BTS: Diverted,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,filtro,validación de población
+CRSElapsedTime,int16,Duración programada del vuelo.,minutos,BTS: CRSElapsedTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Valor <=0 se inhabilita en representación analítica; original preservado y motivo específico.,predictor directo,predictor
+ActualElapsedTime,int16,Duración real del vuelo; el README señala su ausencia en vuelos desviados.,minutos,BTS: ActualElapsedTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Valor <=0 se inhabilita en representación analítica; original preservado y motivo específico.,excluida por fuga,procedencia
+AirTime,int16,Tiempo en vuelo.,minutos,BTS: AirTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Valor <=0 se inhabilita en representación analítica; original preservado y motivo específico.,excluida por fuga,procedencia
+Distance,int16,Distancia entre los aeropuertos de origen y destino.,millas,BTS: Distance,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,predictor directo,predictor
+DistanceGroup,int16,Grupo de distancia del segmento en intervalos de 250 millas.,,BTS: DistanceGroup,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,no usada en el modelo,procedencia
+CarrierDelay,int16,Minutos de demora atribuidos a la aerolínea.,minutos,BTS: CarrierDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. La suma parcial no es retraso_total_causas; negativo/no finito invalida esa medida.,excluida por fuga,procedencia
+WeatherDelay,int16,Minutos de demora atribuidos al clima; no constituye una observación meteorológica externa.,minutos,BTS: WeatherDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. La suma parcial no es retraso_total_causas; negativo/no finito invalida esa medida.,excluida por fuga,procedencia
+NASDelay,int16,Minutos de demora atribuidos al sistema nacional del espacio aéreo.,minutos,BTS: NASDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. La suma parcial no es retraso_total_causas; negativo/no finito invalida esa medida.,excluida por fuga,procedencia
+SecurityDelay,int16,Minutos de demora atribuidos a seguridad.,minutos,BTS: SecurityDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. La suma parcial no es retraso_total_causas; negativo/no finito invalida esa medida.,excluida por fuga,procedencia
+LateAircraftDelay,int16,Minutos de demora atribuidos a la llegada tardía de la aeronave.,minutos,BTS: LateAircraftDelay,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. La suma parcial no es retraso_total_causas; negativo/no finito invalida esa medida.,excluida por fuga,procedencia
+FirstDepTime,int16,Primera hora de salida de puerta en el aeropuerto de origen.,"hora local HHMM, sin zona ni fecha completa",BTS: FirstDepTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general. Se preservan ceros iniciales; 2400 requiere fecha contextual y cambio de día; sin UTC inferido.,excluida por fuga,procedencia
+TotalAddGTime,int16,Tiempo total adicional fuera de puerta en retornos a puerta o vuelos cancelados.,minutos,BTS: TotalAddGTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+LongestAddGTime,int16,Mayor tiempo adicional fuera de puerta en retornos a puerta o vuelos cancelados.,minutos,BTS: LongestAddGTime,Se conserva fuente; vacío o espacios pasa a NULL tipificado; sin imputación general.,excluida por fuga,procedencia
+elegible_B,bool,Pertenece a la población B (contrato DA v1.1),,ETL,,,
+elegible_R,bool,Pertenece a la población R,,ETL,,,
+motivos_exclusion,list<element: string>,Todos los códigos de exclusión aplicables; lista vacía si no hay motivos,,Derivada (contrato DA v1.1),,,
+horario_programado_completo,bool,"CRSDepTime, CRSArrTime y CRSElapsedTime presentes",,ETL,Población del modelo = elegible_R y horario completo,,
+clave_duplicada,bool,Clave candidata completa con más de una huella distinta,,Derivada (contrato DA v1.1),,,
+estado_vuelo,string,0/0 regular; 1/0 cancelado; 0/1 desviado; 1/1 contradictorio; inválido/ausente no_determinado,,Derivada (contrato DA v1.1),,,
+semana_iso,int16,Semana ISO de FlightDate; conservar anio_iso,,Derivada (contrato DA v1.1),,,
+anio_iso,int16,Año ISO de FlightDate,,Derivada (contrato DA v1.1),,,
+trimestre,int16,1+FLOOR((mes(FlightDate)-1)/3),,Derivada (contrato DA v1.1),,,
+es_fin_de_semana,bool,Día ISO de FlightDate en 6 o 7,,Derivada (contrato DA v1.1),,,
+es_festivo_nominal,bool,FlightDate en fechas nominales del calendario federal validado; sin cobertura NULL,,Derivada (contrato DA v1.1),,,
+es_dia_festivo,bool,Alias de es_festivo_observado,,Derivada (contrato DA v1.1),,,
+hora_salida_programada,int16,Hora programada de salida 0–23 (2400 → 0); equivale a dep_hour,,ETL,,,
+hora_llegada_programada,int16,Hora programada de llegada 0–23; equivale a arr_hour,,ETL,,,
+crs_elapsed_time_an,int16,"CRSElapsedTime analítico: valor si > 0, si no NULL",,ETL (RD06),Usar en cálculos de duración,,
+salida_programada_utc,"timestamp[ms, tz=UTC]","Salida programada en UTC (zona IANA del origen, con DST)",,ETL,NULL si la hora no existe o es ambigua sin resolver,,
+llegada_programada_utc,"timestamp[ms, tz=UTC]",Llegada programada en UTC,,ETL,Solo si reproduce CRSArrTime en la zona del destino,,

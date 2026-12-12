@@ -1,0 +1,26 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+aeropuerto_key,int32,Clave sustituta de versión (-1 = desconocido),,generado,PK
+airport_seq_id,int32,Versión BTS del aeropuerto (L_AIRPORT_SEQ_ID),,AIRPORT_SEQ_ID / OriginAirportSeqID,clave natural de versión
+airport_id,int32,AirportID estable,,ETL / modelo dimensional,
+codigo_aeropuerto,string,Código IATA,,ETL / modelo dimensional,
+nombre_aeropuerto,string,Nombre en la versión,,DISPLAY_AIRPORT_NAME,atributo SCD2
+ciudad,string,Ciudad y estado,,DISPLAY_AIRPORT_CITY_NAME_FULL / OriginCityName,atributo SCD2
+city_market_id,int32,Mercado (L_CITY_MARKET_ID),,CITY_MARKET_ID / OriginCityMarketID,atributo SCD2
+nombre_mercado,string,Mercado de ciudad,,DISPLAY_CITY_MARKET_NAME_FULL,atributo SCD2
+estado_codigo,string,Estado (abreviatura),,ETL / modelo dimensional,
+estado_nombre,string,Nombre del estado,,AIRPORT_STATE_NAME / OriginStateName,atributo SCD2
+estado_fips,string,L_STATE_FIPS,,AIRPORT_STATE_FIPS / OriginStateFips,atributo SCD2
+estado_iso,string,US-XX para mapas por estado,,derivada BI,atributo
+pais_iso,string,País ISO del aeropuerto,,ETL / modelo dimensional,
+wac,int16,L_WORLD_AREA_CODES,,AIRPORT_WAC / OriginWac,atributo SCD2
+latitud,"decimal128(10, 6)",LATITUDE,,no,6)
+longitud,"decimal128(10, 6)",LONGITUDE,,no,6)
+lat_long,string,"""lat,long"" de la versión actual para Looker Studio",,derivada BI,atributo
+nombre_actual,string,Nombre más reciente del airport_id,,versión es_vigente,atributo tipo 1
+etiqueta_aeropuerto,string,CODIGO – Ciudad,,derivada BI,atributo
+variacion_utc,string,Para normalización temporal futura (P09),,UTC_LOCAL_TIME_VARIATION,atributo SCD2
+zona_iana,string,Zona horaria IANA asignada al aeropuerto,,ETL / modelo dimensional,
+fecha_inicio_vigencia,date32[day],Inicio de la versión,,AIRPORT_START_DATE,SCD2
+fecha_fin_vigencia,date32[day],Fin de la versión; NULL vigente,,AIRPORT_THRU_DATE,SCD2
+es_vigente,bool,Versión actual,,AIRPORT_IS_LATEST,SCD2
+esta_cerrado,bool,Aeropuerto cerrado,,AIRPORT_IS_CLOSED,atributo

@@ -1,0 +1,18 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+aerolinea_key,int32,FK a dim_aerolinea (versión SCD2),,ETL / modelo dimensional,
+dot_id_aerolinea,int32,Identificador estable DOT (L_AIRLINE_ID),,DOT_ID_Reporting_Airline,clave natural
+codigo_aerolinea,string,Código de aerolínea (Reporting_Airline),,ETL / modelo dimensional,
+codigo_iata,string,Código IATA,,IATA_CODE_Reporting_Airline,atributo
+nombre_aerolinea,string,Nombre vigente en el tramo,,L_CARRIER_HISTORY,atributo SCD2
+nombre_actual,string,Nombre más reciente para etiquetas estables,,L_UNIQUE_CARRIERS,atributo tipo 1
+nombre_dot,string,Nombre del DOT_ID en L_AIRLINE_ID,,ETL / modelo dimensional,
+tipo_operador,string,red_principal | bajo_costo | regional (convención BI),,ETL / modelo dimensional,
+grupo_corporativo_actual,string,Código absorbente tras fusiones (convención BI),,ETL / modelo dimensional,
+tramo_catalogo,string,Ordinal(es) de L_CARRIER_HISTORY que originan la versión,,ETL / modelo dimensional,
+es_transicion,bool,Versión de año de transición entre dos tramos del mismo código,,ETL / modelo dimensional,
+fecha_inicio_vigencia,date32[day],Inicio del tramo,,L_CARRIER_HISTORY,SCD2
+fecha_fin_vigencia,date32[day],Fin del tramo; NULL vigente,,L_CARRIER_HISTORY,SCD2
+es_vigente,bool,Versión actual,,derivada,SCD2
+primera_fecha_observada,date32[day],Primera FlightDate observada para la versión,,ETL / modelo dimensional,
+ultima_fecha_observada,date32[day],Última FlightDate observada,,ETL / modelo dimensional,
+origen_vigencia,string,Origen de las fechas de vigencia,,ETL / modelo dimensional,

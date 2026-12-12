@@ -1,0 +1,5 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+anio,int16,Año,,ETL / modelo dimensional,
+causa,string,aerolinea | clima | nas | seguridad | avion_tardio,,ETL / modelo dimensional,
+minutos,double,Minutos atribuidos a la causa,,ETL / modelo dimensional,
+k16_cuota_pct,double,Indicador K16 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero

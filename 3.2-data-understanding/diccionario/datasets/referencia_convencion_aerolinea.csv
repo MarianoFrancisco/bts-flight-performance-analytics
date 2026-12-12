@@ -1,0 +1,5 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+codigo,string,Código,,ETL / modelo dimensional,
+tipo_operador,string,red_principal | bajo_costo | regional (convención BI),,ETL / modelo dimensional,
+grupo_corporativo_actual,string,Código absorbente tras fusiones (convención BI),,ETL / modelo dimensional,
+fuente,string,Fuente,,ETL / modelo dimensional,

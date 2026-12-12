@@ -1,0 +1,6 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+codigo,string,Código,,ETL / modelo dimensional,
+poblacion,string,Población afectada (B o R),,ETL / modelo dimensional,
+regla,string,Regla del contrato,,ETL / modelo dimensional,
+clase,string,error | advertencia | informativo,,ETL / modelo dimensional,
+descripcion,string,Descripción,,ETL / modelo dimensional,

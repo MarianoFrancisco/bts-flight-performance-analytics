@@ -1,0 +1,6 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+grupo_retraso_key,int16,FK a dim_grupo_retraso (grupo BTS de 15 min; -99 no evaluable),minutos,ETL / modelo dimensional,
+descripcion,string,Descripción,,ETL / modelo dimensional,
+limite_inferior_min,int16,Inicio del rango,,derivada,atributo
+categoria_retraso,string,"En R: <0 anticipado; [0,15) puntual_sin_anticipacion; >=15 retrasado; fuera no_evaluable",minutos,Derivada (contrato DA v1.1),
+severidad_retraso,string,"En R retrasada: [15,60) leve_15_59; [60,180) moderado_60_179; >=180 severo_180_mas; otro NULL",minutos,Derivada (contrato DA v1.1),

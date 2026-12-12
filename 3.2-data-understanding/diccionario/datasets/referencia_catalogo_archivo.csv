@@ -1,0 +1,11 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+catalogo,string,Catálogo BTS,,ETL / modelo dimensional,
+archivo,string,Archivo,,ETL / modelo dimensional,
+url,string,URL de descarga,,ETL / modelo dimensional,
+filas_datos,int32,Filas,,ETL / modelo dimensional,
+bytes,int64,Tamaño,,ETL / modelo dimensional,
+sha256,string,SHA-256,,ETL / modelo dimensional,
+sha256_verificado,bool,SHA-256 recalculado coincide,,ETL / modelo dimensional,
+fecha_descarga_utc,"timestamp[ms, tz=UTC]",Fecha de descarga,,ETL / modelo dimensional,
+version_catalogos,string,Versión del conjunto de catálogos,,ETL / modelo dimensional,
+cargado_utc,"timestamp[ms, tz=UTC]",Momento de carga,,ETL / modelo dimensional,

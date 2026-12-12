@@ -1,0 +1,2 @@
+id_archivo,registro_csv,referencia_estable,huella_fila_sha256,campos_ausentes,FlightDate,Reporting_Airline,Flight_Number_Reporting_Airline,OriginAirportID,DestAirportID,CRSDepTime,Cancelled,Diverted,ArrDelay,DepDelay
+F022,326398,sha256:0875729c6da3c93918023f3dd08a1ecad60f1988abe1e78a65b758c85eb9e1b1:326398,fbf086ee8792bcc30027d5c14477892cf131f2afc717296696045f19a85f70d8,"[""CRSDepTime""]",2012-07-12,WN,935,10423,12191,,0.00,0.00,612.00,548.00

@@ -1,0 +1,6 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+bloque_horario_key,int16,Clave sustituta,,generado,PK
+codigo_bloque,string,L_DEPARRBLK,,DepTimeBlk / ArrTimeBlk,clave natural
+descripcion,string,Descripción,,ETL / modelo dimensional,
+hora_inicio,int16,0–23,,derivada,atributo
+franja,string,"madrugada (0–5), mañana (6–11), tarde (12–17), noche (18–23) de la salida programada",,ETL / modelo dimensional,

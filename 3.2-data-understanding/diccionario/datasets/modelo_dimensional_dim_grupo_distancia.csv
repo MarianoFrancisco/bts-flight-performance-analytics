@@ -1,0 +1,4 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+grupo_distancia_key,int16,1–11,millas,L_DISTANCE_GROUP_250,PK
+descripcion,string,Descripción,,ETL / modelo dimensional,
+rango_distancia,string,"corta (<500 mi), media (500–1.499), larga (≥1.500)",millas,ETL / modelo dimensional,

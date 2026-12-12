@@ -1,0 +1,33 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+n_b,double,Conteo de operaciones (b),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_r,double,Llegadas de R en el grupo,,fact_vuelos,medida aditiva
+n_p,double,Conteo de operaciones (p),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_t,double,Denominador de soporte,,fact_vuelos,medida aditiva
+n_s,double,Conteo de operaciones (s),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_cancelados,double,Conteo de operaciones (cancelados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_desviados,double,Conteo de operaciones (desviados),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_excluidos,double,Conteo de operaciones (excluidos),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+n_filas,double,Conteo de operaciones (filas),operaciones,Agregado de fact_vuelos,Aditivo: sumar y dividir sumas
+k01_volumen_b,double,Indicador K01 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k02_llegadas_r,double,Indicador K02 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k03_puntualidad_llegada_pct,double,Indicador K03 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k04_llegadas_retrasadas_pct,double,Indicador K04 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k05_cancelaciones_pct,double,Indicador K05 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k06_desvios_pct,double,Indicador K06 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k07_cumplimiento_programado_pct,double,Indicador K07 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k08_demora_media_no_negativa_min,double,Indicador K08 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k09_diferencia_media_con_signo_min,double,Indicador K09 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k10_severidad_media_retrasados_min,double,Indicador K10 (ver poblaciones_e_indicadores.md),,Vista de KPI,Contrato DA 1.1 (aprobado)
+k12_puntualidad_salida_pct_propuesto,double,Indicador K12 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k13_demora_media_salida_min_propuesto,double,Indicador K13 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k14_llegadas_anticipadas_pct_propuesto,double,Indicador K14 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k15_retrasos_severos_pct_propuesto,double,Indicador K15 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k17_rodaje_salida_medio_min_propuesto,double,Indicador K17 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k18_diferencia_duracion_min_propuesto,double,Indicador K18 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k19_recuperacion_en_vuelo_min_propuesto,double,Indicador K19 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k20a_cancel_aerolinea_pct_propuesto,double,Indicador K20A (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k20b_cancel_clima_pct_propuesto,double,Indicador K20B (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k20c_cancel_nas_pct_propuesto,double,Indicador K20C (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k20d_cancel_seguridad_pct_propuesto,double,Indicador K20D (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k21_retornos_puerta_pct_propuesto,double,Indicador K21 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero
+k22_minutos_retraso_llegada_propuesto,double,Indicador K22 (ver poblaciones_e_indicadores.md),,Vista de KPI,Aceptado para validación técnica (contrato DA rev. 1.2); aceptación final pendiente del tablero

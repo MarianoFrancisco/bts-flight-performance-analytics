@@ -1,0 +1,9 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+evento,string,Festivo,,ETL / modelo dimensional,
+anio_nominal,int16,Año del festivo,,ETL / modelo dimensional,
+fecha_nominal,date32[day],Fecha nominal,,ETL / modelo dimensional,
+fecha_observada,date32[day],Fecha observada (federal),,ETL / modelo dimensional,
+regla_nominal,string,Regla de fecha nominal,,ETL / modelo dimensional,
+regla_observancia,string,Regla de observancia,,ETL / modelo dimensional,
+fuente,string,Fuente,,ETL / modelo dimensional,
+version,string,Versión,,ETL / modelo dimensional,

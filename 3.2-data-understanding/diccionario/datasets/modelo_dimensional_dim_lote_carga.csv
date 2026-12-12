@@ -1,0 +1,11 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+lote_key,int32,Clave sustituta,,generado,PK
+version_datos,string,Versión de datos del ETL que generó la fila,,ETL / modelo dimensional,
+version_reglas,string,Versión de las reglas de negocio (RD-1.1),,ETL / modelo dimensional,
+archivo_origen,string,CSV mensual BTS,,manifiesto,atributo
+periodo,string,Año y mes del archivo de origen (AAAAMM),,ETL,Partición
+sha256_origen,string,Huella del archivo,,manifiesto,atributo
+filas,int64,Filas cargadas del archivo mensual,,ETL / modelo dimensional,
+id_ejecucion_staging,string,Ejecución que generó el staging,,ETL / modelo dimensional,
+id_ejecucion_curado,string,Ejecución que generó el curado,,ETL / modelo dimensional,
+fecha_carga,"timestamp[ms, tz=UTC]",Momento de carga,,ETL,atributo

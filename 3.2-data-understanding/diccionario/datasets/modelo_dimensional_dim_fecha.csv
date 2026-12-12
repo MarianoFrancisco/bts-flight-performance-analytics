@@ -1,0 +1,19 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+fecha_key,int32,AAAAMMDD,,generado,PK
+fecha,date32[day],Fecha,,ETL / modelo dimensional,
+anio,int16,Año,,ETL / modelo dimensional,
+trimestre,int16,1+FLOOR((mes(FlightDate)-1)/3),,Derivada (contrato DA v1.1),
+mes,int16,Mes,,ETL / modelo dimensional,
+nombre_mes,string,Nombre del mes,,L_MONTHS,atributo
+anio_mes,string,AAAA-MM,,ETL / modelo dimensional,
+dia_mes,int16,Día del mes,,ETL / modelo dimensional,
+dia_semana,int16,Día ISO (1 = lunes … 7 = domingo),,ETL / modelo dimensional,
+nombre_dia,string,Nombre del día,,L_WEEKDAYS,atributo
+semana_iso,int16,Semana ISO de FlightDate; conservar anio_iso,,Derivada (contrato DA v1.1),
+anio_iso,int16,Año ISO de FlightDate,,Derivada (contrato DA v1.1),
+es_fin_de_semana,bool,Día ISO de FlightDate en 6 o 7,,Derivada (contrato DA v1.1),
+es_festivo_nominal,bool,FlightDate en fechas nominales del calendario federal validado; sin cobertura NULL,,Derivada (contrato DA v1.1),
+es_festivo_observado,bool,FlightDate en fechas observadas del calendario federal validado; sin cobertura NULL,,Derivada (contrato DA v1.1),
+es_dia_festivo,bool,Alias de es_festivo_observado,,Derivada (contrato DA v1.1),
+nombre_festivo,string,Festivos observados ese día,,ETL / modelo dimensional,
+periodo_comparacion,string,2011-2019 o 2020-2021,,ETL,Comparación pre/post pandemia

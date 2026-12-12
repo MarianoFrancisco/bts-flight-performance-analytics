@@ -1,0 +1,7 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+ruta_key,int32,Clave sustituta,,generado,PK
+origen_airport_id,int32,AirportID estable del origen,,ETL / modelo dimensional,
+destino_airport_id,int32,Destino estable,,DestAirportID,clave natural
+codigo_ruta,string,ORI-DES con códigos actuales,,derivada BI,atributo
+distancia_referencia,int16,Distance (moda),millas,si,1)
+grupo_distancia_ref,int16,Grupo de distancia más frecuente de la ruta,millas,ETL / modelo dimensional,

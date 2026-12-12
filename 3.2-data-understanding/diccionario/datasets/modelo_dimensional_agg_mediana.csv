@@ -1,0 +1,8 @@
+columna,tipo,descripcion,unidad,origen,tratamiento_o_uso
+nivel,string,"Nivel de agregación de la mediana (total, anio, anio_aerolinea, anio_origen, anio_destino, mes)",,ETL / modelo dimensional,
+clave_nivel,string,"Valor de la clave del nivel (código de aerolínea, airport_id o total)",,ETL / modelo dimensional,
+periodo,string,Año y mes del archivo de origen (AAAAMM),,ETL,Partición
+mediana_retraso_retrasados,"decimal128(8, 2)",MEDIANA de ArrDelay en R retrasada,minutos,fact_vuelos,medida no aditiva
+n_t,int64,Denominador de soporte,,fact_vuelos,medida aditiva
+version_datos,string,Versión de datos del ETL que generó la fila,,ETL / modelo dimensional,
+version_reglas,string,Versión de las reglas de negocio (RD-1.1),,ETL / modelo dimensional,
