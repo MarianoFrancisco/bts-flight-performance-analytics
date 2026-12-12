@@ -1,7 +1,0 @@
-variante,split,roc_auc,pr_auc,f1,recall,precision
-M3 con rotación de aeronave,valid_2019,0.6638,0.3119,0.3819,0.6162,0.2766
-M3 sin rotación de aeronave,valid_2019,0.6549,0.3034,0.3754,0.6065,0.2718
-M3 con rotación de aeronave,test_2021,0.656,0.2901,0.3506,0.5382,0.26
-M3 sin rotación de aeronave,test_2021,0.6506,0.2844,0.3465,0.5205,0.2597
-M3 con rotación de aeronave,covid_2020,0.6068,0.1401,0.2106,0.553,0.1301
-M3 sin rotación de aeronave,covid_2020,0.5975,0.1365,0.2062,0.5194,0.1286
