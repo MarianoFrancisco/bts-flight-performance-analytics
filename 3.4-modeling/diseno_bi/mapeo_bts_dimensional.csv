@@ -1,0 +1,110 @@
+orden_readme,columna_bts,categoria_bts,tabla_destino,campo_destino,transformacion,catalogo_lookup,decision,motivo_uso
+1,Year,Tiempo,dim_fecha,anio,copia,L_YEARS (implícito),incluido,calendario
+2,Quarter,Tiempo,dim_fecha,trimestre,contrastar con 1+FLOOR((mes-1)/3),L_QUARTERS,incluido,calendario
+3,Month,Tiempo,dim_fecha,mes,copia; nombre_mes por catálogo,L_MONTHS,incluido,calendario
+4,DayofMonth,Tiempo,dim_fecha,dia_mes,copia,,incluido,calendario
+5,DayOfWeek,Tiempo,dim_fecha,dia_semana,copia; nombre_dia por catálogo,L_WEEKDAYS,incluido,calendario
+6,FlightDate,Tiempo,fact_vuelos / dim_fecha,fecha_key / fecha,"AAAAMMDD; deriva semana_iso, festivos, periodo_comparacion",,incluido,clave de tiempo y componente de la clave candidata
+7,Reporting_Airline,Aerolínea y vuelo,dim_aerolinea,codigo_aerolinea,búsqueda de versión con DOT_ID y FlightDate → aerolinea_key,L_UNIQUE_CARRIERS / L_CARRIER_HISTORY,incluido,código reutilizado entre operadores; no es clave por sí solo
+8,DOT_ID_Reporting_Airline,Aerolínea y vuelo,dim_aerolinea,dot_id_aerolinea,clave natural estable,L_AIRLINE_ID,incluido,identificador estable de la aerolínea
+9,IATA_CODE_Reporting_Airline,Aerolínea y vuelo,dim_aerolinea,codigo_iata,copia,,incluido,atributo descriptivo
+10,Tail_Number,Aerolínea y vuelo,fact_vuelos,matricula,copia; NULL si vacío,,incluido,degenerada para trazabilidad y rotación
+11,Flight_Number_Reporting_Airline,Aerolínea y vuelo,fact_vuelos,numero_vuelo,copia,,incluido,degenerada; componente de la clave candidata
+12,OriginAirportID,Origen y destino,dim_ruta,origen_airport_id,clave estable para ruta; validación de la versión,L_AIRPORT_ID,incluido,componente de la clave candidata
+13,OriginAirportSeqID,Origen y destino,fact_vuelos,aeropuerto_origen_key,unión exacta con dim_aeropuerto.airport_seq_id,L_AIRPORT_SEQ_ID,incluido,resuelve la versión SCD2 sin rango de fechas
+14,OriginCityMarketID,Origen y destino,dim_aeropuerto,city_market_id,atributo de la versión,L_CITY_MARKET_ID,incluido,agrupación por mercado
+15,Origin,Origen y destino,dim_aeropuerto,codigo_aeropuerto,atributo de la versión; contraste con catálogo,L_AIRPORT,incluido,etiqueta; código reutilizable (XWA)
+16,OriginCityName,Origen y destino,dim_aeropuerto,ciudad,contraste con Master Coordinate,,incluido,atributo descriptivo
+17,OriginState,Origen y destino,dim_aeropuerto,estado_codigo,atributo; deriva estado_iso,L_STATE_ABR_AVIATION,incluido,mapa por estado y filtro
+18,OriginStateFips,Origen y destino,dim_aeropuerto,estado_fips,atributo,L_STATE_FIPS,incluido,atributo geográfico
+19,OriginStateName,Origen y destino,dim_aeropuerto,estado_nombre,atributo,,incluido,etiqueta
+20,OriginWac,Origen y destino,dim_aeropuerto,wac,atributo,L_WORLD_AREA_CODES,incluido,área mundial
+21,DestAirportID,Origen y destino,dim_ruta,destino_airport_id,clave estable para ruta; validación de la versión,L_AIRPORT_ID,incluido,componente de la clave candidata
+22,DestAirportSeqID,Origen y destino,fact_vuelos,aeropuerto_destino_key,unión exacta con dim_aeropuerto.airport_seq_id,L_AIRPORT_SEQ_ID,incluido,resuelve la versión SCD2 sin rango de fechas
+23,DestCityMarketID,Origen y destino,dim_aeropuerto,city_market_id,atributo de la versión,L_CITY_MARKET_ID,incluido,agrupación por mercado
+24,Dest,Origen y destino,dim_aeropuerto,codigo_aeropuerto,atributo de la versión; contraste con catálogo,L_AIRPORT,incluido,etiqueta; código reutilizable (XWA)
+25,DestCityName,Origen y destino,dim_aeropuerto,ciudad,contraste con Master Coordinate,,incluido,atributo descriptivo
+26,DestState,Origen y destino,dim_aeropuerto,estado_codigo,atributo; deriva estado_iso,L_STATE_ABR_AVIATION,incluido,mapa por estado y filtro
+27,DestStateFips,Origen y destino,dim_aeropuerto,estado_fips,atributo,L_STATE_FIPS,incluido,atributo geográfico
+28,DestStateName,Origen y destino,dim_aeropuerto,estado_nombre,atributo,,incluido,etiqueta
+29,DestWac,Origen y destino,dim_aeropuerto,wac,atributo,L_WORLD_AREA_CODES,incluido,área mundial
+30,CRSDepTime,Desempeño de salida y llegada,fact_vuelos / dim_bloque_horario,hora_salida_programada,HHMM original; 2400 conservado,,incluido,componente de la clave candidata; programado
+31,DepTime,Desempeño de salida y llegada,fact_vuelos,hora_salida_real,HHMM original,,incluido,comparación programada vs real
+32,DepDelay,Desempeño de salida y llegada,fact_vuelos,retraso_salida,copia (min con signo),,incluido,"K12–K13, K19"
+33,DepDelayMinutes,Desempeño de salida y llegada,fact_vuelos,retraso_salida_min,copia (min no negativos),,incluido,K13
+34,DepDel15,Desempeño de salida y llegada,fact_vuelos,salida_retrasada_15,copia 0/1,,incluido,K12
+35,DepartureDelayGroups,Desempeño de salida y llegada,fact_vuelos,grupo_retraso_salida_key,código → dim_grupo_retraso; -99 sin salida,L_ONTIME_DELAY_GROUPS,incluido,distribución de salida
+36,DepTimeBlk,Desempeño de salida y llegada,fact_vuelos,bloque_salida_key,código → dim_bloque_horario,L_DEPARRBLK,incluido,análisis por franja
+37,TaxiOut,Desempeño de salida y llegada,fact_vuelos,taxi_out,copia,,incluido,K17
+38,WheelsOff,Desempeño de salida y llegada,fact_vuelos,hora_despegue,HHMM original,,incluido,degenerada de detalle
+39,WheelsOn,Desempeño de salida y llegada,fact_vuelos,hora_aterrizaje,HHMM original,,incluido,degenerada de detalle
+40,TaxiIn,Desempeño de salida y llegada,fact_vuelos,taxi_in,copia,,incluido,detalle operativo
+41,CRSArrTime,Desempeño de salida y llegada,fact_vuelos,hora_llegada_programada,HHMM original,,incluido,programado
+42,ArrTime,Desempeño de salida y llegada,fact_vuelos,hora_llegada_real,HHMM original,,incluido,comparación programada vs real
+43,ArrDelay,Desempeño de salida y llegada,fact_vuelos,retraso_llegada,copia (min con signo); define R y categorías,,incluido,"K03–K04, K09–K11, K14–K15"
+44,ArrDelayMinutes,Desempeño de salida y llegada,fact_vuelos,retraso_llegada_min / retraso_total,copia; retraso_total solo en R,,incluido,"K08, coherencia de R"
+45,ArrDel15,Desempeño de salida y llegada,fact_vuelos,llegada_retrasada_15,copia 0/1; coherencia con ArrDelay>=15,,incluido,"K04, coherencia de R"
+46,ArrivalDelayGroups,Desempeño de salida y llegada,fact_vuelos,grupo_retraso_llegada_key,código → dim_grupo_retraso; -99 fuera de R,L_ONTIME_DELAY_GROUPS,incluido,distribución de retrasos
+47,ArrTimeBlk,Desempeño de salida y llegada,fact_vuelos,bloque_llegada_key,código → dim_bloque_horario,L_DEPARRBLK,incluido,análisis por franja
+48,Cancelled,Cancelaciones y desvíos,fact_vuelos / dim_estado_vuelo,cancelado / estado_vuelo_key,0/1; combina con Diverted y código,,incluido,"K05, población B"
+49,CancellationCode,Cancelaciones y desvíos,dim_estado_vuelo,codigo_cancelacion,código → descripción; D contextualizado en 2020,L_CANCELLATION,incluido,K20
+50,Diverted,Cancelaciones y desvíos,fact_vuelos / dim_estado_vuelo,desviado / estado_vuelo_key,0/1,,incluido,"K06, población B"
+51,CRSElapsedTime,Resumen del vuelo,fact_vuelos,duracion_programada,NULL si <=0 (medida_duracion_analitica),,incluido,K18
+52,ActualElapsedTime,Resumen del vuelo,fact_vuelos,duracion_real,NULL si <=0,,incluido,K18
+53,AirTime,Resumen del vuelo,fact_vuelos,tiempo_aire,NULL si <=0,,incluido,velocidad_implicita
+54,Flights,Resumen del vuelo,fact_vuelos,vuelos,copia (=1),,incluido,conteo aditivo
+55,Distance,Resumen del vuelo,fact_vuelos / dim_ruta,distancia / distancia_referencia,copia en millas,,incluido,medida y atributo de ruta
+56,DistanceGroup,Resumen del vuelo,fact_vuelos,grupo_distancia_key,código → dim_grupo_distancia,L_DISTANCE_GROUP_250,incluido,segmentación por distancia
+57,CarrierDelay,Causas de demora,fact_vuelos,demora_aerolinea,copia; sin COALESCE,,incluido,K16
+58,WeatherDelay,Causas de demora,fact_vuelos,demora_clima,copia; sin COALESCE,,incluido,K16; no equivale a meteorología
+59,NASDelay,Causas de demora,fact_vuelos,demora_nas,copia; sin COALESCE,,incluido,K16
+60,SecurityDelay,Causas de demora,fact_vuelos,demora_seguridad,copia; sin COALESCE,,incluido,K16
+61,LateAircraftDelay,Causas de demora,fact_vuelos,demora_avion_tardio,copia; sin COALESCE,,incluido,K16
+62,FirstDepTime,Retorno a puerta,fact_vuelos,hora_primera_salida / es_retorno_puerta,HHMM; bandera si presente,,incluido,K21
+63,TotalAddGTime,Retorno a puerta,fact_vuelos,tiempo_retorno_puerta_total,copia,,incluido,retorno a puerta
+64,LongestAddGTime,Retorno a puerta,fact_vuelos,tiempo_retorno_puerta_max,copia,,incluido,retorno a puerta
+65,DivAirportLandings,Detalle de desvíos,fact_vuelos,conteo_aterrizajes_desvio / indicador_retorno_aereo_cancelado,0–5 → conteo; 9 → bandera,L_DIVERSIONS,incluido,detalle de desvíos
+66,DivReachedDest,Detalle de desvíos,fact_vuelos,desvio_llego_destino,copia 0/1,,incluido,detalle de desvíos
+67,DivActualElapsedTime,Detalle de desvíos,fact_vuelos,desvio_duracion_real,copia,,incluido,detalle de desvíos
+68,DivArrDelay,Detalle de desvíos,fact_vuelos,desvio_retraso_llegada,copia,,incluido,detalle de desvíos
+69,DivDistance,Detalle de desvíos,fact_vuelos,desvio_distancia,copia,,incluido,detalle de desvíos
+70,Div1Airport,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=1,redundante con DivNAirportSeqID → dim_aeropuerto,L_AIRPORT,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+71,Div1AirportID,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=1,redundante: se resuelve vía DivNAirportSeqID,L_AIRPORT_ID,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+72,Div1AirportSeqID,Detalle de desvíos,fact_desvio_aterrizaje,aeropuerto_key (secuencia=1),pivot fila por aterrizaje; unión exacta con dim_aeropuerto.airport_seq_id,L_AIRPORT_SEQ_ID,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+73,Div1WheelsOn,Detalle de desvíos,fact_desvio_aterrizaje,hora_aterrizaje (secuencia=1),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+74,Div1TotalGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_total (secuencia=1),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+75,Div1LongestGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_max (secuencia=1),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+76,Div1WheelsOff,Detalle de desvíos,fact_desvio_aterrizaje,hora_despegue (secuencia=1),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+77,Div1TailNum,Detalle de desvíos,fact_desvio_aterrizaje,matricula (secuencia=1),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+78,Div2Airport,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=2,redundante con DivNAirportSeqID → dim_aeropuerto,L_AIRPORT,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+79,Div2AirportID,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=2,redundante: se resuelve vía DivNAirportSeqID,L_AIRPORT_ID,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+80,Div2AirportSeqID,Detalle de desvíos,fact_desvio_aterrizaje,aeropuerto_key (secuencia=2),pivot fila por aterrizaje; unión exacta con dim_aeropuerto.airport_seq_id,L_AIRPORT_SEQ_ID,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+81,Div2WheelsOn,Detalle de desvíos,fact_desvio_aterrizaje,hora_aterrizaje (secuencia=2),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+82,Div2TotalGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_total (secuencia=2),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+83,Div2LongestGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_max (secuencia=2),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+84,Div2WheelsOff,Detalle de desvíos,fact_desvio_aterrizaje,hora_despegue (secuencia=2),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+85,Div2TailNum,Detalle de desvíos,fact_desvio_aterrizaje,matricula (secuencia=2),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+86,Div3Airport,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=3,redundante con DivNAirportSeqID → dim_aeropuerto,L_AIRPORT,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+87,Div3AirportID,Detalle de desvíos,fact_desvio_aterrizaje,(vía aeropuerto_key) secuencia=3,redundante: se resuelve vía DivNAirportSeqID,L_AIRPORT_ID,derivado,se obtiene de dim_aeropuerto; se usa para contraste de carga
+88,Div3AirportSeqID,Detalle de desvíos,fact_desvio_aterrizaje,aeropuerto_key (secuencia=3),pivot fila por aterrizaje; unión exacta con dim_aeropuerto.airport_seq_id,L_AIRPORT_SEQ_ID,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+89,Div3WheelsOn,Detalle de desvíos,fact_desvio_aterrizaje,hora_aterrizaje (secuencia=3),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+90,Div3TotalGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_total (secuencia=3),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+91,Div3LongestGTime,Detalle de desvíos,fact_desvio_aterrizaje,tiempo_tierra_max (secuencia=3),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+92,Div3WheelsOff,Detalle de desvíos,fact_desvio_aterrizaje,hora_despegue (secuencia=3),pivot fila por aterrizaje; HHMM original,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+93,Div3TailNum,Detalle de desvíos,fact_desvio_aterrizaje,matricula (secuencia=3),pivot fila por aterrizaje; copia,,incluido,detalle de aterrizajes de desvío sin columnas repetidas
+94,Div4Airport,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+95,Div4AirportID,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+96,Div4AirportSeqID,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+97,Div4WheelsOn,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+98,Div4TotalGTime,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+99,Div4LongestGTime,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+100,Div4WheelsOff,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+101,Div4TailNum,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+102,Div5Airport,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+103,Div5AirportID,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+104,Div5AirportSeqID,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+105,Div5WheelsOn,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+106,Div5TotalGTime,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+107,Div5LongestGTime,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+108,Div5WheelsOff,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)
+109,Div5TailNum,Detalle de desvíos,,,,,excluido,vacío en los 132 meses; exclusión analítica 1.1 del Data Administrator (conservado en staging)

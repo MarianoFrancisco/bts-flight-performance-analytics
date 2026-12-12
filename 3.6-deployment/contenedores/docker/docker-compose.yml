@@ -1,0 +1,54 @@
+# PostgreSQL 17.4 del proyecto BTS (Grupo 3): base `bts_vuelos`.
+# Uso: docker compose --env-file docker/.env -f docker/docker-compose.yml up -d
+#   (o powershell -File herramientas\compose.ps1 up -d). El archivo de variables con la contraseña se crea a partir
+#   de docker/.env.example y no se comparte. También puede indicarse con %BTS_DOCKER_ENV%.
+# Puerto: solo 127.0.0.1 (no se expone a la red), por defecto 5433 (variable PG_HOST_PORT).
+# Datos: volumen con nombre `bts_pgdata`, dentro del disco de Docker. Nunca usar
+# `docker compose down -v` sobre este proyecto: borra el volumen.
+name: bts-grupo3
+
+services:
+  postgres:
+    image: postgres:${POSTGRES_IMAGE_TAG:-17.4}
+    container_name: bts_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?definir POSTGRES_DB en .env}
+      POSTGRES_USER: ${POSTGRES_USER:?definir POSTGRES_USER en .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?definir POSTGRES_PASSWORD en .env}
+      POSTGRES_INITDB_ARGS: "--data-checksums --encoding=UTF8 --locale=C"
+      BTS_INIT_MODO: ${BTS_INIT_MODO:-ddl}
+      TZ: UTC
+      PGTZ: UTC
+    ports:
+      - "127.0.0.1:${PG_HOST_PORT:-5433}:5432"
+    volumes:
+      - bts_pgdata:/var/lib/postgresql/data
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+      - ../sql:/bts/sql:ro
+      - ../config/postgres/proyecto.conf:/etc/postgresql/proyecto.conf:ro
+    shm_size: 2g
+    command:
+      - postgres
+      - -c
+      - config_file=/etc/postgresql/proyecto.conf
+      - -c
+      - listen_addresses=*          # dentro de la red del contenedor; el host solo publica 127.0.0.1
+      - -c
+      - port=5432
+      - -c
+      - logging_collector=off       # registros a stdout (docker compose logs)
+      - -c
+      - hba_file=/var/lib/postgresql/data/pg_hba.conf
+      - -c
+      - ident_file=/var/lib/postgresql/data/pg_ident.conf
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB} && psql -U $${POSTGRES_USER} -d $${POSTGRES_DB} -tAc 'select 1' >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+volumes:
+  bts_pgdata:
+    name: bts_pgdata

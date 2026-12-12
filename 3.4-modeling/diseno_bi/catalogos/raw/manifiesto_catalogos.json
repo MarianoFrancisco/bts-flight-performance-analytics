@@ -1,0 +1,167 @@
+{
+  "fecha_descarga_utc": "2026-12-11T06:08:13+00:00",
+  "fuente": "BTS TranStats",
+  "archivos": [
+    {
+      "catalogo": "L_AIRPORT",
+      "archivo": "L_AIRPORT.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg",
+      "filas_datos": 6947,
+      "bytes": 320457,
+      "sha256": "0dd9234457b248f2ab6d1ee32c99cf39034ee7de1d68d4553487e318f03d2740"
+    },
+    {
+      "catalogo": "L_AIRPORT_ID",
+      "archivo": "L_AIRPORT_ID.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg_VQ",
+      "filas_datos": 6923,
+      "bytes": 333075,
+      "sha256": "f92b5c2b90620432e020ee8a700c825acdf6ee8d306a8e815e79b13a80664ab7"
+    },
+    {
+      "catalogo": "L_AIRPORT_SEQ_ID",
+      "archivo": "L_AIRPORT_SEQ_ID.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg_fRd_VQ",
+      "filas_datos": 20303,
+      "bytes": 1018572,
+      "sha256": "fbe9e4c161c27c82635b5d9e5c1d54e8f3bb5add6dd2bab86c639116512ebbe6"
+    },
+    {
+      "catalogo": "L_CITY_MARKET_ID",
+      "archivo": "L_CITY_MARKET_ID.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PVgl_ZNeXRg_VQ",
+      "filas_datos": 6189,
+      "bytes": 176317,
+      "sha256": "3e180eeab72f2ac116a98afdb96dcaf4745f2d529cbcf2936d65b6f2632becd6"
+    },
+    {
+      "catalogo": "L_AIRLINE_ID",
+      "archivo": "L_AIRLINE_ID.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ",
+      "filas_datos": 1781,
+      "bytes": 66859,
+      "sha256": "a031f9887467c3f0f78ac0b4c09f51d3a4c8068934fa98bbf7a1a7dfbf0687c3"
+    },
+    {
+      "catalogo": "L_UNIQUE_CARRIERS",
+      "archivo": "L_UNIQUE_CARRIERS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_haVdhR_PNeeVRef",
+      "filas_datos": 1781,
+      "bytes": 54325,
+      "sha256": "df81c49b813e1483430b86ab4e3ed81de6893164b6272987b759ac7c5147c8cb"
+    },
+    {
+      "catalogo": "L_CARRIER_HISTORY",
+      "archivo": "L_CARRIER_HISTORY.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PNeeVRe_UVfgbel",
+      "filas_datos": 2078,
+      "bytes": 90167,
+      "sha256": "0b357ec43db3533f61afd1aa600bbcec0409ca661216f49f997b5f912b755d66"
+    },
+    {
+      "catalogo": "L_STATE_ABR_AVIATION",
+      "archivo": "L_STATE_ABR_AVIATION.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_fgNgR_NOe_NiVNgVba",
+      "filas_datos": 67,
+      "bytes": 1421,
+      "sha256": "e3952717e230fd142e48d4108a75801dd9ea6741fe93748031fc2109766a62f3"
+    },
+    {
+      "catalogo": "L_STATE_FIPS",
+      "archivo": "L_STATE_FIPS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_fgNgR_SVcf",
+      "filas_datos": 74,
+      "bytes": 1663,
+      "sha256": "1da48e96b1de55dbfc0f290f5a4463b9095298501289bb7d010fa388cbe975d4"
+    },
+    {
+      "catalogo": "L_WORLD_AREA_CODES",
+      "archivo": "L_WORLD_AREA_CODES.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_jbeYQ_NeRN_PbQRf",
+      "filas_datos": 333,
+      "bytes": 6816,
+      "sha256": "b1efb1ef88ca3ad26f0bcabc3d215f48f1babe88c6cb76a64f99906b53143393"
+    },
+    {
+      "catalogo": "L_CANCELLATION",
+      "archivo": "L_CANCELLATION.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PNaPRYYNgVba",
+      "filas_datos": 4,
+      "bytes": 91,
+      "sha256": "2082aaa24741903c542ba4d16e51f61030ad43538f251c611795b27f475ae871"
+    },
+    {
+      "catalogo": "L_DEPARRBLK",
+      "archivo": "L_DEPARRBLK.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QRcNeeOYX",
+      "filas_datos": 19,
+      "bytes": 637,
+      "sha256": "e3d4cfda924155318695334fedc92b657a626e864d6fa632321154a9e67a6e7f"
+    },
+    {
+      "catalogo": "L_DISTANCE_GROUP_250",
+      "archivo": "L_DISTANCE_GROUP_250.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QVfgNaPR_Tebhc_FID",
+      "filas_datos": 11,
+      "bytes": 278,
+      "sha256": "3ed7446cf2849d75f36eec1d91e46af8f6c9c0f19445038f1494018251ca97e7"
+    },
+    {
+      "catalogo": "L_ONTIME_DELAY_GROUPS",
+      "archivo": "L_ONTIME_DELAY_GROUPS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_bagVZR_QRYNl_Tebhcf",
+      "filas_datos": 15,
+      "bytes": 585,
+      "sha256": "bd0d95ca4649c794bf4d1deeaa2139619fe4185933b735f92ed00342ff65a429"
+    },
+    {
+      "catalogo": "L_DIVERSIONS",
+      "archivo": "L_DIVERSIONS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QViRefVbaf",
+      "filas_datos": 7,
+      "bytes": 314,
+      "sha256": "65f116a6be5e587f04b29b39b04fb541b84992b31629a012709e8a1e78cf4f06"
+    },
+    {
+      "catalogo": "L_MONTHS",
+      "archivo": "L_MONTHS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_ZbagUf",
+      "filas_datos": 12,
+      "bytes": 191,
+      "sha256": "177bc1fdd5beb686e9845537fe60a79376d9a2462ca9f6513778d135044ee050"
+    },
+    {
+      "catalogo": "L_WEEKDAYS",
+      "archivo": "L_WEEKDAYS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_jRRXQNlf",
+      "filas_datos": 8,
+      "bytes": 139,
+      "sha256": "5cf881d99f413939b65470cedfb2ba0c96440ee0ea18be95ce32cd9ba0d3fbf3"
+    },
+    {
+      "catalogo": "L_QUARTERS",
+      "archivo": "L_QUARTERS.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_dhNegRef",
+      "filas_datos": 4,
+      "bytes": 159,
+      "sha256": "83ae9031a6b7e45badacd1d18c8b3b5539bc625b26fcc182e8af9549915fca24"
+    },
+    {
+      "catalogo": "L_YESNO_RESP",
+      "archivo": "L_YESNO_RESP.csv",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_lRfab_eRfc",
+      "filas_datos": 2,
+      "bytes": 39,
+      "sha256": "a7ed023a7ef68215c9bea5a523cbb4b78faffec64543160bb8618e2f32a9c0d6"
+    },
+    {
+      "catalogo": "T_MASTER_CORD",
+      "archivo": "T_MASTER_CORD.csv",
+      "url": "https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FLL&QO_fu146_anzr=N8vn6v10%20f722146%20gnoyr5",
+      "filas_datos": 20303,
+      "bytes": 3731173,
+      "sha256": "8b783ef02b750f1bc57d1e058ea15578edeed0cbf1027b6edcb88e753ccc5f16"
+    }
+  ],
+  "errores": []
+}

@@ -1,0 +1,169 @@
+tabla,campo,tipo_sql,rol,nullable,origen,descripcion
+fact_vuelos,vuelo_id,BIGINT,PK,no,generado ETL,Clave sustituta de la operación reportada (flight_id del enunciado)
+fact_vuelos,fecha_key,INTEGER,FK dim_fecha,no,FlightDate,AAAAMMDD de la fecha de operación local
+fact_vuelos,aerolinea_key,INTEGER,FK dim_aerolinea,no,DOT_ID_Reporting_Airline + Reporting_Airline + FlightDate,Versión de aerolínea vigente en FlightDate; -1 si no resuelve
+fact_vuelos,aeropuerto_origen_key,INTEGER,FK dim_aeropuerto (rol origen),no,OriginAirportSeqID,Versión del aeropuerto de origen; -1 si no resuelve
+fact_vuelos,aeropuerto_destino_key,INTEGER,FK dim_aeropuerto (rol destino),no,DestAirportSeqID,Versión del aeropuerto de destino; -1 si no resuelve
+fact_vuelos,ruta_key,INTEGER,FK dim_ruta,no,OriginAirportID + DestAirportID,Ruta dirigida
+fact_vuelos,bloque_salida_key,SMALLINT,FK dim_bloque_horario (rol salida),no,DepTimeBlk,Bloque horario de salida programada
+fact_vuelos,bloque_llegada_key,SMALLINT,FK dim_bloque_horario (rol llegada),no,ArrTimeBlk,Bloque horario de llegada programada
+fact_vuelos,estado_vuelo_key,SMALLINT,FK dim_estado_vuelo,no,Cancelled + Diverted + CancellationCode,Estado y motivo de cancelación
+fact_vuelos,grupo_retraso_llegada_key,SMALLINT,FK dim_grupo_retraso (rol llegada),no,ArrivalDelayGroups / ArrDelay,Grupo de 15 min; -99 no_evaluable fuera de R
+fact_vuelos,grupo_retraso_salida_key,SMALLINT,FK dim_grupo_retraso (rol salida),no,DepartureDelayGroups / DepDelay,Grupo de 15 min; -99 si no hay salida evaluable
+fact_vuelos,grupo_distancia_key,SMALLINT,FK dim_grupo_distancia,no,DistanceGroup,Grupo de 250 millas
+fact_vuelos,lote_key,INTEGER,FK dim_lote_carga,no,archivo mensual,Versión de datos/reglas y archivo de origen
+fact_vuelos,numero_vuelo,VARCHAR(6),degenerada,no,Flight_Number_Reporting_Airline,Número de vuelo de la aerolínea
+fact_vuelos,matricula,VARCHAR(10),degenerada,si,Tail_Number,Matrícula del avión que operó
+fact_vuelos,hora_salida_programada,SMALLINT,degenerada,no,CRSDepTime,HHMM local original
+fact_vuelos,hora_llegada_programada,SMALLINT,degenerada,si,CRSArrTime,HHMM local original
+fact_vuelos,hora_salida_real,SMALLINT,degenerada,si,DepTime,HHMM local original
+fact_vuelos,hora_llegada_real,SMALLINT,degenerada,si,ArrTime,HHMM local original
+fact_vuelos,hora_despegue,SMALLINT,degenerada,si,WheelsOff,HHMM local original
+fact_vuelos,hora_aterrizaje,SMALLINT,degenerada,si,WheelsOn,HHMM local original
+fact_vuelos,hora_primera_salida,SMALLINT,degenerada,si,FirstDepTime,HHMM de la primera salida de puerta si hubo retorno
+fact_vuelos,elegible_b,BOOLEAN,bandera,no,derivada contrato 08,Pertenece a la población B
+fact_vuelos,elegible_r,BOOLEAN,bandera,no,derivada contrato 08,Pertenece a la población R
+fact_vuelos,elegible_s,BOOLEAN,bandera,no,derivada BI (K12–K13),"Salida evaluable: B y Cancelled=0 y DepDelay, DepDelayMinutes y DepDel15 presentes y coherentes (DepDel15=1 si y solo si DepDelay>=15); incluye desviados"
+fact_vuelos,motivos_exclusion,TEXT[],bandera,no,derivada contrato 08,Todos los motivos de exclusión; vacío si ninguno
+fact_vuelos,clave_duplicada,BOOLEAN,bandera,no,derivada contrato 08,Clave candidata repetida con contenido distinto
+fact_vuelos,sin_dato_llegada,BOOLEAN,bandera,no,derivada contrato 08,Regular sin terna de llegada completa
+fact_vuelos,cancelado,SMALLINT,medida aditiva,no,Cancelled,0/1
+fact_vuelos,desviado,SMALLINT,medida aditiva,no,Diverted,0/1
+fact_vuelos,llegada_retrasada_15,SMALLINT,medida aditiva,si,ArrDel15,0/1; NULL fuera de R
+fact_vuelos,salida_retrasada_15,SMALLINT,medida aditiva,si,DepDel15,0/1; NULL si no hay salida
+fact_vuelos,indicador_puntualidad,SMALLINT,medida aditiva,si,derivada contrato 08,1 si ArrDelay<15 en R; NULL fuera
+fact_vuelos,vuelos,SMALLINT,medida aditiva,no,Flights,Siempre 1 por fila
+fact_vuelos,retraso_salida,NUMERIC(7,2),medida aditiva,si,DepDelay,Minutos con signo
+fact_vuelos,retraso_salida_min,NUMERIC(7,2),medida aditiva,si,DepDelayMinutes,Minutos no negativos
+fact_vuelos,retraso_llegada,NUMERIC(7,2),medida aditiva,si,ArrDelay,Minutos con signo
+fact_vuelos,retraso_llegada_min,NUMERIC(7,2),medida aditiva,si,ArrDelayMinutes,Minutos no negativos
+fact_vuelos,retraso_total,NUMERIC(7,2),medida aditiva,si,derivada contrato 08,ArrDelayMinutes solo en R
+fact_vuelos,taxi_out,NUMERIC(6,2),medida aditiva,si,TaxiOut,Minutos de rodaje de salida
+fact_vuelos,taxi_in,NUMERIC(6,2),medida aditiva,si,TaxiIn,Minutos de rodaje de llegada
+fact_vuelos,duracion_programada,NUMERIC(6,2),medida aditiva,si,CRSElapsedTime,Minutos; NULL si <=0 (medida_duracion_analitica)
+fact_vuelos,duracion_real,NUMERIC(6,2),medida aditiva,si,ActualElapsedTime,Minutos; NULL si <=0
+fact_vuelos,tiempo_aire,NUMERIC(6,2),medida aditiva,si,AirTime,Minutos; NULL si <=0
+fact_vuelos,diferencia_duracion,NUMERIC(7,2),medida aditiva,si,derivada BI,duracion_real - duracion_programada en R con ambas válidas
+fact_vuelos,recuperacion_en_vuelo,NUMERIC(7,2),medida aditiva,si,derivada BI,DepDelay - ArrDelay en R con ambas presentes
+fact_vuelos,distancia,NUMERIC(7,1),medida aditiva,no,Distance,Millas
+fact_vuelos,velocidad_implicita,NUMERIC(6,1),medida no aditiva,si,derivada contrato 08,60*Distance/AirTime; solo promedio ponderado
+fact_vuelos,demora_aerolinea,NUMERIC(7,2),medida aditiva,si,CarrierDelay,Minutos atribuidos; sin COALESCE
+fact_vuelos,demora_clima,NUMERIC(7,2),medida aditiva,si,WeatherDelay,Minutos atribuidos
+fact_vuelos,demora_nas,NUMERIC(7,2),medida aditiva,si,NASDelay,Minutos atribuidos
+fact_vuelos,demora_seguridad,NUMERIC(7,2),medida aditiva,si,SecurityDelay,Minutos atribuidos
+fact_vuelos,demora_avion_tardio,NUMERIC(7,2),medida aditiva,si,LateAircraftDelay,Minutos atribuidos
+fact_vuelos,causas_evaluables,BOOLEAN,bandera,no,derivada contrato 08,Condiciones de retraso_total_causas
+fact_vuelos,retraso_total_causas,NUMERIC(7,2),medida aditiva,si,derivada contrato 08,Suma de las cinco causas si causas_evaluables
+fact_vuelos,causa_principal,VARCHAR(20),degenerada,si,derivada contrato 08,Causa con más minutos; multiple si empate
+fact_vuelos,tiempo_retorno_puerta_total,NUMERIC(6,2),medida aditiva,si,TotalAddGTime,Minutos fuera de puerta por retornos
+fact_vuelos,tiempo_retorno_puerta_max,NUMERIC(6,2),medida no aditiva,si,LongestAddGTime,Mayor tiempo de un retorno
+fact_vuelos,es_retorno_puerta,SMALLINT,medida aditiva,no,derivada BI,1 si FirstDepTime presente
+fact_vuelos,conteo_aterrizajes_desvio,SMALLINT,medida aditiva,si,derivada contrato 08 (DivAirportLandings),0–5; NULL para 9
+fact_vuelos,indicador_retorno_aereo_cancelado,BOOLEAN,bandera,si,derivada contrato 08 (DivAirportLandings),TRUE si código 9
+fact_vuelos,desvio_llego_destino,SMALLINT,medida aditiva,si,DivReachedDest,0/1 en desviados
+fact_vuelos,desvio_duracion_real,NUMERIC(6,2),medida aditiva,si,DivActualElapsedTime,Minutos en desviados que llegaron
+fact_vuelos,desvio_retraso_llegada,NUMERIC(7,2),medida aditiva,si,DivArrDelay,Minutos en desviados que llegaron
+fact_vuelos,desvio_distancia,NUMERIC(7,1),medida aditiva,si,DivDistance,Millas al aeropuerto de desvío
+fact_desvio_aterrizaje,vuelo_id,BIGINT,PK/FK fact_vuelos,no,fact_vuelos,Vuelo desviado
+fact_desvio_aterrizaje,secuencia,SMALLINT,PK,no,índice Div1–Div3,Orden del aterrizaje de desvío
+fact_desvio_aterrizaje,aeropuerto_key,INTEGER,FK dim_aeropuerto (rol desvío),no,DivNAirportSeqID,Aeropuerto del aterrizaje
+fact_desvio_aterrizaje,hora_aterrizaje,SMALLINT,degenerada,si,DivNWheelsOn,HHMM local
+fact_desvio_aterrizaje,hora_despegue,SMALLINT,degenerada,si,DivNWheelsOff,HHMM local
+fact_desvio_aterrizaje,tiempo_tierra_total,NUMERIC(6,2),medida aditiva,si,DivNTotalGTime,Minutos en tierra
+fact_desvio_aterrizaje,tiempo_tierra_max,NUMERIC(6,2),medida no aditiva,si,DivNLongestGTime,Mayor tiempo en tierra
+fact_desvio_aterrizaje,matricula,VARCHAR(10),degenerada,si,DivNTailNum,Matrícula en el desvío
+dim_fecha,fecha_key,INTEGER,PK,no,generado,AAAAMMDD
+dim_fecha,fecha,DATE,atributo,no,FlightDate,Fecha local de operación
+dim_fecha,anio,SMALLINT,atributo,no,Year,Año
+dim_fecha,trimestre,SMALLINT,atributo,no,Quarter / derivada,1–4 (L_QUARTERS)
+dim_fecha,mes,SMALLINT,atributo,no,Month,1–12
+dim_fecha,nombre_mes,VARCHAR(12),atributo,no,L_MONTHS,Nombre del mes
+dim_fecha,anio_mes,CHAR(7),atributo,no,derivada BI,AAAA-MM para series
+dim_fecha,dia_mes,SMALLINT,atributo,no,DayofMonth,1–31
+dim_fecha,dia_semana,SMALLINT,atributo,no,DayOfWeek,1=lunes … 7=domingo (L_WEEKDAYS)
+dim_fecha,nombre_dia,VARCHAR(12),atributo,no,L_WEEKDAYS,Nombre del día
+dim_fecha,semana_iso,SMALLINT,atributo,no,derivada contrato 08,1–53
+dim_fecha,anio_iso,SMALLINT,atributo,no,derivada contrato 08,Año ISO
+dim_fecha,es_fin_de_semana,BOOLEAN,atributo,no,derivada contrato 08,Día ISO 6 o 7
+dim_fecha,es_festivo_nominal,BOOLEAN,atributo,si,calendario federal,Fecha nominal del festivo
+dim_fecha,es_festivo_observado,BOOLEAN,atributo,si,calendario federal,Fecha observada del festivo
+dim_fecha,es_dia_festivo,BOOLEAN,atributo,si,calendario federal,Alias de es_festivo_observado
+dim_fecha,nombre_festivo,VARCHAR(60),atributo,si,reglas_calendario_festivos.csv,Eventos agregados del día
+dim_fecha,periodo_comparacion,VARCHAR(9),atributo,no,derivada BI,2011-2019 o 2020-2021
+dim_aerolinea,aerolinea_key,INTEGER,PK,no,generado,Clave sustituta de versión (-1 = desconocida)
+dim_aerolinea,dot_id_aerolinea,INTEGER,clave natural,no,DOT_ID_Reporting_Airline,Identificador estable DOT (L_AIRLINE_ID)
+dim_aerolinea,codigo_aerolinea,VARCHAR(3),clave natural,no,Reporting_Airline,Código de aerolínea (L_UNIQUE_CARRIERS); reutilizable
+dim_aerolinea,codigo_iata,VARCHAR(3),atributo,si,IATA_CODE_Reporting_Airline,Código IATA
+dim_aerolinea,nombre_aerolinea,VARCHAR(120),atributo SCD2,no,L_CARRIER_HISTORY,Nombre vigente en el tramo
+dim_aerolinea,nombre_actual,VARCHAR(120),atributo tipo 1,no,L_UNIQUE_CARRIERS,Nombre más reciente para etiquetas estables
+dim_aerolinea,tipo_operador,VARCHAR(12),atributo,no,convención BI,red_principal / bajo_costo / regional
+dim_aerolinea,grupo_corporativo_actual,VARCHAR(3),atributo tipo 1,no,convención BI,Código absorbente tras fusión (CO→UA; US→AA; FL→WN; VX→AS)
+dim_aerolinea,fecha_inicio_vigencia,DATE,SCD2,no,L_CARRIER_HISTORY,Inicio del tramo
+dim_aerolinea,fecha_fin_vigencia,DATE,SCD2,si,L_CARRIER_HISTORY,Fin del tramo; NULL vigente
+dim_aerolinea,es_vigente,BOOLEAN,SCD2,no,derivada,Versión actual
+dim_aeropuerto,aeropuerto_key,INTEGER,PK,no,generado,Clave sustituta de versión (-1 = desconocido)
+dim_aeropuerto,airport_seq_id,INTEGER,clave natural de versión,no,AIRPORT_SEQ_ID / OriginAirportSeqID,Versión BTS del aeropuerto (L_AIRPORT_SEQ_ID)
+dim_aeropuerto,airport_id,INTEGER,clave natural estable,no,AIRPORT_ID / OriginAirportID,Identificador estable (L_AIRPORT_ID)
+dim_aeropuerto,codigo_aeropuerto,CHAR(3),atributo SCD2,no,AIRPORT / Origin,Código IATA/FAA (L_AIRPORT); reutilizable
+dim_aeropuerto,nombre_aeropuerto,VARCHAR(120),atributo SCD2,no,DISPLAY_AIRPORT_NAME,Nombre en la versión
+dim_aeropuerto,ciudad,VARCHAR(80),atributo SCD2,no,DISPLAY_AIRPORT_CITY_NAME_FULL / OriginCityName,Ciudad y estado
+dim_aeropuerto,city_market_id,INTEGER,atributo SCD2,no,CITY_MARKET_ID / OriginCityMarketID,Mercado (L_CITY_MARKET_ID)
+dim_aeropuerto,nombre_mercado,VARCHAR(80),atributo SCD2,no,DISPLAY_CITY_MARKET_NAME_FULL,Mercado de ciudad
+dim_aeropuerto,estado_codigo,CHAR(2),atributo SCD2,no,AIRPORT_STATE_CODE / OriginState,L_STATE_ABR_AVIATION
+dim_aeropuerto,estado_nombre,VARCHAR(40),atributo SCD2,no,AIRPORT_STATE_NAME / OriginStateName,Nombre del estado
+dim_aeropuerto,estado_fips,CHAR(2),atributo SCD2,no,AIRPORT_STATE_FIPS / OriginStateFips,L_STATE_FIPS
+dim_aeropuerto,estado_iso,CHAR(5),atributo,no,derivada BI,US-XX para mapas por estado
+dim_aeropuerto,wac,SMALLINT,atributo SCD2,no,AIRPORT_WAC / OriginWac,L_WORLD_AREA_CODES
+dim_aeropuerto,latitud,NUMERIC(10,6),atributo SCD2,no,LATITUDE,Grados decimales
+dim_aeropuerto,longitud,NUMERIC(10,6),atributo SCD2,no,LONGITUDE,Grados decimales
+dim_aeropuerto,lat_long,VARCHAR(30),atributo,no,derivada BI,"""lat,long"" de la versión actual para Looker Studio"
+dim_aeropuerto,nombre_actual,VARCHAR(120),atributo tipo 1,no,versión es_vigente,Nombre más reciente del airport_id
+dim_aeropuerto,etiqueta_aeropuerto,VARCHAR(140),atributo,no,derivada BI,CODIGO – Ciudad
+dim_aeropuerto,variacion_utc,VARCHAR(6),atributo SCD2,si,UTC_LOCAL_TIME_VARIATION,Para normalización temporal futura (P09)
+dim_aeropuerto,fecha_inicio_vigencia,DATE,SCD2,no,AIRPORT_START_DATE,Inicio de la versión
+dim_aeropuerto,fecha_fin_vigencia,DATE,SCD2,si,AIRPORT_THRU_DATE,Fin de la versión; NULL vigente
+dim_aeropuerto,es_vigente,BOOLEAN,SCD2,no,AIRPORT_IS_LATEST,Versión actual
+dim_aeropuerto,esta_cerrado,BOOLEAN,atributo,no,AIRPORT_IS_CLOSED,Aeropuerto cerrado
+dim_ruta,ruta_key,INTEGER,PK,no,generado,Clave sustituta
+dim_ruta,origen_airport_id,INTEGER,clave natural,no,OriginAirportID,Origen estable
+dim_ruta,destino_airport_id,INTEGER,clave natural,no,DestAirportID,Destino estable
+dim_ruta,codigo_ruta,VARCHAR(7),atributo,no,derivada BI,ORI-DES con códigos actuales
+dim_ruta,distancia_referencia,NUMERIC(7,1),atributo,si,Distance (moda),Distancia más frecuente de la ruta
+dim_bloque_horario,bloque_horario_key,SMALLINT,PK,no,generado,Clave sustituta
+dim_bloque_horario,codigo_bloque,CHAR(9),clave natural,no,DepTimeBlk / ArrTimeBlk,L_DEPARRBLK
+dim_bloque_horario,descripcion,VARCHAR(30),atributo,no,L_DEPARRBLK,Rango legible
+dim_bloque_horario,hora_inicio,SMALLINT,atributo,no,derivada,0–23
+dim_bloque_horario,franja,VARCHAR(10),atributo,no,convención BI,madrugada (0–5) / mañana (6–11) / tarde (12–17) / noche (18–23)
+dim_estado_vuelo,estado_vuelo_key,SMALLINT,PK,no,generado,Clave sustituta
+dim_estado_vuelo,estado_vuelo,VARCHAR(16),atributo,no,derivada contrato 08,regular/cancelado/desviado/contradictorio/no_determinado
+dim_estado_vuelo,cancelled,SMALLINT,atributo,si,Cancelled,0/1
+dim_estado_vuelo,diverted,SMALLINT,atributo,si,Diverted,0/1
+dim_estado_vuelo,codigo_cancelacion,CHAR(1),atributo,si,CancellationCode,A/B/C/D (L_CANCELLATION)
+dim_estado_vuelo,descripcion_cancelacion,VARCHAR(40),atributo,si,L_CANCELLATION + codigos_referencia,Etiqueta en español
+dim_grupo_retraso,grupo_retraso_key,SMALLINT,PK,no,L_ONTIME_DELAY_GROUPS,-2…12; -99 no_evaluable
+dim_grupo_retraso,descripcion,VARCHAR(40),atributo,no,L_ONTIME_DELAY_GROUPS,Rango de 15 minutos
+dim_grupo_retraso,limite_inferior_min,SMALLINT,atributo,si,derivada,Inicio del rango
+dim_grupo_retraso,categoria_retraso,VARCHAR(25),atributo,no,derivada contrato 08,anticipado / puntual_sin_anticipacion / retrasado / no_evaluable
+dim_grupo_retraso,severidad_retraso,VARCHAR(16),atributo,si,derivada contrato 08,leve_15_59 / moderado_60_179 / severo_180_mas
+dim_grupo_distancia,grupo_distancia_key,SMALLINT,PK,no,L_DISTANCE_GROUP_250,1–11
+dim_grupo_distancia,descripcion,VARCHAR(30),atributo,no,L_DISTANCE_GROUP_250,Rango de millas
+dim_grupo_distancia,rango_distancia,VARCHAR(10),atributo,no,convención BI,corta (<500) / media (500–1499) / larga (>=1500)
+dim_lote_carga,lote_key,INTEGER,PK,no,generado,Clave sustituta
+dim_lote_carga,version_datos,VARCHAR(20),atributo,no,contrato documental,Versión publicada de datos
+dim_lote_carga,version_reglas,VARCHAR(10),atributo,no,contrato documental,Versión de RD/B/R (1.1)
+dim_lote_carga,archivo_origen,VARCHAR(120),atributo,no,manifiesto,CSV mensual BTS
+dim_lote_carga,periodo,CHAR(7),atributo,no,manifiesto,AAAA-MM
+dim_lote_carga,sha256_origen,CHAR(64),atributo,no,manifiesto,Huella del archivo
+dim_lote_carga,fecha_carga,TIMESTAMP,atributo,no,ETL,Momento de carga
+agg_ruta_mensual,mes_key,INTEGER,FK dim_fecha (primer día),no,fact_vuelos,AAAAMM01
+agg_ruta_mensual,aerolinea_key,INTEGER,FK dim_aerolinea,no,fact_vuelos,
+agg_ruta_mensual,aeropuerto_origen_key,INTEGER,FK dim_aeropuerto,no,fact_vuelos,
+agg_ruta_mensual,aeropuerto_destino_key,INTEGER,FK dim_aeropuerto,no,fact_vuelos,
+agg_ruta_mensual,n_b … n_retorno_puerta,BIGINT/NUMERIC,medidas aditivas,no,fact_vuelos,Numeradores y denominadores listados en docs/04 §5
+agg_distribucion_mensual,mes_key + aerolinea_key + aeropuerto_origen_key + aeropuerto_destino_key + grupo_retraso_key,INTEGER,PK compuesta,no,fact_vuelos,Distribución de llegadas de R por grupo de 15 min
+agg_distribucion_mensual,n_r,BIGINT,medida aditiva,no,fact_vuelos,Llegadas de R en el grupo
+agg_causas_mensual,mes_key + aerolinea_key + aeropuerto_origen_key + aeropuerto_destino_key + causa,INTEGER/VARCHAR,PK compuesta,no,fact_vuelos,Minutos por causa en causas_evaluables
+agg_causas_mensual,minutos,NUMERIC,medida aditiva,no,fact_vuelos,SUM de la causa
+agg_mediana,nivel + clave_nivel + periodo,VARCHAR,PK compuesta,no,fact_vuelos,K11 precalculado por nivel
+agg_mediana,mediana_retraso_retrasados,NUMERIC,medida no aditiva,si,fact_vuelos,MEDIANA de ArrDelay en R retrasada
+agg_mediana,n_t,BIGINT,medida aditiva,no,fact_vuelos,Denominador de soporte

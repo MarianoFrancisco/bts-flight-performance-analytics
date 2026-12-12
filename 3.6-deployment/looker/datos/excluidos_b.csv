@@ -1,0 +1,23 @@
+fecha,codigo_aerolinea,numero_vuelo,origen_codigo,destino_codigo,motivos_exclusion,motivo_principal
+2012-07-12,WN,935,AUS,HOU,clave_incompleta,clave_incompleta
+2017-03-30,VX,801,SFO,PSP,estado_compuesto,estado_compuesto
+2017-05-21,F9,170,DEN,PHL,"identidad_no_conciliada, cancelado",identidad_no_conciliada
+2017-05-21,F9,170,DEN,PHL,"identidad_no_conciliada, cancelado",identidad_no_conciliada
+2017-05-25,F9,1046,MCI,PHL,estado_compuesto,estado_compuesto
+2017-07-05,AS,608,SEA,LAS,identidad_no_conciliada,identidad_no_conciliada
+2017-07-05,AS,608,SEA,LAS,"identidad_no_conciliada, desviado",identidad_no_conciliada
+2017-07-13,VX,710,DAL,LGA,estado_compuesto,estado_compuesto
+2017-08-02,F9,506,DEN,LGA,estado_compuesto,estado_compuesto
+2017-08-02,VX,710,DAL,LGA,estado_compuesto,estado_compuesto
+2017-08-15,F9,920,MCO,TTN,estado_compuesto,estado_compuesto
+2017-08-15,F9,932,CLT,TTN,estado_compuesto,estado_compuesto
+2017-08-20,F9,1669,DTW,MCO,estado_compuesto,estado_compuesto
+2017-10-01,F9,1983,CID,LAS,estado_compuesto,estado_compuesto
+2017-10-14,F9,1734,MCO,PVD,estado_compuesto,estado_compuesto
+2017-10-27,F9,571,MSP,DEN,estado_compuesto,estado_compuesto
+2017-10-29,F9,1440,TPA,ISP,estado_compuesto,estado_compuesto
+2017-10-29,F9,1796,MIA,ISP,estado_compuesto,estado_compuesto
+2017-11-16,OO,4529,MSP,DLH,"identidad_no_conciliada, desviado",identidad_no_conciliada
+2017-11-16,OO,4529,MSP,DLH,identidad_no_conciliada,identidad_no_conciliada
+2018-06-21,YX,3624,DEN,XNA,identidad_no_conciliada,identidad_no_conciliada
+2018-06-21,YX,3624,DEN,XNA,identidad_no_conciliada,identidad_no_conciliada

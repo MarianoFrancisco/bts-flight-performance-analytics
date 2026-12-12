@@ -1,0 +1,19 @@
+# Reglas de CALIDAD (detección y registro). NO corrigen, NO excluyen, NO imputan.
+# Cambiar cualquier valor obliga a subir `version_reglas`: la versión forma parte
+# de la clave de idempotencia, así que un cambio provoca reprocesamiento controlado.
+version_reglas = "QC-3.0"
+
+# Clave candidata acordada como evaluación por el Data Administrator (respuestas-data-engineer.md §3).
+# Se usa para detectar colisiones; no está aprobada como clave primaria de negocio.
+clave_candidata = ["FlightDate", "Reporting_Airline", "Flight_Number_Reporting_Airline",
+                   "OriginAirportID", "DestAirportID", "CRSDepTime"]
+
+[umbrales]
+# Señal de revisión (DA §3: "marcar las demoras estrictamente mayores de 1.440 minutos").
+demora_extrema_min = 1440
+# Señal exploratoria propia de Data Engineering (diagnóstico inicial). No es regla de exclusión.
+velocidad_maxima_mph = 700
+
+[registro]
+# Máximo de hallazgos fila a fila que se escriben por regla y archivo (el conteo total siempre es exacto).
+max_hallazgos_por_regla = 100000

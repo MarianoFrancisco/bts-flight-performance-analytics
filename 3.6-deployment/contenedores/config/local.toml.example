@@ -1,0 +1,21 @@
+# Copiar a config/local.toml (ignorado por Git) y ajustar. También pueden usarse variables de entorno:
+#   BTS_RAW_CSV, BTS_REPO_EQUIPO, BTS_PSQL
+[rutas]
+# Carpeta con los 132 CSV mensuales (On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_AAAA_M.csv + readme.html)
+raw_csv = "C:/ruta/a/Descomprimidos"
+# Raíz del repositorio del equipo (contiene 1-data-administrator, 2-bi-analyst, ...). Dentro del repo: ".."
+repo_equipo = ".."
+
+[postgres]
+# Archivo de variables de Docker Compose (fuera del repositorio). Si se omite, se usa docker/.env
+# docker_env = "C:/ruta/fuera/del/repositorio/docker.env"
+# Archivo pgpass propio (host:puerto:base:usuario:contraseña). Nunca dentro del repositorio.
+pgpassfile = "C:/ruta/fuera/del/repositorio/pgpass.conf"
+# psql = "C:/Program Files/PostgreSQL/17/bin/psql.exe"   # si no está en el PATH (o variable BTS_PSQL)
+
+[capacidad]
+# Freno de seguridad: ninguna carga o transformación empieza si la unidad donde crece la base queda por debajo
+# del margen. En Docker Desktop, indicar la unidad donde está su disco virtual (por ejemplo "D:/").
+# ruta_datos_pg = "D:/"
+# margen_minimo_gb = 40
+

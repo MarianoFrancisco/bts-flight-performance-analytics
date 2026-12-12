@@ -1,0 +1,21 @@
+catalogo,clave,dimension_destino,uso,filas_raw,filas_grupo3,tratamiento_grupo3,url
+L_AIRPORT_ID,Code (AirportID),dim_aeropuerto.airport_id; dim_ruta,Identificador estable del aeropuerto; nombre de referencia,6923,397,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg_VQ
+L_AIRPORT_SEQ_ID,Code (AirportSeqID),dim_aeropuerto.airport_seq_id,Clave natural de versión SCD2,20303,1243,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg_fRd_VQ
+L_AIRPORT,Code (IATA/FAA),dim_aeropuerto.codigo_aeropuerto,Etiquetas y contraste de códigos; código reutilizable,6947,396,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVecbeg
+L_CITY_MARKET_ID,Code (CityMarketID),dim_aeropuerto.city_market_id,Agrupación por mercado de ciudad,6189,370,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PVgl_ZNeXRg_VQ
+L_AIRLINE_ID,Code (DOT_ID),dim_aerolinea.dot_id_aerolinea,Identificador estable de la aerolínea,1781,28,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ
+L_UNIQUE_CARRIERS,Code (carrier),dim_aerolinea.codigo_aerolinea / nombre_actual,Nombre actual del código,1781,23,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_haVdhR_PNeeVRef
+L_CARRIER_HISTORY,Code + rango de años,dim_aerolinea (tramos SCD2),Operador del código por período,2078,30,filtrado,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PNeeVRe_UVfgbel
+L_STATE_ABR_AVIATION,Code (estado),dim_aeropuerto.estado_codigo,Estado y mapa por estado,67,67,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_fgNgR_NOe_NiVNgVba
+L_STATE_FIPS,Code (FIPS),dim_aeropuerto.estado_fips,Código FIPS del estado,74,74,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_fgNgR_SVcf
+L_WORLD_AREA_CODES,Code (WAC),dim_aeropuerto.wac,Área mundial,333,333,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_jbeYQ_NeRN_PbQRf
+L_CANCELLATION,Code (A–D),dim_estado_vuelo.codigo_cancelacion,Motivo de cancelación,4,4,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PNaPRYYNgVba
+L_DEPARRBLK,Code (bloque),dim_bloque_horario,Franja horaria programada,19,19,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QRcNeeOYX
+L_DISTANCE_GROUP_250,Code (1–11),dim_grupo_distancia,Segmentación por distancia,11,11,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QVfgNaPR_Tebhc_FID
+L_ONTIME_DELAY_GROUPS,Code (-2–12),dim_grupo_retraso,Distribución de retrasos y severidad,15,15,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_bagVZR_QRYNl_Tebhcf
+L_DIVERSIONS,"Code (0–5, 9)",fact_vuelos.conteo_aterrizajes_desvio,Interpretación de DivAirportLandings,7,7,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_QViRefVbaf
+L_MONTHS,Code (1–12),dim_fecha.nombre_mes,Etiqueta de mes,12,12,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_ZbagUf
+L_WEEKDAYS,"Code (1–7, 9)",dim_fecha.nombre_dia,Etiqueta de día,8,8,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_jRRXQNlf
+L_QUARTERS,Code (1–4),dim_fecha.trimestre,Etiqueta de trimestre,4,4,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_dhNegRef
+L_YESNO_RESP,Code (0/1),banderas 0/1,Etiquetas Sí/No en el dashboard,2,2,completo,https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_lRfab_eRfc
+T_MASTER_CORD,AIRPORT_SEQ_ID,"dim_aeropuerto (latitud, longitud, vigencias, estado, cerrado)",Coordenadas y vigencias para mapas y SCD2,20303,1243,filtrado,https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FLL&QO_fu146_anzr=N8vn6v10%20f722146%20gnoyr5

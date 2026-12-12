@@ -1,0 +1,215 @@
+erDiagram
+    dim_fecha ||--o{ fact_vuelos : "fecha_key"
+    dim_aerolinea ||--o{ fact_vuelos : "aerolinea_key"
+    dim_aeropuerto ||--o{ fact_vuelos : "aeropuerto_origen_key"
+    dim_aeropuerto ||--o{ fact_vuelos : "aeropuerto_destino_key"
+    dim_ruta ||--o{ fact_vuelos : "ruta_key"
+    dim_bloque_horario ||--o{ fact_vuelos : "bloque_salida_key"
+    dim_bloque_horario ||--o{ fact_vuelos : "bloque_llegada_key"
+    dim_estado_vuelo ||--o{ fact_vuelos : "estado_vuelo_key"
+    dim_grupo_retraso ||--o{ fact_vuelos : "grupo_retraso_llegada_key"
+    dim_grupo_retraso ||--o{ fact_vuelos : "grupo_retraso_salida_key"
+    dim_grupo_distancia ||--o{ fact_vuelos : "grupo_distancia_key"
+    dim_lote_carga ||--o{ fact_vuelos : "lote_key"
+    fact_vuelos ||--o{ fact_desvio_aterrizaje : "vuelo_id"
+    dim_aeropuerto ||--o{ fact_desvio_aterrizaje : "aeropuerto_key"
+    dim_fecha ||--o{ agg_ruta_mensual : "mes_key"
+    dim_aerolinea ||--o{ agg_ruta_mensual : "aerolinea_key"
+    dim_aeropuerto ||--o{ agg_ruta_mensual : "origen / destino"
+    dim_grupo_retraso ||--o{ agg_distribucion_mensual : "grupo_retraso_key"
+
+    fact_vuelos {
+        BIGINT vuelo_id PK
+        INTEGER fecha_key FK
+        INTEGER aerolinea_key FK
+        INTEGER aeropuerto_origen_key FK
+        INTEGER aeropuerto_destino_key FK
+        INTEGER ruta_key FK
+        SMALLINT bloque_salida_key FK
+        SMALLINT bloque_llegada_key FK
+        SMALLINT estado_vuelo_key FK
+        SMALLINT grupo_retraso_llegada_key FK
+        SMALLINT grupo_retraso_salida_key FK
+        SMALLINT grupo_distancia_key FK
+        INTEGER lote_key FK
+        VARCHAR numero_vuelo "degenerada"
+        VARCHAR matricula "degenerada"
+        SMALLINT hora_salida_programada "HHMM"
+        SMALLINT hora_llegada_programada "HHMM"
+        BOOLEAN elegible_b
+        BOOLEAN elegible_r
+        BOOLEAN elegible_s
+        TEXT motivos_exclusion "lista"
+        SMALLINT cancelado
+        SMALLINT desviado
+        SMALLINT llegada_retrasada_15
+        SMALLINT salida_retrasada_15
+        SMALLINT indicador_puntualidad
+        NUMERIC retraso_salida "min con signo"
+        NUMERIC retraso_salida_min
+        NUMERIC retraso_llegada "min con signo"
+        NUMERIC retraso_llegada_min
+        NUMERIC retraso_total
+        NUMERIC taxi_out
+        NUMERIC taxi_in
+        NUMERIC duracion_programada
+        NUMERIC duracion_real
+        NUMERIC tiempo_aire
+        NUMERIC diferencia_duracion
+        NUMERIC recuperacion_en_vuelo
+        NUMERIC distancia "millas"
+        NUMERIC demora_aerolinea
+        NUMERIC demora_clima
+        NUMERIC demora_nas
+        NUMERIC demora_seguridad
+        NUMERIC demora_avion_tardio
+        BOOLEAN causas_evaluables
+        NUMERIC retraso_total_causas
+        VARCHAR causa_principal
+        SMALLINT es_retorno_puerta
+        NUMERIC tiempo_retorno_puerta_total
+        SMALLINT conteo_aterrizajes_desvio
+    }
+
+    fact_desvio_aterrizaje {
+        BIGINT vuelo_id PK, FK
+        SMALLINT secuencia PK "1-3"
+        INTEGER aeropuerto_key FK
+        SMALLINT hora_aterrizaje
+        SMALLINT hora_despegue
+        NUMERIC tiempo_tierra_total
+        NUMERIC tiempo_tierra_max
+        VARCHAR matricula
+    }
+
+    dim_fecha {
+        INTEGER fecha_key PK "AAAAMMDD"
+        DATE fecha
+        SMALLINT anio
+        SMALLINT trimestre
+        SMALLINT mes
+        VARCHAR nombre_mes
+        CHAR anio_mes
+        SMALLINT dia_mes
+        SMALLINT dia_semana
+        VARCHAR nombre_dia
+        SMALLINT semana_iso
+        SMALLINT anio_iso
+        BOOLEAN es_fin_de_semana
+        BOOLEAN es_festivo_nominal
+        BOOLEAN es_festivo_observado
+        BOOLEAN es_dia_festivo
+        VARCHAR nombre_festivo
+        VARCHAR periodo_comparacion
+    }
+
+    dim_aerolinea {
+        INTEGER aerolinea_key PK
+        INTEGER dot_id_aerolinea "L_AIRLINE_ID"
+        VARCHAR codigo_aerolinea "L_UNIQUE_CARRIERS"
+        VARCHAR codigo_iata
+        VARCHAR nombre_aerolinea "L_CARRIER_HISTORY"
+        VARCHAR nombre_actual
+        VARCHAR tipo_operador
+        VARCHAR grupo_corporativo_actual
+        DATE fecha_inicio_vigencia "SCD2"
+        DATE fecha_fin_vigencia "SCD2"
+        BOOLEAN es_vigente
+    }
+
+    dim_aeropuerto {
+        INTEGER aeropuerto_key PK
+        INTEGER airport_seq_id "L_AIRPORT_SEQ_ID"
+        INTEGER airport_id "L_AIRPORT_ID"
+        CHAR codigo_aeropuerto "L_AIRPORT"
+        VARCHAR nombre_aeropuerto
+        VARCHAR ciudad
+        INTEGER city_market_id "L_CITY_MARKET_ID"
+        CHAR estado_codigo "L_STATE_ABR_AVIATION"
+        CHAR estado_fips "L_STATE_FIPS"
+        CHAR estado_iso
+        SMALLINT wac "L_WORLD_AREA_CODES"
+        NUMERIC latitud "Master Coordinate"
+        NUMERIC longitud "Master Coordinate"
+        VARCHAR lat_long
+        VARCHAR nombre_actual
+        VARCHAR etiqueta_aeropuerto
+        DATE fecha_inicio_vigencia "SCD2"
+        DATE fecha_fin_vigencia "SCD2"
+        BOOLEAN es_vigente
+        BOOLEAN esta_cerrado
+    }
+
+    dim_ruta {
+        INTEGER ruta_key PK
+        INTEGER origen_airport_id
+        INTEGER destino_airport_id
+        VARCHAR codigo_ruta
+        NUMERIC distancia_referencia
+    }
+
+    dim_bloque_horario {
+        SMALLINT bloque_horario_key PK
+        CHAR codigo_bloque "L_DEPARRBLK"
+        VARCHAR descripcion
+        SMALLINT hora_inicio
+        VARCHAR franja
+    }
+
+    dim_estado_vuelo {
+        SMALLINT estado_vuelo_key PK
+        VARCHAR estado_vuelo
+        SMALLINT cancelled
+        SMALLINT diverted
+        CHAR codigo_cancelacion "L_CANCELLATION"
+        VARCHAR descripcion_cancelacion
+    }
+
+    dim_grupo_retraso {
+        SMALLINT grupo_retraso_key PK "L_ONTIME_DELAY_GROUPS"
+        VARCHAR descripcion
+        SMALLINT limite_inferior_min
+        VARCHAR categoria_retraso
+        VARCHAR severidad_retraso
+    }
+
+    dim_grupo_distancia {
+        SMALLINT grupo_distancia_key PK "L_DISTANCE_GROUP_250"
+        VARCHAR descripcion
+        VARCHAR rango_distancia
+    }
+
+    dim_lote_carga {
+        INTEGER lote_key PK
+        VARCHAR version_datos
+        VARCHAR version_reglas
+        VARCHAR archivo_origen
+        CHAR periodo
+        CHAR sha256_origen
+        TIMESTAMP fecha_carga
+    }
+
+    agg_ruta_mensual {
+        INTEGER mes_key FK
+        INTEGER aerolinea_key FK
+        INTEGER aeropuerto_origen_key FK
+        INTEGER aeropuerto_destino_key FK
+        BIGINT n_b
+        BIGINT n_r
+        BIGINT n_p
+        BIGINT n_t
+        BIGINT n_cancelados
+        BIGINT n_desviados
+        NUMERIC sum_retraso_llegada
+        NUMERIC sum_retraso_llegada_min
+        NUMERIC sum_retraso_retrasados
+    }
+
+    agg_distribucion_mensual {
+        INTEGER mes_key FK
+        INTEGER aerolinea_key FK
+        INTEGER aeropuerto_origen_key FK
+        INTEGER aeropuerto_destino_key FK
+        SMALLINT grupo_retraso_key FK
+        BIGINT n_r
+    }

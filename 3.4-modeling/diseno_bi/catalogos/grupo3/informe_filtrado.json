@@ -1,0 +1,36 @@
+{
+  "periodo": "2011-01-01–2021-12-31",
+  "fuente_codigos": "3-data-analyst-descriptivo/resultados/agregado_mensual_aerolinea_aeropuerto.csv.gz",
+  "aerolineas_en_agregado": 23,
+  "aeropuertos_en_agregado": 396,
+  "aeropuertos_id_grupo3": 397,
+  "versiones_aeropuerto_grupo3": 1243,
+  "filas_por_catalogo": {
+    "L_CANCELLATION": 4,
+    "L_DEPARRBLK": 19,
+    "L_DISTANCE_GROUP_250": 11,
+    "L_ONTIME_DELAY_GROUPS": 15,
+    "L_DIVERSIONS": 7,
+    "L_MONTHS": 12,
+    "L_WEEKDAYS": 8,
+    "L_QUARTERS": 4,
+    "L_YESNO_RESP": 2,
+    "L_STATE_ABR_AVIATION": 67,
+    "L_STATE_FIPS": 74,
+    "L_WORLD_AREA_CODES": 333,
+    "L_UNIQUE_CARRIERS": 23,
+    "L_CARRIER_HISTORY": 30,
+    "L_AIRLINE_ID": 28,
+    "T_MASTER_CORD": 1243,
+    "L_AIRPORT_ID": 397,
+    "L_AIRPORT_SEQ_ID": 1243,
+    "L_CITY_MARKET_ID": 370,
+    "L_AIRPORT": 396
+  },
+  "aerolineas_sin_historia": [],
+  "aeropuertos_sin_coordenadas": [],
+  "codigos_iata_con_mas_de_un_airport_id": [
+    "XWA"
+  ],
+  "limitacion": "Códigos tomados del aeropuerto de llegada; un aeropuerto solo de origen no aparecería."
+}

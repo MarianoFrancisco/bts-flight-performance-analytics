@@ -1,0 +1,570 @@
+<title>Puntualidad Aérea Grupo 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<style>
+/* Estilo de informe Looker Studio: tema claro único, tarjetas planas, un azul para los datos. */
+:root {
+  --plane: #f1f3f4; --surface: #ffffff; --ink: #202124; --ink-2: #5f6368; --muted: #80868b;
+  --grid: #eceff1; --axis: #dadce0; --border: #dadce0; --accent: #1a73e8; --accent-soft: #e8f0fe;
+  --bad: #d93025; --good-ink: #188038; --other: #bdc1c6; --div-mid: #dadce0;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#6250d6; --s8:#e34948;
+  --f: "Roboto", Arial, sans-serif; color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--plane); color: var(--ink); font: 13px/1.45 var(--f); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1366px; margin: 0 auto; }
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--border); }
+.brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-block: 10px 2px; }
+.brand h1 { font-size: 18px; font-weight: 500; margin: 0; }
+.brand .sub { color: var(--muted); font-size: 12px; }
+nav.tabs { display: flex; overflow-x: auto; scrollbar-width: none; }
+nav.tabs a { flex: none; padding: 8px 12px; color: var(--ink-2); text-decoration: none; border-bottom: 2px solid transparent; }
+nav.tabs a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 500; }
+nav.tabs a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: end; padding-block: 8px; border-top: 1px solid var(--grid); }
+.filters label { display: grid; gap: 2px; font-size: 11px; color: var(--muted); }
+select, button { font: 13px var(--f); color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 2px; padding: 5px 8px; }
+select { max-width: 230px; }
+button { cursor: pointer; }
+button:hover { background: var(--plane); }
+.seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 2px; }
+.seg button { border: 0; border-radius: 0; }
+.seg button + button { border-left: 1px solid var(--axis); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.seg button:disabled { color: var(--axis); cursor: not-allowed; background: var(--surface); }
+.ctl { font-size: 11px; color: var(--muted); display: grid; gap: 2px; }
+main { padding-block: 14px 8px; }
+.page-head { margin-bottom: 10px; }
+.page-head h2 { font-size: 16px; font-weight: 500; margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 10px; }
+.c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; }
+.c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
+@media (max-width: 1000px) { .c3, .c4, .c5 { grid-column: span 6; } .c6, .c7, .c8 { grid-column: span 12; } }
+@media (max-width: 620px) { .c3, .c4, .c5, .c6 { grid-column: span 12; } }
+.panel { background: var(--surface); border: 1px solid var(--border); padding: 12px; min-width: 0; }
+.panel h3 { font-size: 13px; font-weight: 500; margin: 0; }
+.panel .meta { color: var(--muted); font-size: 11.5px; margin: 1px 0 8px; }
+.ill { color: var(--muted); font-weight: 400; }
+.tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.tiles.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .tiles, .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .tiles, .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { background: var(--surface); border: 1px solid var(--border); padding: 10px 12px; display: grid; gap: 1px; min-width: 0; }
+.tile .lab { font-size: 12px; color: var(--ink-2); }
+.tile .pop { color: var(--muted); }
+.tile .val { font-size: 24px; font-weight: 400; }
+.tile .den, .tile .delta { font-size: 11.5px; color: var(--muted); }
+.chart { position: relative; height: 260px; }
+.chart.tall { height: 340px; } .chart.short { height: 200px; }
+.note { font-size: 11.5px; color: var(--muted); margin: 6px 0 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 12px; font-variant-numeric: tabular-nums; }
+th, td { padding: 5px 8px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th { color: var(--ink-2); font-weight: 500; background: var(--plane); position: sticky; top: 0; }
+th:first-child, td:first-child, th.l, td.l { text-align: left; }
+td.name { white-space: normal; min-width: 160px; color: var(--ink-2); }
+.heat { display: grid; grid-template-columns: 38px repeat(12, minmax(0, 1fr)); gap: 1px; font-size: 11px; font-variant-numeric: tabular-nums; }
+.heat div { height: 22px; display: grid; place-items: center; }
+.heat .h { color: var(--muted); background: none; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 11.5px; color: var(--ink-2); margin-top: 6px; }
+.legend i { display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px; }
+.ramp { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); margin-top: 6px; }
+.ramp span.bar { flex: 0 0 120px; height: 8px; }
+.seg-bar { display: flex; gap: 2px; height: 24px; margin: 6px 0 4px; }
+.seg-bar div { min-width: 2px; }
+#map svg { width: 100%; height: auto; display: block; }
+#map .state { stroke: var(--surface); stroke-width: .8; }
+#map circle { stroke: var(--surface); stroke-width: 1; cursor: pointer; }
+#map circle.sel { stroke: var(--ink); stroke-width: 2; }
+.tip { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: var(--surface); font-size: 12px; padding: 6px 8px; border-radius: 2px; max-width: 260px; display: none; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 12.5px; font-variant-numeric: tabular-nums; margin: 0; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; text-align: right; }
+.ok { color: var(--good-ink); } .ko { color: var(--bad); }
+.list-ins { columns: 3 180px; font-size: 12px; color: var(--ink-2); margin: 0; padding: 0; list-style: none; }
+.list-ins li { break-inside: avoid; padding: 2px 0; font-variant-numeric: tabular-nums; }
+footer { padding-block: 10px 20px; color: var(--muted); font-size: 11.5px; }
+footer p { margin: 2px 0; }
+.loading { padding: 60px 0; text-align: center; color: var(--ink-2); }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Vuelos EE. UU. 2011–2021</h1>
+      <span class="sub">BTS On-Time Performance · Grupo 3 · mockup</span>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Páginas del tablero"></nav>
+    <div class="filters" id="filters">
+      <label for="f-desde">Desde<select id="f-desde"></select></label>
+      <label for="f-hasta">Hasta<select id="f-hasta"></select></label>
+      <label for="f-periodo">Período<select id="f-periodo">
+        <option value="todos">Todos</option><option value="pre">2011–2019</option><option value="covid">2020–2021</option>
+      </select></label>
+      <label for="f-aerolinea">Aerolínea<select id="f-aerolinea"></select></label>
+      <label for="f-aeropuerto">Aeropuerto de llegada<select id="f-aeropuerto"></select></label>
+      <button id="f-reset" type="button">Restablecer</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="page"><p class="loading">Cargando datos…</p></main>
+
+<footer class="wrap">
+  <p id="foot-src">Fuente: BTS TranStats · reglas 1.1</p>
+  <p>Puntual = llegada con menos de 15 min de retraso. (ilustrativo) = valores de ejemplo, datos pendientes de Data Engineering.</p>
+</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+"use strict";
+const PAGES = [
+  ["resumen", "Resumen"], ["aerolineas", "Aerolíneas"], ["mapa", "Mapa"], ["distribucion", "Distribución"],
+  ["programado-real", "Prog. vs real"], ["rankings", "Rankings"], ["causas", "Causas y estados"],
+];
+const TIPO = { AA:"red", AS:"red", CO:"red", DL:"red", HA:"red", UA:"red", US:"red", VX:"red",
+  B6:"bajo costo", F9:"bajo costo", FL:"bajo costo", G4:"bajo costo", NK:"bajo costo", WN:"bajo costo" };
+const UMBRAL = { aerolinea: 3000, aeropuerto: 1000 };
+const MESES = ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"];
+const CAUSAS = [["carrier_delay","Aerolínea"],["weather_delay","Clima"],["nas_delay","NAS"],["security_delay","Seguridad"],["late_aircraft_delay","Avión tardío"]];
+const K11_TOTAL = 38.0;
+
+let D, ESTADOS, charts = [], page = "resumen";
+const F = { desde: 2011, hasta: 2021, periodo: "todos", aerolinea: "", aeropuerto: "" };
+const UI = { mapaKpi: "k04", mapaSel: "", rankEnt: "aerolinea", rankOrd: "k04", tipoOp: "" };
+const $ = (s, el = document) => el.querySelector(s);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const fmtN = n => n == null ? "—" : n >= 1e6 ? (n / 1e6).toLocaleString("es", { maximumFractionDigits: 1 }) + " M" : Math.round(n).toLocaleString("es");
+const fmtP = (x, d = 1) => x == null || !isFinite(x) ? "—" : (x * 100).toLocaleString("es", { minimumFractionDigits: d, maximumFractionDigits: d }) + " %";
+const fmtM = (x, d = 1) => x == null || !isFinite(x) ? "—" : x.toLocaleString("es", { minimumFractionDigits: d, maximumFractionDigits: d }) + " min";
+const div = (a, b) => b > 0 ? a / b : null;
+
+// Generador determinista para los valores ilustrativos.
+function rnd(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+// ---------- agregación (siempre cociente de sumas) ----------
+const IDX = {};
+function sumar(rows, off) {
+  const s = Object.fromEntries(D.meta.medidas.map(m => [m, 0]));
+  for (const r of rows) D.meta.medidas.forEach((m, i) => s[m] += r[off + i]);
+  return s;
+}
+function kpis(s) {
+  const R = s.arr_flights - s.arr_cancelled - s.arr_diverted, NP = R - s.arr_del15;
+  const causas = CAUSAS.reduce((a, [k]) => a + s[k], 0);
+  return { NB: s.arr_flights, R, NP, NT: s.arr_del15, k03: div(NP, R), k04: div(s.arr_del15, R), k05: div(s.arr_cancelled, s.arr_flights),
+    k06: div(s.arr_diverted, s.arr_flights), k07: div(NP, s.arr_flights), k10: div(s.arr_delay, s.arr_del15), causas, s };
+}
+function anios() {
+  let a = F.desde, b = F.hasta;
+  if (F.periodo === "pre") b = Math.min(b, 2019);
+  if (F.periodo === "covid") a = Math.max(a, 2020);
+  return [a, b];
+}
+function filasAnuales(o = {}) {
+  const [a, b] = o.anios || anios(), car = o.aerolinea ?? F.aerolinea, ap = o.aeropuerto ?? F.aeropuerto;
+  return D.anual_aerolinea_aeropuerto.filter(r => r[0] >= a && r[0] <= b && (!car || r[1] === car) && (!ap || r[2] === ap));
+}
+function filasMensuales(o = {}) {
+  const [a, b] = o.anios || anios(), car = o.aerolinea ?? F.aerolinea;
+  return D.mensual_aerolinea.filter(r => r[0] >= a && r[0] <= b && (!car || r[2] === car));
+}
+function agrupar(rows, keyFn, off) {
+  const m = new Map();
+  for (const r of rows) { const k = keyFn(r); if (!m.has(k)) m.set(k, []); m.get(k).push(r); }
+  return [...m].map(([k, rs]) => ({ k, ...kpis(sumar(rs, off)) }));
+}
+function nombreAerolinea(c, anio) {
+  const a = D.aerolineas[c]; if (!a) return c;
+  const t = a.tramos.filter(t => t.desde <= anio && (t.hasta == null || t.hasta >= anio)).sort((x, y) => y.desde - x.desde)[0];
+  return (t || a.tramos[a.tramos.length - 1]).nombre;
+}
+function etiquetaAeropuerto(c) { const a = D.aeropuertos[c]; return a ? `${c} – ${a.ciudad}` : c; }
+function mesesAerolinea(c, [a, b]) { return D.mensual_aerolinea.filter(r => r[2] === c && r[0] >= a && r[0] <= b).length; }
+function mesesAeropuerto(ap, [a, b]) { return D.meses_aeropuerto.filter(r => r[1] === ap && r[0] >= a && r[0] <= b).reduce((s, r) => s + r[2], 0); }
+
+// ---------- piezas comunes ----------
+const ILL = ' <span class="ill">(ilustrativo)</span>';
+function panel(cls, title, meta, body, real = true) {
+  return `<section class="panel ${cls}"><h3>${title}${real ? "" : ILL}</h3><p class="meta">${meta}</p>${body}</section>`;
+}
+function tile(lab, pop, val, den, delta, real = true) {
+  return `<div class="tile"><span class="lab">${lab} <span class="pop">(${pop})</span>${real ? "" : ILL}</span><span class="val">${val}</span><span class="den">${den}</span>${delta ?? ""}</div>`;
+}
+function deltaHtml(cur, prev, upGood, modo = "pp") {
+  if (cur == null || prev == null) return '<span class="delta">— vs año anterior</span>';
+  const d = cur - prev, sg = d >= 0 ? "+" : "−", f = x => Math.abs(x).toFixed(1).replace(".", ",");
+  const txt = modo === "pp" ? `${sg}${f(d * 100)} pp` : modo === "min" ? `${sg}${f(d)} min` : `${sg}${f(d * 100 / prev)} %`;
+  return `<span class="delta">${txt} vs ${anios()[1] - 1}</span>`;
+}
+function serie(i) { return css(`--s${(i % 8) + 1}`); }
+function seq(t) { return d3.interpolateRgb(css("--accent-soft"), css("--accent"))(Math.max(0, Math.min(1, t))); }
+
+function baseOpts(extra = {}) {
+  const ink2 = css("--ink-2"), grid = css("--grid");
+  return Object.assign({
+    responsive: true, maintainAspectRatio: false, animation: false,
+    interaction: { mode: "index", intersect: false },
+    plugins: { legend: { display: false, labels: { color: ink2, boxWidth: 10, boxHeight: 10, font: { family: "Roboto", size: 12 } } },
+      tooltip: { backgroundColor: css("--ink"), titleColor: css("--surface"), bodyColor: css("--surface"), padding: 8, cornerRadius: 6 } },
+    scales: {
+      x: { grid: { display: false }, border: { color: css("--axis") }, ticks: { color: ink2, font: { family: "Roboto", size: 11 }, maxRotation: 0, autoSkipPadding: 12 } },
+      y: { grid: { color: grid }, border: { display: false }, ticks: { color: ink2, font: { family: "Roboto", size: 11 } } },
+    },
+  }, extra);
+}
+function chart(id, cfg) { const c = new Chart(document.getElementById(id), cfg); charts.push(c); return c; }
+const pctTicks = { callback: v => (v * 100).toFixed(0) + " %" };
+
+// ---------- páginas ----------
+function pResumen() {
+  const rows = filasAnuales(), k = kpis(sumar(rows, 3)), [a, b] = anios();
+  const prev = b > 2011 ? kpis(sumar(filasAnuales({ anios: [b - 1, b - 1] }), 3)) : null;
+  const cur = kpis(sumar(filasAnuales({ anios: [b, b] }), 3));
+  const k11 = !F.aerolinea && !F.aeropuerto && a === 2011 && b === 2021 ? "38,0 min" : "—";
+  const tiles = [
+    tile("K01 Vuelos evaluables", "B", fmtN(k.NB), "operaciones programadas", prev && deltaHtml(cur.NB, prev.NB, true, "rel")),
+    tile("K03 Puntualidad de llegada", "R", fmtP(k.k03), `de ${fmtN(k.R)} llegadas`, prev && deltaHtml(cur.k03, prev.k03, true)),
+    tile("K04 Retrasos ≥ 15 min", "R", fmtP(k.k04), `de ${fmtN(k.R)} llegadas`, prev && deltaHtml(cur.k04, prev.k04, false)),
+    tile("K05 Cancelaciones", "B", fmtP(k.k05, 2), `de ${fmtN(k.NB)} vuelos`, prev && deltaHtml(cur.k05, prev.k05, false)),
+    tile("K06 Desvíos", "B", fmtP(k.k06, 2), `de ${fmtN(k.NB)} vuelos`, prev && deltaHtml(cur.k06, prev.k06, false)),
+    tile("K10 Severidad media", "R", fmtM(k.k10), `de ${fmtN(k.NT)} retrasadas`, prev && deltaHtml(cur.k10, prev.k10, false, "min")),
+  ].join("");
+  const porMes = !F.aeropuerto;
+  return `<div class="page-head"><h2>Resumen</h2></div>
+  <div class="tiles">${tiles}</div>
+  <div class="grid" style="margin-top:12px">
+    ${panel("c8", "K03 Puntualidad de llegada " + (porMes ? "mensual" : "anual"), `Llegadas (R)${porMes ? " · sombreado: 2020–2021 COVID-19" : ""}`, '<div class="chart"><canvas id="c-serie"></canvas></div>')}
+    <div class="c4" style="display:grid;gap:12px;min-width:0">
+      ${panel("", "Severidad de los retrasos", "Llegadas retrasadas", `<dl class="kv"><dt>K10 media</dt><dd>${fmtM(k.k10)}</dd><dt>K11 mediana</dt><dd>${k11}</dd></dl>`)}
+      ${panel("", "K07 Puntualidad sobre programados", "Vuelos programados (B)", `<div class="tile" style="border:0;padding:0"><span class="val">${fmtP(k.k07)}</span><span class="den">${fmtN(k.NP)} de ${fmtN(k.NB)}</span></div>`)}
+    </div>
+    ${panel("c8", "Volumen mensual de vuelos", "Vuelos programados (B)", '<div class="chart short"><canvas id="c-vol"></canvas></div>')}
+    ${panel("c4", "Registros excluidos de B", "Por motivo", `<div class="scroll"><table><thead><tr><th>Motivo</th><th>Filas</th></tr></thead><tbody>
+      <tr><td>Clave repetida</td><td>8</td></tr><tr><td>Clave incompleta</td><td>1</td></tr><tr><td>Estado inconsistente (1/1)</td><td>13</td></tr>
+      <tr><td>Total excluido</td><td><b>22</b></td></tr></tbody></table></div>`, false)}
+    ${panel("c12", "Mapa de calor: K04 por mes y año", "% de llegadas retrasadas · clic para filtrar el año", porMes ? '<div class="scroll"><div class="heat" id="heat" style="min-width:560px"></div></div><div class="ramp" id="heat-ramp"></div>' : '<p class="note">Sin datos mensuales por aeropuerto en el mockup.</p>')}
+  </div>`;
+}
+function dResumen() {
+  const covid = { id: "covid", beforeDatasetsDraw(c) {
+    const x = c.scales.x, labels = c.data.labels, i0 = labels.findIndex(l => String(l).startsWith("2020")); if (i0 < 0) return;
+    const ctx = c.ctx, left = x.getPixelForValue(i0) - (labels.length > 20 ? 0 : x.width / labels.length / 2);
+    ctx.save(); ctx.fillStyle = css("--grid"); ctx.globalAlpha = .6; ctx.fillRect(left, c.chartArea.top, c.chartArea.right - left, c.chartArea.height); ctx.restore();
+  } };
+  let labels, k03, vol;
+  if (!F.aeropuerto) {
+    const g = agrupar(filasMensuales(), r => r[0] * 100 + r[1], 3).sort((x, y) => x.k - y.k);
+    labels = g.map(x => `${Math.floor(x.k / 100)}-${String(x.k % 100).padStart(2, "0")}`); k03 = g.map(x => x.k03); vol = g.map(x => x.NB);
+  } else {
+    const g = agrupar(filasAnuales(), r => r[0], 3).sort((x, y) => x.k - y.k);
+    labels = g.map(x => String(x.k)); k03 = g.map(x => x.k03); vol = g.map(x => x.NB);
+  }
+  chart("c-serie", { type: "line", plugins: [covid], data: { labels, datasets: [{ label: "K03", data: k03, borderColor: css("--accent"), backgroundColor: css("--accent"), borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: .2 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` K03 ${fmtP(c.raw)}` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  chart("c-vol", { type: "bar", plugins: [covid], data: { labels, datasets: [{ label: "N_B", data: vol, backgroundColor: css("--other"), borderRadius: { topLeft: 2, topRight: 2 }, maxBarThickness: 24, categoryPercentage: .9, barPercentage: .9 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${fmtN(c.raw)} vuelos` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, callback: v => fmtN(v) } } } }) });
+  const heat = $("#heat"); if (!heat) return;
+  const g = new Map(agrupar(filasMensuales(), r => r[0] * 100 + r[1], 3).map(x => [x.k, x.k04]));
+  const vals = [...g.values()].filter(v => v != null), lo = Math.min(...vals), hi = Math.max(...vals);
+  const [a, b] = anios();
+  let html = '<div class="h"></div>' + MESES.map(m => `<div class="h">${m}</div>`).join("");
+  for (let y = a; y <= b; y++) {
+    html += `<div class="h">${y}</div>`;
+    for (let m = 1; m <= 12; m++) {
+      const v = g.get(y * 100 + m), t = v == null ? 0 : (v - lo) / (hi - lo || 1);
+      html += `<div data-y="${y}" title="${y}-${String(m).padStart(2, "0")} · K04 ${fmtP(v)}" style="background:${v == null ? "var(--grid)" : seq(t)};color:${t > .55 ? "#fff" : "var(--ink)"};cursor:pointer">${v == null ? "—" : (v * 100).toFixed(0)}</div>`;
+    }
+  }
+  heat.innerHTML = html;
+  heat.onclick = e => { const y = +e.target.dataset.y; if (y) { F.desde = F.hasta = y; F.periodo = "todos"; syncFilters(); render(); } };
+  $("#heat-ramp").innerHTML = `<span>${fmtP(lo)}</span><span class="bar" style="background:linear-gradient(90deg,${seq(0)},${seq(1)})"></span><span>${fmtP(hi)}</span>`;
+}
+
+function pAerolineas() {
+  return `<div class="page-head"><h2>Puntualidad por aerolínea</h2></div>
+  <div class="filters" style="border:0;padding:0 0 12px"><label for="f-tipo">Tipo de operador<select id="f-tipo">
+    <option value="">Todos</option><option value="red">Red principal</option><option value="bajo costo">Bajo costo</option><option value="regional">Regional</option></select></label></div>
+  <div class="grid">
+    ${panel("c5", "K03 por aerolínea", "Llegadas (R) · línea = total", '<div class="chart tall"><canvas id="c-bar"></canvas></div>')}
+    ${panel("c7", "K03 anual de las 6 aerolíneas con más llegadas", "Llegadas (R)", '<div class="chart tall"><canvas id="c-lin"></canvas></div><div class="legend" id="lg-lin"></div>')}
+    ${panel("c12", "Indicadores por aerolínea", `Operador vigente en ${anios()[1]}`, '<div class="scroll"><table id="t-aer"></table></div>')}
+  </div>`;
+}
+function porAerolinea() {
+  return agrupar(filasAnuales(), r => r[1], 3).filter(x => !UI.tipoOp || (TIPO[x.k] || "regional") === UI.tipoOp && x.R > 0);
+}
+function dAerolineas() {
+  $("#f-tipo").value = UI.tipoOp;
+  $("#f-tipo").onchange = e => { UI.tipoOp = e.target.value; render(); };
+  const total = kpis(sumar(filasAnuales(), 3)).k03, g = porAerolinea().filter(x => x.R > 0).sort((a, b) => b.k03 - a.k03);
+  const refLine = { id: "ref", afterDatasetsDraw(c) { const x = c.scales.x.getPixelForValue(total); if (!isFinite(x)) return; const ctx = c.ctx; ctx.save(); ctx.strokeStyle = css("--ink-2"); ctx.setLineDash([]); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, c.chartArea.top); ctx.lineTo(x, c.chartArea.bottom); ctx.stroke(); ctx.fillStyle = css("--ink-2"); ctx.font = "11px Roboto"; ctx.fillText("total " + fmtP(total), x + 4, c.chartArea.bottom - 4); ctx.restore(); } };
+  const labelsEnd = { id: "lab", afterDatasetsDraw(c) { const ctx = c.ctx, m = c.getDatasetMeta(0); ctx.save(); ctx.fillStyle = css("--ink-2"); ctx.font = "11px Roboto"; ctx.textBaseline = "middle"; m.data.forEach((bar, i) => ctx.fillText(`${fmtP(g[i].k03)} · n=${fmtN(g[i].R)}`, bar.x + 6, bar.y)); ctx.restore(); } };
+  const lo = Math.max(0, Math.floor((Math.min(...g.map(x => x.k03), total) - .05) * 20) / 20);
+  chart("c-bar", { type: "bar", plugins: [refLine, labelsEnd], data: { labels: g.map(x => x.k), datasets: [{ data: g.map(x => x.k03), backgroundColor: css("--accent"), borderRadius: { topRight: 4, bottomRight: 4 }, maxBarThickness: 16, borderSkipped: "left" }] },
+    options: baseOpts({ indexAxis: "y", layout: { padding: { right: 110 } }, interaction: { mode: "nearest", axis: "y", intersect: false },
+      plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { title: c => nombreAerolinea(c[0].label, anios()[1]), label: c => ` K03 ${fmtP(c.raw)} de ${fmtN(g[c.dataIndex].R)} llegadas` } } },
+      scales: { x: { ...baseOpts().scales.y, min: lo, max: 1, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } }, y: { ...baseOpts().scales.x, grid: { display: false } } } }) });
+  const top = [...g].sort((a, b) => b.R - a.R).slice(0, 6).map(x => x.k);
+  const [a, b] = anios(), years = d3.range(a, b + 1);
+  const rows = filasAnuales();
+  const ds = top.map((c, i) => { const m = new Map(agrupar(rows.filter(r => r[1] === c), r => r[0], 3).map(x => [x.k, x.k03])); return { label: c, data: years.map(y => m.get(y) ?? null), borderColor: serie(i), backgroundColor: serie(i), borderWidth: 2, pointRadius: 3, pointHoverRadius: 5, tension: .2, spanGaps: false }; });
+  chart("c-lin", { type: "line", data: { labels: years, datasets: ds }, options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.dataset.label} ${fmtP(c.raw)}` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  $("#lg-lin").innerHTML = top.map((c, i) => `<span><i style="background:${serie(i)}"></i>${c} · ${nombreAerolinea(c, b)}</span>`).join("");
+  const t = [...g].sort((x, y) => y.NB - x.NB);
+  $("#t-aer").innerHTML = `<thead><tr><th>Código</th><th class="l">Operador</th><th>N_B</th><th>N_R</th><th>K03</th><th>K04</th><th>K05</th><th>K06</th><th>K10</th></tr></thead><tbody>` +
+    t.map(x => `<tr><td><b>${x.k}</b></td><td class="name">${nombreAerolinea(x.k, b)}</td><td>${fmtN(x.NB)}</td><td>${fmtN(x.R)}</td>
+      <td>${fmtP(x.k03)}</td><td>${fmtP(x.k04)}</td><td>${fmtP(x.k05, 2)}</td><td>${fmtP(x.k06, 2)}</td><td>${fmtM(x.k10)}</td></tr>`).join("") + "</tbody>";
+}
+
+function pMapa() {
+  const opts = [["k04", "K04 retrasos"], ["k03", "K03 puntualidad"], ["k10", "K10 severidad"], ["k05", "K05 cancelaciones"]];
+  return `<div class="page-head"><h2>Mapa de aeropuertos</h2></div>
+  <div class="filters" style="border:0;padding:0 0 12px;gap:12px">
+    <div class="ctl">Rol
+      <div class="seg"><button type="button" disabled title="Pendiente de datos">Origen</button><button type="button" aria-pressed="true">Destino</button></div></div>
+    <div class="ctl">Color
+      <div class="seg" id="seg-kpi">${opts.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${UI.mapaKpi === v}">${l}</button>`).join("")}</div></div>
+  </div>
+  <div class="grid">
+    ${panel("c8", "Aeropuertos de llegada", "Tamaño = vuelos · color = indicador · estados = K04", '<div id="map"></div><div class="ramp" id="map-ramp"></div><p class="note" id="map-out"></p>')}
+    <div class="c4" style="display:grid;gap:12px;align-content:start;min-width:0">
+      ${panel("", "Aeropuerto seleccionado", "Clic en una burbuja", '<div id="ap-det"></div>')}
+      ${panel("", "Top 10 por K04", `≥ ${UMBRAL.aeropuerto.toLocaleString("es")} llegadas por mes`, '<div class="scroll"><table id="t-top"></table></div>')}
+    </div>
+  </div>`;
+}
+function porAeropuerto() {
+  const rng = anios();
+  return agrupar(filasAnuales({ aeropuerto: "" }), r => r[2], 3).map(x => ({ ...x, meses: mesesAeropuerto(x.k, rng), info: D.aeropuertos[x.k] }))
+    .map(x => ({ ...x, prom: div(x.R, x.meses) }));
+}
+function dMapa() {
+  $("#seg-kpi").onclick = e => { const v = e.target.dataset.v; if (v) { UI.mapaKpi = v; render(); } };
+  const g = porAeropuerto().filter(x => x.NB > 0 && x.info);
+  const w = 960, h = 560, proj = d3.geoAlbersUsa().scale(1180).translate([w / 2, h / 2]), path = d3.geoPath(proj);
+  const states = topojson.feature(ESTADOS, ESTADOS.objects.states).features;
+  const porEstado = new Map(agrupar(filasAnuales({ aeropuerto: "" }).filter(r => D.aeropuertos[r[2]]), r => D.aeropuertos[r[2]].estado_nombre, 3).map(x => [x.k, x.k04]));
+  const ev = [...porEstado.values()].filter(v => v != null), slo = d3.min(ev), shi = d3.max(ev);
+  const key = UI.mapaKpi, vals = g.map(x => x[key]).filter(v => v != null), lo = d3.min(vals), hi = d3.max(vals);
+  const orange = t => d3.interpolateRgb("#a8c7fa", "#0b57d0")(t);
+  const r = d3.scaleSqrt().domain([0, d3.max(g, x => x.NB)]).range([1.5, 22]);
+  const fmtK = key === "k10" ? fmtM : key === "k05" ? v => fmtP(v, 2) : fmtP;
+  const svg = d3.select("#map").html("").append("svg").attr("viewBox", `0 0 ${w} ${h}`).attr("role", "img").attr("aria-label", "Mapa de aeropuertos de EE. UU.");
+  svg.append("g").selectAll("path").data(states).join("path").attr("class", "state").attr("d", path)
+    .attr("fill", d => { const v = porEstado.get(d.properties.name); return v == null ? css("--grid") : d3.interpolateRgb("#f1f3f4", "#bdc1c6")((v - slo) / (shi - slo || 1)); })
+    .on("mousemove", (e, d) => showTip(e, `<b>${d.properties.name}</b><br>K04 ${fmtP(porEstado.get(d.properties.name))}`)).on("mouseleave", hideTip);
+  const fuera = [];
+  const pts = g.map(x => ({ ...x, p: proj([x.info.lon, x.info.lat]) })).filter(x => x.p || (fuera.push(x.k), false)).sort((a, b) => b.NB - a.NB);
+  svg.append("g").selectAll("circle").data(pts).join("circle").attr("cx", d => d.p[0]).attr("cy", d => d.p[1]).attr("r", d => r(d.NB))
+    .attr("fill", d => d[key] == null ? css("--other") : orange((d[key] - lo) / (hi - lo || 1))).attr("fill-opacity", .9)
+    .classed("sel", d => d.k === UI.mapaSel)
+    .on("mousemove", (e, d) => showTip(e, `<b>${etiquetaAeropuerto(d.k)}</b><br>${fmtN(d.NB)} vuelos · ${key.toUpperCase()} ${fmtK(d[key])}`)).on("mouseleave", hideTip)
+    .on("click", (e, d) => { UI.mapaSel = d.k; render(); });
+  $("#map-ramp").innerHTML = `<span>${key.toUpperCase()} ${fmtK(lo)}</span><span class="bar" style="background:linear-gradient(90deg,${orange(0)},${orange(1)})"></span><span>${fmtK(hi)}</span>
+    <span style="margin-left:14px">Estados K04 ${fmtP(slo)}</span><span class="bar" style="background:linear-gradient(90deg,#f1f3f4,#bdc1c6)"></span><span>${fmtP(shi)}</span>`;
+  $("#map-out").textContent = fuera.length ? `Fuera del mapa: ${fuera.join(", ")}` : "";
+  const sel = g.find(x => x.k === UI.mapaSel) || [...g].sort((a, b) => b.NB - a.NB)[0];
+  const cumple = sel.prom >= UMBRAL.aeropuerto;
+  $("#ap-det").innerHTML = `<p style="margin:0 0 6px;font-weight:500">${etiquetaAeropuerto(sel.k)}</p>
+    <dl class="kv"><dt>N_B</dt><dd>${fmtN(sel.NB)}</dd><dt>N_R</dt><dd>${fmtN(sel.R)}</dd><dt>K03</dt><dd>${fmtP(sel.k03)}</dd><dt>K04</dt><dd>${fmtP(sel.k04)}</dd><dt>K05</dt><dd>${fmtP(sel.k05, 2)}</dd><dt>K10</dt><dd>${fmtM(sel.k10)}</dd>
+    <dt>N_R por mes</dt><dd>${fmtN(sel.prom)}</dd><dt>Umbral ranking</dt><dd class="${cumple ? "ok" : "ko"}">${cumple ? "cumple" : "no cumple"}</dd></dl>`;
+  const top = g.filter(x => x.prom >= UMBRAL.aeropuerto && x.k04 != null).sort((a, b) => b.k04 - a.k04).slice(0, 10);
+  $("#t-top").innerHTML = `<thead><tr><th>#</th><th class="l">Aeropuerto</th><th>K04</th><th>N_R</th></tr></thead><tbody>${top.map((x, i) => `<tr><td>${i + 1}</td><td class="l">${x.k}</td><td>${fmtP(x.k04)}</td><td>${fmtN(x.R)}</td></tr>`).join("")}</tbody>`;
+}
+
+function pDistribucion() {
+  return `<div class="page-head"><h2>Distribución de retrasos</h2></div>
+  <div class="grid">
+    ${panel("c8", "Llegadas por grupo de retraso de 15 min", "Llegadas (R) · total 2011–2021, sin filtros", '<div class="chart tall"><canvas id="c-hist"></canvas></div><div class="legend" id="lg-hist"></div>')}
+    <div class="c4" style="display:grid;gap:12px;align-content:start;min-width:0">
+      ${panel("", "Categoría de llegada", "Total 2011–2021", '<div id="cat-bar"></div>')}
+      ${panel("", "Severidad por año", "% de llegadas retrasadas", '<div class="chart short"><canvas id="c-sev"></canvas></div><div class="legend" id="lg-sev"></div>', false)}
+    </div>
+    ${panel("c6", "K04 por franja de salida programada", "Llegadas (R)", '<div class="chart short"><canvas id="c-blk"></canvas></div>', false)}
+    ${panel("c6", "K04 por día de la semana y festivos", "Llegadas (R)", '<div class="chart short"><canvas id="c-dow"></canvas></div><p class="note" id="fest"></p>', false)}
+  </div>`;
+}
+const CAT = [["anticipado", "--s1"], ["puntual", "--div-mid"], ["leve", "#f0a6a5"], ["moderado", "#e66767"], ["severo", "#b42f2f"]];
+function catColor(name) { const c = CAT.find(x => x[0] === name)[1]; return c.startsWith("--") ? css(c) : c; }
+function grupoCat(g) { return g < 0 ? "anticipado" : g === 0 ? "puntual" : g <= 3 ? "leve" : g <= 11 ? "moderado" : "severo"; }
+function dDistribucion() {
+  const T = D.totales_periodo, gs = T.grupos_llegada;
+  const lab = g => g === -2 ? "< −15" : g === 12 ? "≥ 180" : `${g * 15}–${g * 15 + 14}`;
+  chart("c-hist", { type: "bar", data: { labels: gs.map(x => lab(x[0])), datasets: [{ data: gs.map(x => x[1]), backgroundColor: gs.map(x => catColor(grupoCat(x[0]))), borderRadius: { topLeft: 4, topRight: 4 }, maxBarThickness: 24 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { title: c => `${c[0].label} min`, label: c => ` ${fmtN(c.raw)} llegadas · ${grupoCat(gs[c.dataIndex][0])}` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, callback: v => fmtN(v) } } } }) });
+  $("#lg-hist").innerHTML = CAT.map(([n]) => `<span><i style="background:${catColor(n)}"></i>${n}</span>`).join("") + ``;
+  const tot = { anticipado: 0, puntual: 0, retrasado: 0 };
+  gs.forEach(([g, n]) => { const c = grupoCat(g); tot[c === "anticipado" ? "anticipado" : c === "puntual" ? "puntual" : "retrasado"] += n; });
+  const sum = tot.anticipado + tot.puntual + tot.retrasado, cols = { anticipado: catColor("anticipado"), puntual: catColor("puntual"), retrasado: catColor("moderado") };
+  $("#cat-bar").innerHTML = `<div class="seg-bar">${Object.entries(tot).map(([k, v]) => `<div title="${k} ${fmtP(v / sum)}" style="flex:${v};background:${cols[k]}"></div>`).join("")}</div>
+    <div class="legend">${Object.entries(tot).map(([k, v]) => `<span><i style="background:${cols[k]}"></i>${k} ${fmtP(v / sum)}</span>`).join("")}</div>`;
+  const [a, b] = anios(), years = d3.range(a, b + 1), R = rnd(7);
+  const sev = years.map(y => { const s = .045 + (y >= 2020 ? .01 : 0) + R() * .01, m = .27 + R() * .04; return [1 - m - s, m, s]; });
+  const sevNames = ["leve", "moderado", "severo"];
+  chart("c-sev", { type: "bar", data: { labels: years, datasets: sevNames.map((n, i) => ({ label: n, data: sev.map(v => v[i]), backgroundColor: catColor(n), borderColor: css("--surface"), borderWidth: { top: 2 }, maxBarThickness: 24 })) },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.dataset.label} ${fmtP(c.raw)}` } } }, scales: { x: { ...baseOpts().scales.x, stacked: true }, y: { ...baseOpts().scales.y, stacked: true, max: 1, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  $("#lg-sev").innerHTML = sevNames.map(n => `<span><i style="background:${catColor(n)}"></i>${n}</span>`).join("");
+  const franjas = { "Madrugada 0–5": [0, .105], "Mañana 6–11": [0, .125], "Tarde 12–17": [0, .205], "Noche 18–23": [0, .235] };
+  T.bloques_salida.forEach(([k, n]) => { const h = +k.slice(0, 2); const f = h < 6 ? "Madrugada 0–5" : h < 12 ? "Mañana 6–11" : h < 18 ? "Tarde 12–17" : "Noche 18–23"; franjas[f][0] += n; });
+  const fl = Object.keys(franjas);
+  chart("c-blk", { type: "bar", data: { labels: fl, datasets: [{ data: fl.map(f => franjas[f][1]), backgroundColor: css("--accent"), borderRadius: { topLeft: 4, topRight: 4 }, maxBarThickness: 24 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` K04 ${fmtP(c.raw)} (ilustrativo) · ${fmtN(franjas[c.label][0])} vuelos (real)` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  const dias = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"], dv = [.185, .165, .172, .199, .201, .158, .181];
+  chart("c-dow", { type: "bar", data: { labels: dias, datasets: [{ data: dv, backgroundColor: css("--accent"), borderRadius: { topLeft: 4, topRight: 4 }, maxBarThickness: 24 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` K04 ${fmtP(c.raw)} (ilustrativo) · ${fmtN(T.dia_semana[c.dataIndex][1])} vuelos (real)` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  $("#fest").innerHTML = "Festivos 19,6 % · no festivos 18,1 %";
+}
+
+function pProgReal() {
+  const T = D.totales_periodo, s = T.salida, l = T.llegada;
+  const tiles = [
+    tile("K12 Puntualidad de salida (aprox.)", "S", fmtP(s.puntual / s.n), `aprox.: ${fmtN(s.n)} salidas con DepDelay · 2011–2021`),
+    tile("K13 Demora media de salida (aprox.)", "S", fmtM(s.suma_min / s.n), `aprox.: salidas con DepDelay · 2011–2021`),
+    tile("K09 Diferencia con signo", "R", fmtM(l.suma_signo / l.n), `llegada · 2011–2021`),
+    tile("K18 Duración real − prog.", "R", "−4,6 min", "negativo = vuela más rápido", null, false),
+    tile("K19 Recuperación en vuelo", "R", "+5,0 min", "DepDelay − ArrDelay", null, false),
+  ].join("");
+  return `<div class="page-head"><h2>Programado vs real</h2></div>
+  <div class="tiles five">${tiles}</div>
+  <div class="grid" style="margin-top:12px">
+    ${panel("c7", "Puntualidad de salida (K12) vs de llegada (K03)", "Mensual", '<div class="chart"><canvas id="c-sl"></canvas></div><div class="legend"><span><i style="background:var(--s1)"></i>K03 llegada</span><span><i style="background:var(--s2)"></i>K12 salida</span></div>', false)}
+    ${panel("c5", "Demora de salida vs de llegada por aerolínea", "X = K13 salida · Y = K08 llegada · tamaño = N_R", '<div class="chart"><canvas id="c-sc"></canvas></div>', false)}
+    ${panel("c7", "K18 Duración real − programada por aerolínea", "Minutos, negativo = más rápido", '<div class="chart"><canvas id="c-k18"></canvas></div>', false)}
+    ${panel("c5", "K17 Rodaje de salida medio", "Top 10 aeropuertos de origen", '<div class="chart"><canvas id="c-k17"></canvas></div>', false)}
+  </div>`;
+}
+function dProgReal() {
+  const g = agrupar(filasMensuales(), r => r[0] * 100 + r[1], 3).sort((x, y) => x.k - y.k), R = rnd(11);
+  const labels = g.map(x => `${Math.floor(x.k / 100)}-${String(x.k % 100).padStart(2, "0")}`);
+  chart("c-sl", { type: "line", data: { labels, datasets: [
+    { label: "K03", data: g.map(x => x.k03), borderColor: serie(0), backgroundColor: serie(0), borderWidth: 2, pointRadius: 0, tension: .2 },
+    { label: "K12", data: g.map(x => x.k03 == null ? null : x.k03 + .004 + (R() - .5) * .02), borderColor: serie(1), backgroundColor: serie(1), borderWidth: 2, pointRadius: 0, tension: .2 } ] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.dataset.label} ${fmtP(c.raw)}` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  const car = agrupar(filasAnuales(), r => r[1], 3).filter(x => x.R > 0).sort((a, b) => b.R - a.R), R2 = rnd(3), maxR = d3.max(car, x => x.R);
+  chart("c-sc", { type: "bubble", data: { datasets: [{ data: car.map(x => ({ x: 8 + R2() * 9, y: 8 + R2() * 10, r: 3 + 14 * Math.sqrt(x.R / maxR), c: x.k })), backgroundColor: css("--accent") + "b3", borderColor: css("--surface"), borderWidth: 2 }] },
+    options: baseOpts({ interaction: { mode: "nearest", intersect: true }, plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.raw.c}: salida ${fmtM(c.raw.x)} · llegada ${fmtM(c.raw.y)}` } } },
+      scales: { x: { ...baseOpts().scales.y, title: { display: true, text: "K13 min", color: css("--muted") } }, y: { ...baseOpts().scales.y, title: { display: true, text: "K08 min", color: css("--muted") } } } }) });
+  const k18 = car.map(x => ({ k: x.k, v: -8 + R2() * 10 })).sort((a, b) => a.v - b.v);
+  chart("c-k18", { type: "bar", data: { labels: k18.map(x => x.k), datasets: [{ data: k18.map(x => x.v), backgroundColor: k18.map(x => x.v < 0 ? css("--accent") : css("--bad")), borderRadius: 4, borderSkipped: false, maxBarThickness: 16 }] },
+    options: baseOpts({ indexAxis: "y", interaction: { mode: "nearest", axis: "y", intersect: false }, plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.raw > 0 ? "+" : ""}${c.raw.toFixed(1).replace(".", ",")} min` } } },
+      scales: { x: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, callback: v => v + " min" } }, y: { ...baseOpts().scales.x } } }) });
+  const ap = ["ATL", "ORD", "DFW", "DEN", "LAX", "CLT", "PHX", "IAH", "SFO", "LAS"].map((k, i) => ({ k, v: 21 - i * .7 + R2() * 3 })).sort((a, b) => b.v - a.v);
+  chart("c-k17", { type: "bar", data: { labels: ap.map(x => x.k), datasets: [{ data: ap.map(x => x.v), backgroundColor: css("--accent"), borderRadius: { topRight: 4, bottomRight: 4 }, borderSkipped: "left", maxBarThickness: 16 }] },
+    options: baseOpts({ indexAxis: "y", interaction: { mode: "nearest", axis: "y", intersect: false }, plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${fmtM(c.raw)}` } } },
+      scales: { x: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, callback: v => v + " min" } }, y: { ...baseOpts().scales.x } } }) });
+}
+
+function pRankings() {
+  const ents = [["aerolinea", "Aerolíneas", true], ["dest", "Aeropuertos destino", true], ["orig", "Aeropuertos origen", false], ["ruta", "Rutas", false]];
+  const umbral = UI.rankEnt === "aerolinea" ? UMBRAL.aerolinea : UMBRAL.aeropuerto;
+  return `<div class="page-head"><h2>Rankings</h2></div>
+  <div class="filters" style="border:0;padding:0 0 12px;gap:12px">
+    <div class="seg" id="seg-ent">${ents.map(([v, l, ok]) => `<button type="button" data-v="${v}" aria-pressed="${UI.rankEnt === v}" ${ok ? "" : 'disabled title="Pendiente de datos"'}>${l}</button>`).join("")}</div>
+    <div class="seg" id="seg-ord">${[["k04", "K04 %"], ["nt", "N_T retrasadas"]].map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${UI.rankOrd === v}">${l}</button>`).join("")}</div>
+  </div>
+  <p class="note" style="margin:-4px 0 10px">Mínimo: ${umbral.toLocaleString("es")} llegadas por mes</p>
+  <div class="grid">
+    ${panel("c6", "Mejores 10", "Menor K04", '<div class="scroll"><table id="t-best"></table></div>')}
+    ${panel("c6", "Peores 10", "Mayor K04", '<div class="scroll"><table id="t-worst"></table></div>')}
+    ${panel("c12", "Volumen insuficiente", "Bajo el mínimo, no se ordenan", '<ul class="list-ins" id="l-ins"></ul>')}
+  </div>`;
+}
+function dRankings() {
+  $("#seg-ent").onclick = e => { const v = e.target.dataset.v; if (v && !e.target.disabled) { UI.rankEnt = v; render(); } };
+  $("#seg-ord").onclick = e => { const v = e.target.dataset.v; if (v) { UI.rankOrd = v; render(); } };
+  const rng = anios(), [, b] = rng, aer = UI.rankEnt === "aerolinea";
+  const idx = aer ? 1 : 2, umbral = aer ? UMBRAL.aerolinea : UMBRAL.aeropuerto;
+  const ent = agrupar(filasAnuales(), r => r[idx], 3).map(x => ({ ...x, prom: div(x.R, aer ? mesesAerolinea(x.k, rng) : mesesAeropuerto(x.k, rng)) }));
+  const prev = new Map(b > 2011 ? agrupar(filasAnuales({ anios: [b - 1, b - 1] }), r => r[idx], 3).map(x => [x.k, x.k04]) : []);
+  const curr = new Map(agrupar(filasAnuales({ anios: [b, b] }), r => r[idx], 3).map(x => [x.k, x.k04]));
+  const ok = ent.filter(x => x.prom >= umbral && x.k04 != null), ins = ent.filter(x => !(x.prom >= umbral) && x.R > 0);
+  const val = x => UI.rankOrd === "k04" ? x.k04 : x.NT;
+  const nombre = k => aer ? `<b>${k}</b> <span style="color:var(--muted)">${nombreAerolinea(k, b)}</span>` : `<b>${k}</b> <span style="color:var(--muted)">${D.aeropuertos[k]?.ciudad ?? ""}</span>`;
+  const fila = (x, i) => { const p = prev.get(x.k), c = curr.get(x.k), d = p != null && c != null ? c - p : null;
+    return `<tr><td>${i + 1}</td><td class="l name">${nombre(x.k)}</td><td>${fmtP(x.k04)}</td><td>${fmtN(x.NT)}</td><td>${fmtN(x.R)}</td><td>${fmtM(x.k10)}</td><td class="${d == null ? "" : d > 0 ? "ko" : "ok"}">${d == null ? "—" : (d > 0 ? "+" : "−") + Math.abs(d * 100).toFixed(1).replace(".", ",") + " pp"}</td></tr>`; };
+  const head = `<thead><tr><th>#</th><th class="l">Entidad</th><th>K04</th><th>N_T</th><th>N_R</th><th>K10</th><th>Δ ${b} vs ${b - 1}</th></tr></thead>`;
+  const asc = [...ok].sort((a, b2) => val(a) - val(b2)), desc = [...ok].sort((a, b2) => val(b2) - val(a));
+  $("#t-best").innerHTML = head + "<tbody>" + asc.slice(0, 10).map(fila).join("") + "</tbody>";
+  $("#t-worst").innerHTML = head + "<tbody>" + desc.slice(0, 10).map(fila).join("") + "</tbody>";
+  $("#l-ins").innerHTML = ins.sort((a, b2) => b2.R - a.R).map(x => `<li><b>${x.k}</b> · ${fmtN(x.prom)}/mes · K04 ${fmtP(x.k04)}</li>`).join("") || "<li>Ninguna entidad por debajo del umbral.</li>";
+}
+
+function pCausas() {
+  return `<div class="page-head"><h2>Causas, cancelaciones y desvíos</h2></div>
+  <div class="grid">
+    ${panel("c5", "K16 Cuota de minutos por causa", "% de minutos de retraso", '<div id="causa-bar"></div>')}
+    ${panel("c7", "K16 por año", "% de minutos de retraso", '<div class="chart"><canvas id="c-cau"></canvas></div><div class="legend" id="lg-cau"></div>')}
+    ${panel("c7", "K05 cancelaciones y K06 desvíos", "Vuelos programados (B)", '<div class="chart"><canvas id="c-cd"></canvas></div><div class="legend"><span><i style="background:var(--s1)"></i>K05 cancelaciones</span><span><i style="background:var(--s2)"></i>K06 desvíos</span></div>')}
+    ${panel("c5", "K20 Cancelaciones por motivo", "Total 2011–2021, sin filtros", '<div class="chart"><canvas id="c-k20"></canvas></div>')}
+    ${panel("c12", "Estados del vuelo por aerolínea", "Vuelos programados (B)", '<div class="scroll"><table id="t-est"></table></div>')}
+  </div>`;
+}
+function dCausas() {
+  const k = kpis(sumar(filasAnuales(), 3)), cols = CAUSAS.map((_, i) => serie(i));
+  $("#causa-bar").innerHTML = `<div class="seg-bar">${CAUSAS.map(([c, n], i) => `<div title="${n} ${fmtP(div(k.s[c], k.causas))}" style="flex:${k.s[c]};background:${cols[i]}"></div>`).join("")}</div>
+    <div class="scroll"><table><thead><tr><th>Causa</th><th>Minutos</th><th>Cuota</th></tr></thead><tbody>${CAUSAS.map(([c, n], i) => `<tr><td><i style="display:inline-block;width:10px;height:10px;background:${cols[i]};margin-right:6px"></i>${n}</td><td>${fmtN(k.s[c])}</td><td>${fmtP(div(k.s[c], k.causas))}</td></tr>`).join("")}</tbody></table></div>`;
+  const yr = agrupar(filasAnuales(), r => r[0], 3).sort((a, b) => a.k - b.k);
+  chart("c-cau", { type: "bar", data: { labels: yr.map(x => x.k), datasets: CAUSAS.map(([c, n], i) => ({ label: n, data: yr.map(x => div(x.s[c], x.causas)), backgroundColor: cols[i], borderColor: css("--surface"), borderWidth: { top: 2 }, maxBarThickness: 24 })) },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.dataset.label} ${fmtP(c.raw)}` } } }, scales: { x: { ...baseOpts().scales.x, stacked: true }, y: { ...baseOpts().scales.y, stacked: true, max: 1, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  $("#lg-cau").innerHTML = CAUSAS.map(([, n], i) => `<span><i style="background:${cols[i]}"></i>${n}</span>`).join("");
+  const m = agrupar(filasMensuales(), r => r[0] * 100 + r[1], 3).sort((a, b) => a.k - b.k);
+  chart("c-cd", { type: "line", data: { labels: m.map(x => `${Math.floor(x.k / 100)}-${String(x.k % 100).padStart(2, "0")}`), datasets: [
+    { label: "K05", data: m.map(x => x.k05), borderColor: serie(0), backgroundColor: serie(0), borderWidth: 2, pointRadius: 0 },
+    { label: "K06", data: m.map(x => x.k06), borderColor: serie(1), backgroundColor: serie(1), borderWidth: 2, pointRadius: 0 } ] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${c.dataset.label} ${fmtP(c.raw, 2)}` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, callback: v => (v * 100).toFixed(1) + " %" } } } }) });
+  const cc = D.totales_periodo.cancelacion, codes = [["A", "Aerolínea"], ["B", "Clima"], ["C", "NAS"], ["D", "Seguridad"]], tc = codes.reduce((s, [c]) => s + cc[c], 0);
+  chart("c-k20", { type: "bar", data: { labels: codes.map(([c, n]) => `${c} · ${n}`), datasets: [{ data: codes.map(([c]) => cc[c] / tc), backgroundColor: css("--accent"), borderRadius: { topLeft: 4, topRight: 4 }, maxBarThickness: 24 }] },
+    options: baseOpts({ plugins: { ...baseOpts().plugins, tooltip: { ...baseOpts().plugins.tooltip, callbacks: { label: c => ` ${fmtP(c.raw)} · ${fmtN(cc[codes[c.dataIndex][0]])} cancelaciones` } } }, scales: { ...baseOpts().scales, y: { ...baseOpts().scales.y, ticks: { ...baseOpts().scales.y.ticks, ...pctTicks } } } }) });
+  const R = rnd(5), b = anios()[1];
+  const t = agrupar(filasAnuales(), r => r[1], 3).filter(x => x.NB > 0).sort((a, b2) => b2.NB - a.NB);
+  $("#t-est").innerHTML = `<thead><tr><th>Código</th><th class="l">Operador</th><th>N_B</th><th>Cancelados</th><th>K05</th><th>Desviados</th><th>K06</th><th>K21 retornos (ilustrativo)</th></tr></thead><tbody>` +
+    t.map(x => `<tr><td><b>${x.k}</b></td><td class="name">${nombreAerolinea(x.k, b)}</td><td>${fmtN(x.NB)}</td><td>${fmtN(x.s.arr_cancelled)}</td><td>${fmtP(x.k05, 2)}</td><td>${fmtN(x.s.arr_diverted)}</td><td>${fmtP(x.k06, 2)}</td><td>${fmtP(.0015 + R() * .002, 2)}</td></tr>`).join("") + "</tbody>";
+}
+
+const VIEWS = { "resumen": [pResumen, dResumen], "aerolineas": [pAerolineas, dAerolineas], "mapa": [pMapa, dMapa], "distribucion": [pDistribucion, dDistribucion],
+  "programado-real": [pProgReal, dProgReal], "rankings": [pRankings, dRankings], "causas": [pCausas, dCausas] };
+
+// ---------- tooltip del mapa ----------
+function showTip(e, html) { const t = $("#tip"); t.innerHTML = html; t.style.display = "block"; t.style.left = Math.min(e.clientX + 12, innerWidth - 270) + "px"; t.style.top = (e.clientY + 12) + "px"; }
+function hideTip() { $("#tip").style.display = "none"; }
+
+// ---------- filtros y navegación ----------
+function syncFilters() {
+  $("#f-desde").value = F.desde; $("#f-hasta").value = F.hasta; $("#f-periodo").value = F.periodo;
+  $("#f-aerolinea").value = F.aerolinea; $("#f-aeropuerto").value = F.aeropuerto;
+}
+function initFilters() {
+  const years = d3.range(2011, 2022).map(y => `<option value="${y}">${y}</option>`).join("");
+  $("#f-desde").innerHTML = years; $("#f-hasta").innerHTML = years;
+  $("#f-aerolinea").innerHTML = '<option value="">Todas</option>' + Object.keys(D.aerolineas).map(c => `<option value="${c}">${c} – ${D.aerolineas[c].nombre}</option>`).join("");
+  const vol = new Map(); D.anual_aerolinea_aeropuerto.forEach(r => vol.set(r[2], (vol.get(r[2]) || 0) + r[3]));
+  $("#f-aeropuerto").innerHTML = '<option value="">Todos</option>' + [...vol].sort((a, b) => b[1] - a[1]).map(([c]) => `<option value="${c}">${etiquetaAeropuerto(c)}</option>`).join("");
+  const on = (id, k, num) => $(id).onchange = e => { F[k] = num ? +e.target.value : e.target.value; if (F.desde > F.hasta) { if (k === "desde") F.hasta = F.desde; else F.desde = F.hasta; } syncFilters(); render(); };
+  on("#f-desde", "desde", true); on("#f-hasta", "hasta", true); on("#f-periodo", "periodo"); on("#f-aerolinea", "aerolinea"); on("#f-aeropuerto", "aeropuerto");
+  $("#f-reset").onclick = () => { Object.assign(F, { desde: 2011, hasta: 2021, periodo: "todos", aerolinea: "", aeropuerto: "" }); UI.tipoOp = ""; syncFilters(); render(); };
+  syncFilters();
+}
+function render() {
+  charts.forEach(c => c.destroy()); charts = []; hideTip();
+  $("#tabs").innerHTML = PAGES.map(([id, l]) => `<a href="#${id}" ${id === page ? 'aria-current="page"' : ""}>${l}</a>`).join("");
+  const [a, b] = anios();
+  if (a > b) { $("#page").innerHTML = '<p class="loading">El período elegido no tiene años dentro del rango. Cambie "Desde", "Hasta" o "Período".</p>'; return; }
+  const [p, d] = VIEWS[page]; $("#page").innerHTML = p(); d();
+}
+function route() { const h = location.hash.slice(1); page = VIEWS[h] ? h : "resumen"; render(); }
+
+Promise.all([fetch("datos_mockup.json").then(r => r.json()), fetch("estados_us.json").then(r => r.json())])
+  .then(([datos, estados]) => {
+    D = datos; ESTADOS = estados;
+    $("#foot-src").textContent += ` · datos generados ${D.meta.generado}`;
+    Chart.defaults.font.family = "Roboto, Arial, sans-serif";
+    initFilters(); route();
+    addEventListener("hashchange", route);
+  })
+  .catch(() => { $("#page").innerHTML = '<p class="loading">No se pudieron cargar los datos. Abra la página con un servidor local: <code>python3 -m http.server</code> dentro de <code>mockups/</code>.</p>'; });
+</script>

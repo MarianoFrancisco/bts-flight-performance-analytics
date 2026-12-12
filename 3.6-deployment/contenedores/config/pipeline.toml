@@ -1,0 +1,59 @@
+# Configuración técnica del pipeline. No contiene reglas de negocio. `version_configuracion` forma parte de la
+# clave de idempotencia del staging: cambiarla obliga a regenerarlo.
+# Rutas RELATIVAS a la carpeta del componente (donde está este README). Valores por defecto pensados para la
+# ubicación dentro del repositorio del equipo (`<repo>/data-engineer`). Cada equipo redefine lo suyo en
+# config/local.toml (no versionado) o con variables de entorno: BTS_RAW_CSV, BTS_REPO_EQUIPO, BTS_PSQL.
+# `{repo_equipo}` y `{raw_csv}` se sustituyen por los valores efectivos.
+version_configuracion = "3.1"
+
+[rutas]
+# Capa RAW: CSV originales (solo lectura; el pipeline nunca escribe aquí).
+raw_csv = "../Descomprimidos"
+# README oficial de BTS (layout de 109 campos con nombre).
+readme_bts = "{raw_csv}/readme.html"
+# Salidas técnicas (staging en archivos, calidad, control).
+salidas = "resultados"
+manifiestos = "manifiestos"
+# Entregas de los demás roles (repositorio del equipo clonado). Solo lectura: se usan como especificación y referencia.
+# Por defecto ".." = el componente vive en <repo>/data-engineer junto a 1-data-administrator, 2-bi-analyst, ...
+repo_equipo = ".."
+catalogos_bi = "{repo_equipo}/2-bi-analyst/catalogos/raw"
+reglas_festivos = "{repo_equipo}/1-data-administrator/metadatos/reglas_calendario_festivos.csv"
+mapeo_descriptivo = "{repo_equipo}/1-data-administrator/metadatos/mapeo_descriptivo.csv"
+columnas_predictivo = "{repo_equipo}/4-data-analyst-predictivo/docs/columnas_seleccionadas.csv"
+scripts_da = "{repo_equipo}/1-data-administrator/scripts"
+
+[extraccion]
+codificacion = "utf-8-sig"
+delimitador = ","
+filas_por_lote = 5000          # tamaño de lote en memoria
+campos_esperados = 110         # 109 con nombre + 1 columna final sin nombre
+
+[staging]
+# Compresión gzip nivel 1: rápida, reduce ~8x el espacio de los archivos de staging.
+gzip_nivel = 1
+
+[postgres]
+# Destino de carga: SOLO el contenedor Docker. El cargador pasa estos valores explícitamente a psql
+# (no depende de PGPORT, cuyo valor por defecto en libpq es 5432 = PostgreSQL nativo).
+host = "127.0.0.1"
+puerto = 5433
+base = "bts_vuelos"
+usuario = "bts_etl"
+puertos_prohibidos = [5432]
+# Marcador de control.instancia que identifica la base del proyecto (lo crea docker/initdb o bd-inicializar).
+marcadores_aceptados = ["bts-grupo3-docker"]
+psql = "psql"            # o BTS_PSQL / config/local.toml si no está en el PATH
+
+[alcance]
+anio_inicio = 2011
+anio_fin = 2021
+
+[capacidad]
+# Freno de seguridad: no se inicia una carga/transformación si el disco del destino queda por debajo de este margen.
+margen_minimo_gb = 40
+ruta_datos_pg = "."     # carpeta/unidad donde crece la base (local.toml: p. ej. la del disco de Docker)
+
+[salidas]
+parquet = "salidas/parquet"
+bi = "salidas/bi"
